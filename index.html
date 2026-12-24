@@ -381,7 +381,7 @@ function theRand(){
 		e.preventDefault();
 		var url = $(this).attr('href');
 		if(/^https{0,1}:\/\/.*youtube.com/.test(url)){
-			popup("vid.html?video="+$(this)[0].textContent+"&ytube="+url)
+			popup("vid.html?video="+encodeURIComponent($(this)[0].textContent)+"&ytube="+encodeURIComponent(url))
 			}else{
 				popup(url)
 			}
@@ -471,11 +471,11 @@ if(!localStorage.db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.db="2"})
+				localforage.setItem("Data",stringData,function(){localStorage.db="3"})
 				theRand()
 			}
 		});
-}else if(localStorage.db=="1"){
+}else if(localStorage.db!="3"){
 		var Words;
 		var stringData;
 		$.ajax({
@@ -508,7 +508,7 @@ if(!localStorage.db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.db="2"})
+				localforage.setItem("Data",stringData,function(){localStorage.db="3"})
 				theRand()
 			}
 		});
@@ -694,7 +694,7 @@ window.onscroll = function(){
             e.preventDefault();
             var url = $(this).attr('href');
 			if(/^https{0,1}:\/\/.*youtube.com/.test(url)){
-				popup("vid.html?video="+$(this)[0].textContent+"&ytube="+url)
+				popup("vid.html?video="+encodeURIComponent($(this)[0].textContent)+"&ytube="+encodeURIComponent(url))
 				}else{
 					popup(url)
 				}

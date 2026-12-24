@@ -26,9 +26,9 @@ function getUrlVars() {
     });
     return vars;
 }
-var youtube= getUrlVars()["ytube"];
-var mytext = getUrlVars()["video"];
-mytext = decodeURI(mytext).replace(/\s{0,4}\?/,"?").replace(/(.*)\?.*/,"$1")
+var youtube= decodeURIComponent(getUrlVars()["ytube"] || "");
+var mytext = getUrlVars()["video"] || "";
+mytext = decodeURIComponent(mytext).replace(/\s{0,4}\?/,"?").replace(/(.*)\?.*/,"$1")
 mytext = mytext+".mp4"
 console.log(decodeURI(mytext))
 mytext = "file://D:/Short Clips Aap Kay Masail Live Transmission/"+decodeURI(mytext)

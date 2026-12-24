@@ -1,0 +1,110 @@
+{
+  "excluded_channels": [
+    "Manish Digital Academy"
+  ],
+  "excluded_ids": [
+    "zQM2HgNTBCs"
+  ],
+  "sources": [
+    {
+      "key": "jtr_short_clips",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9CcZgjABEgqAKOznIXYceht4"
+    },
+    {
+      "key": "jtr_al_mufti_clips",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9Ccz8ubyVccwAz1396Q0fQsR"
+    },
+    {
+      "key": "jtr_al_mufti_2025",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9CeeV8MnZqEGAIdr35iBI0Bj"
+    },
+    {
+      "key": "jtr_masail_clip",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9Cdo2UdvaS2W6nH0bM7z6ImU"
+    },
+    {
+      "key": "jtr_qurbani_2026",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9Cca-qip7gUt_uGJyX_m_jsw"
+    },
+    {
+      "key": "jtr_choty_sawal",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9Ce7NeWN8prZpPuTEsL1Zz7n"
+    },
+    {
+      "key": "al_mufti_short_clips",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/playlist?list=PLRNN80ImysR9AK6gGL-M3QqBQ21boSk0X"
+    },
+    {
+      "key": "al_mufti_masail_reel",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/playlist?list=PLRNN80ImysR-8dSdWCRSWcYntEuXmw2D4"
+    },
+    {
+      "key": "al_mufti_exclusive",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/playlist?list=PLRNN80ImysR9RSzMy5zOnsZnKRxMA7sA_"
+    },
+    {
+      "key": "al_mufti_shorts",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/channel/UCF1-mFDYIYBXRmZ1Q_cVDHA/shorts"
+    },
+    {
+      "key": "jtr_aap_kay_masail",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9CeTjAyDzbGOSTGXXJMztAaY"
+    },
+    {
+      "key": "al_mufti_complete",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/playlist?list=PLRNN80ImysR-EYVC1iKGp0eL8lmuwvtJe"
+    },
+    {
+      "key": "al_mufti_videos",
+      "channel": "AL Mufti Online",
+      "url": "https://www.youtube.com/channel/UCF1-mFDYIYBXRmZ1Q_cVDHA/videos"
+    },
+    {
+      "key": "ask_mtm_videos",
+      "channel": "Ask Mufti Tariq Masood",
+      "url": "https://www.youtube.com/@AskMuftiTariqMasood/videos"
+    },
+    {
+      "key": "ask_mtm_shorts",
+      "channel": "Ask Mufti Tariq Masood",
+      "url": "https://www.youtube.com/@AskMuftiTariqMasood/shorts"
+    },
+    {
+      "key": "mtm_masail_sess",
+      "channel": "Mufti Tariq Masood Speeches",
+      "url": "https://www.youtube.com/playlist?list=PLxD3yTnAdbnmhIJET8JNclnYzwJ-GvKF0"
+    },
+    {
+      "key": "yasir_live_qa",
+      "channel": "Dr. Mufti Yasir Nadeem al Wajidi",
+      "url": "https://www.youtube.com/playlist?list=PLcEoUFbNg5Yn0MGLukDpsWr9wBUM7wfOQ"
+    },
+    {
+      "key": "di_uk_short",
+      "channel": "Darul Iftaa UK",
+      "url": "https://www.youtube.com/playlist?list=PLPriiGxsqunvjnPZyXcoSqinHj1XE4awE"
+    },
+    {
+      "key": "di_uk_videos",
+      "channel": "Darul Iftaa UK",
+      "url": "https://www.youtube.com/@DarulIftaaUK/videos"
+    },
+    {
+      "key": "zamzam_qa",
+      "channel": "ZamZam Academy",
+      "url": "https://www.youtube.com/playlist?list=PLDE4DA183E55E99AB"
+    }
+  ]
+}
