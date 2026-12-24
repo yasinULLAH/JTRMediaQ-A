@@ -472,11 +472,11 @@ if(!localStorage.jtr_media_qa_db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="6"})
+				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="7"})
 				theRand()
 			}
 		});
-}else if(localStorage.jtr_media_qa_db!="6"){
+}else if(localStorage.jtr_media_qa_db!="7"){
 		var Words;
 		var stringData;
 		$.ajax({
@@ -509,7 +509,7 @@ if(!localStorage.jtr_media_qa_db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="6"})
+				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="7"})
 				theRand()
 			}
 		});
