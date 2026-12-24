@@ -41,4 +41,4 @@ python scripts/update_data.py --enrich --cookies cookies.txt --validate --bump-d
 - `yt-dlp` must be on `PATH` for `--sync`. Use Python 3.10+.
 - When editing `scripts/sources.json`, keep JTR / AL Mufti Online short-clip sources before full-episode playlists so shorter/cleaner titles win during deduplication.
 - Preserve existing rich Urdu + Mufti lines in `data.AM` when running `--sync` (dedup keeps existing lines first).
-- As of 2026-12-24: `data.AM` contains **9,529** unique public entries (`localStorage.jtr_media_qa_db="3"`), validated with 0 bad lines, 0 duplicates, and 0 private/deleted entries. Description/timestamp enrichment on long episodes was deferred because YouTube gated `yt-dlp` single-video metadata after 108 requests.
+- As of 2026-12-24: `data.AM` contains **15,424** entries (**9,529** unique public videos + **5,895** timestamped Q&A chapter entries from 247 long episodes/sessions, `localStorage.jtr_media_qa_db="4"`), validated with 0 bad lines, 0 duplicates, and 0 private/deleted entries.
