@@ -18,8 +18,28 @@ SOURCES_PATH = os.path.join(ROOT, "scripts", "sources.json")
 
 LINE_RE = re.compile(r'^<a href="https://www\.youtube\.com/watch\?v=([\w-]{11})(?:&amp;t=\d+s|&t=\d+s)?">(.+)</a>$')
 ID_RE = re.compile(r'v=([\w-]{11})')
-TS_LINE_RE = re.compile(r'^\s*(\d{1,2}:\d{2}(?::\d{2})?)\s*[-–—:|)]*\s*(.+?)\s*$')
-AR_RE = re.compile(r'[\u0600-\u06FF]')
+TS_LINE_RE = re.compile(r'^\s*(?:\[\s*)?(\d{1,2}:\d{2}(?::\d{2})?)(?:\s*\])?\s*[-–—:|).\]]*\s*(.+?)\s*$')
+AR_RE = re.compile(r'[\u0600-\u06FF\u0900-\u097F\u0980-\u09FF]')
+QA_RE = re.compile(
+    r'(?:\bq\s*&\s*a\b|fiqhour|masail|masa.?il|masayel|sawal|jawab|question|answer|'
+    r'fatwa|fatawa|\bfiqh\b|halal|haram|jaiz|najaiz|permissible|ruling|nikah|talaq|'
+    r'divorce|iddat|zakat|namaz|salah|wuzu|wudu|ghusl|\broza\b|fasting|qurbani|'
+    r'sacrifice|hajj|umrah|miras|inheritance|\briba\b|\bsood\b|interest|crypto|'
+    r'mortgage|sharia|ask mufti|islamic finance|xstock|invest|trading|'
+    r'سوال|جواب|فتوی|فتوٰی|فتاوی|مسائل|مسئلہ|حکم|احکام|جائز|ناجائز|حلال|حرام|مکروہ|'
+    r'پوښت|ځواب|لمونځ|روژه|روژی|زکات|نکاح|طلاق|قربانی|وضو|غسل|نماز|'
+    r'सवाल|जवाब|फतवा|फ़तवा|मसाइल|मसअला|हुक्म|जायज़|जायज|नाजायज|हलाल|हराम|नमाज़|नमाज|रोज़ा|ज़कात|निकाह|तलाक|कुर्बानी|'
+    r'প্রশ্ন|উত্তর|ফতোয়া|ফতুয়া|মাসায়েল|মাসআলা|হুকুম|জায়েজ|নাজায়েজ|হালাল|হারাম|নামাজ|রোজা|যাকাত|নিকাহ|তালাক|কুরবানি|হজ্জ|পর্দা|সুদ)',
+    re.I,
+)
+NEG_RE = re.compile(
+    r'(?:welfare clinic|ration ki taqseem|hospital|flood relief|darse?\s*[-]?\s*bukhari|'
+    r'\bnaat\b|\bnazm\b|manqabat|\bhamd\b|\btilawat\b|\bkalam\b|^img\s*\d+|'
+    r'\bvlog\b|documentary|trailer|teaser|donate|appeal|fundrais|ishq.*nabi|'
+    r'jab zulm|qawali|qawwali|waqia|battle of|history of|taraweeh live|'
+    r'dars[\s-]*e[\s-]*ma.?arif|dora[\s-]*e[\s-]*tafseer|khatam[\s-]*e[\s-]*bukhari)',
+    re.I,
+)
 
 
 def clean_text(s):
@@ -134,8 +154,11 @@ def sync_sources(lines, cfg, workers):
             if vid in seen:
                 skipped["duplicate"] += 1
                 continue
-            seen.add(vid)
             t = clean_text(title)
+            if NEG_RE.search(t) or (src.get("qa_filter") and not QA_RE.search(t)):
+                skipped["filtered"] += 1
+                continue
+            seen.add(vid)
             t_esc = html.escape(t, quote=False)
             ch_esc = html.escape(ch, quote=False)
             if ch.lower() not in t.lower():

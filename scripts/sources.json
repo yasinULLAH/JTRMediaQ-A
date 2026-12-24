@@ -1,6 +1,11 @@
 {
   "excluded_channels": [
-    "Manish Digital Academy"
+    "Manish Digital Academy",
+    "DawateIslami",
+    "Madani Channel",
+    "assimalhakeem",
+    "Engineer Muhammad Ali Mirza - Official Channel",
+    "Mufti Fazal Hamdard"
   ],
   "excluded_ids": [
     "zQM2HgNTBCs"
@@ -62,6 +67,12 @@
       "url": "https://www.youtube.com/playlist?list=PLB1vcTEMC9CeTjAyDzbGOSTGXXJMztAaY"
     },
     {
+      "key": "jtr_streams",
+      "channel": "JTR Media House",
+      "url": "https://www.youtube.com/@jtrmediahouse/streams",
+      "qa_filter": true
+    },
+    {
       "key": "al_mufti_complete",
       "channel": "AL Mufti Online",
       "url": "https://www.youtube.com/playlist?list=PLRNN80ImysR-EYVC1iKGp0eL8lmuwvtJe"
@@ -82,9 +93,46 @@
       "url": "https://www.youtube.com/@AskMuftiTariqMasood/shorts"
     },
     {
+      "key": "ask_mtm_streams",
+      "channel": "Ask Mufti Tariq Masood",
+      "url": "https://www.youtube.com/@AskMuftiTariqMasood/streams",
+      "qa_filter": true
+    },
+    {
       "key": "mtm_masail_sess",
       "channel": "Mufti Tariq Masood Speeches",
       "url": "https://www.youtube.com/playlist?list=PLxD3yTnAdbnmhIJET8JNclnYzwJ-GvKF0"
+    },
+    {
+      "key": "mtm_speeches_streams",
+      "channel": "Mufti Tariq Masood Speeches",
+      "url": "https://www.youtube.com/@MuftiTariqMasoodSpeeches/streams",
+      "qa_filter": true
+    },
+    {
+      "key": "zarwali_masail_pl",
+      "channel": "Mufti Zarwali Khan Official",
+      "url": "https://www.youtube.com/playlist?list=PLJAicH5TcBWE"
+    },
+    {
+      "key": "zarwali_shorts",
+      "channel": "Mufti Zarwali Khan Official",
+      "url": "https://www.youtube.com/@MuftiZarwaliKhanOfficial/shorts"
+    },
+    {
+      "key": "jamia_ahsan_qa",
+      "channel": "Jamia Ahsan",
+      "url": "https://www.youtube.com/playlist?list=PLkaNd_m3VifOSQICI9wrau-0GsTgOsSUf"
+    },
+    {
+      "key": "jamia_ahsan_juma_qa",
+      "channel": "Jamia Ahsan",
+      "url": "https://www.youtube.com/playlist?list=PLkaNd_m3VifMInMG_bl42C-oPxEdqqnT6"
+    },
+    {
+      "key": "jamia_ahsan_miras",
+      "channel": "Jamia Ahsan",
+      "url": "https://www.youtube.com/playlist?list=PLkaNd_m3VifN9OwYiZVDe-HA8ml0QEJKV"
     },
     {
       "key": "yasir_live_qa",
@@ -92,9 +140,104 @@
       "url": "https://www.youtube.com/playlist?list=PLcEoUFbNg5Yn0MGLukDpsWr9wBUM7wfOQ"
     },
     {
+      "key": "yasir_streams",
+      "channel": "Dr. Mufti Yasir Nadeem al Wajidi",
+      "url": "https://www.youtube.com/@YasirNadeemalWajidi/streams",
+      "qa_filter": true
+    },
+    {
+      "key": "daily_masail_786",
+      "channel": "Daily Masail 786 (Deoband)",
+      "url": "https://www.youtube.com/channel/UC3OYyV1__Oz57BKgMi3Tp2A/videos"
+    },
+    {
+      "key": "tayyib_qasmi",
+      "channel": "Tayyib Qasmi Official (Deoband)",
+      "url": "https://www.youtube.com/channel/UC7YYSvdIsSykphaFwb4sdRA/videos"
+    },
+    {
+      "key": "al_tazkeer_deeni_rehnumai",
+      "channel": "AL - TAZKEER (Mufti Salman Mansoorpuri)",
+      "url": "https://www.youtube.com/playlist?list=PLxkHnvj4sCOSCc2xJaTdfqa4sktCP8lt5"
+    },
+    {
+      "key": "mufti_shuaib_fiqh_qa",
+      "channel": "Mufti Shuaibullah Khan",
+      "url": "https://www.youtube.com/playlist?list=PLqNWCw10BxbMLxlO08c7nvWe7nDVb6QJT"
+    },
+    {
+      "key": "mufti_shuaib_islahi_qa",
+      "channel": "Mufti Shuaibullah Khan",
+      "url": "https://www.youtube.com/playlist?list=PLqNWCw10BxbOR3tUhVkoV33yMiFq6HZXh"
+    },
+    {
+      "key": "mufti_shuaib_zakat",
+      "channel": "Mufti Shuaibullah Khan",
+      "url": "https://www.youtube.com/playlist?list=PLqNWCw10BxbM_x028arAeJfrHmQjUp8HC"
+    },
+    {
+      "key": "mufti_shuaib_qurbani",
+      "channel": "Mufti Shuaibullah Khan",
+      "url": "https://www.youtube.com/playlist?list=PLqNWCw10BxbOb8P79GlJL8sY2greJDosn"
+    },
+    {
+      "key": "hamd_tv_deoband",
+      "channel": "HAMD TV DEOBAND",
+      "url": "https://www.youtube.com/channel/UC9SGbYfeJqEoUHvY4MQ_iNg/videos",
+      "qa_filter": true
+    },
+    {
+      "key": "meezan_haram_halal",
+      "channel": "Meezan Al Fiqh",
+      "url": "https://www.youtube.com/playlist?list=PLf02OX2WrnJbd20KimV_ypC4eg212KCgf"
+    },
+    {
+      "key": "meezan_aqaid_masail",
+      "channel": "Meezan Al Fiqh",
+      "url": "https://www.youtube.com/playlist?list=PLf02OX2WrnJZhiUZxzJRC2nTA70wHuiQk"
+    },
+    {
+      "key": "meezan_namaz_masail",
+      "channel": "Meezan Al Fiqh",
+      "url": "https://www.youtube.com/playlist?list=PLf02OX2WrnJaaFeKNfkY2GlIgr4mBg-Qn"
+    },
+    {
+      "key": "kandahar_qa",
+      "channel": "Jamia Islamia Hammadia Kandahar (Pashto)",
+      "url": "https://www.youtube.com/playlist?list=PLl8L6Trzqx_ud8UJ5VyGrUAKsugZGr_tH"
+    },
+    {
+      "key": "kandahar_roza",
+      "channel": "Jamia Islamia Hammadia Kandahar (Pashto)",
+      "url": "https://www.youtube.com/playlist?list=PLl8L6Trzqx_tQE8hfFQ0WISJ7Bdn8E4Df"
+    },
+    {
+      "key": "kandahar_videos",
+      "channel": "Jamia Islamia Hammadia Kandahar (Pashto)",
+      "url": "https://www.youtube.com/channel/UCRBsTcEUb3Y6GaFPK3MBCcg/videos",
+      "qa_filter": true
+    },
+    {
+      "key": "barakah_qa",
+      "channel": "Barakah (Bengali)",
+      "url": "https://www.youtube.com/playlist?list=PLWOpwlMOhidI4u_kyGyK0EfmjxNdQOHI4"
+    },
+    {
+      "key": "jatrabari_bn",
+      "channel": "Jatrabari Madrasa / Mufti Dilawar (Bengali)",
+      "url": "https://www.youtube.com/channel/UCg5akzXic3JW9qHePtPjySQ/videos",
+      "qa_filter": true
+    },
+    {
       "key": "di_uk_short",
       "channel": "Darul Iftaa UK",
       "url": "https://www.youtube.com/playlist?list=PLPriiGxsqunvjnPZyXcoSqinHj1XE4awE"
+    },
+    {
+      "key": "di_uk_shorts",
+      "channel": "Darul Iftaa UK",
+      "url": "https://www.youtube.com/@DarulIftaaUK/shorts",
+      "qa_filter": true
     },
     {
       "key": "di_uk_videos",
@@ -105,6 +248,80 @@
       "key": "zamzam_qa",
       "channel": "ZamZam Academy",
       "url": "https://www.youtube.com/playlist?list=PLDE4DA183E55E99AB"
+    },
+    {
+      "key": "mufti_amjad_fiqhour",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKKqz6cO_0pNxA757TljNbww"
+    },
+    {
+      "key": "mufti_amjad_masail",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKIJcn32KBgwXZj-lkkASNx-"
+    },
+    {
+      "key": "mufti_amjad_biz",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKK8e9chs3DpHFV4rx3ZF4fJ"
+    },
+    {
+      "key": "mufti_amjad_finance",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKKZYyhxBgrJvpV_PTIvLULT"
+    },
+    {
+      "key": "mufti_amjad_ramadan_uk",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKJ0BX8LCe9boexIOEeucxEQ"
+    },
+    {
+      "key": "mufti_amjad_times_uk",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/playlist?list=PLZnStzBGGpKIuFC1DYYVwnyj2TEF2wbK5"
+    },
+    {
+      "key": "mufti_amjad_videos",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/channel/UCgrg3NWDT_TRt-7H1PX1Bfg/videos",
+      "qa_filter": true
+    },
+    {
+      "key": "mufti_amjad_streams",
+      "channel": "Mufti Amjad M Mohammed",
+      "url": "https://www.youtube.com/channel/UCgrg3NWDT_TRt-7H1PX1Bfg/streams",
+      "qa_filter": true
+    },
+    {
+      "key": "faraz_videos",
+      "channel": "Mufti Faraz Adam",
+      "url": "https://www.youtube.com/@muftifarazadam/videos"
+    },
+    {
+      "key": "mufti_desai_cii_qa",
+      "channel": "Mufti Ismail Desai (CII Radio)",
+      "url": "https://www.youtube.com/playlist?list=PLOnA3MyvOIP0VoXnbstUVta9RaKKPJNHZ"
+    },
+    {
+      "key": "di_mahmudiyyah_cii",
+      "channel": "Darul Iftaa Mahmudiyyah",
+      "url": "https://www.youtube.com/playlist?list=PL7lwZzvPAxTBBxW1LYMqlRWortaA0sw-c"
+    },
+    {
+      "key": "di_mahmudiyyah_videos",
+      "channel": "Darul Iftaa Mahmudiyyah",
+      "url": "https://www.youtube.com/channel/UCWTBjA3zZvoNmkVvCBem0XA/videos",
+      "qa_filter": true
+    },
+    {
+      "key": "mufti_ikram",
+      "channel": "Mufti Ikram ul Haq",
+      "url": "https://www.youtube.com/channel/UCfkqhT9ZyVgiG76ur6RcVEA/videos",
+      "qa_filter": true
+    },
+    {
+      "key": "mathabah_travel",
+      "channel": "Mathabah",
+      "url": "https://www.youtube.com/playlist?list=PLaDGkQxvXJCB4aOkpoITok4GSsaYDnR3W"
     }
   ]
 }
