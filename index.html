@@ -327,7 +327,7 @@ fieldset {
             <span class="chkbb"><input style="display:none" id="engsrch" onClick="clr();" type="checkbox">انگریزی سرچ </span>
             <span class="chkbb"><input style="display:none" id="ch" checked="" onClick="rns2()" type="checkbox">اعراب کو نظر </span>
             <span class="chkbb" style="display:none"><input style="display:none" id="od" onClick="rns2()" type="checkbox">ترتیب نظرانداز </span>
-            <span class="chkbb" style="padding-left: 14px !important;"><button id="shC" value="سرچ رزلٹ ختم" style="display:none;" onClick="if(confirm('کیا تم تلاش کئے گئے الفاظ ختم کرنا چاہتے ہو')){localStorage.removeItem('searchT');location.reload()}"><b>سرچ رزلٹ ختم </b></button><b>سرچ رزلٹ ختم </b></span>
+            <span class="chkbb" style="padding-left: 14px !important;"><button id="shC" value="سرچ رزلٹ ختم" style="display:none;" onClick="if(confirm('کیا تم تلاش کئے گئے الفاظ ختم کرنا چاہتے ہو')){localStorage.removeItem('jtr_media_qa_searchT');location.reload()}"><b>سرچ رزلٹ ختم </b></button><b>سرچ رزلٹ ختم </b></span>
             <div id="srch">
 				<span id="srch-info">تلاش کا دائرہ منتحب کریں</span>
 				<span class="some" data-load="quran.AM" onClick="dataC(this)">قرآن تفسیر</span>
@@ -367,6 +367,7 @@ fieldset {
 </body>
 </html>
 <script>
+localforage.config({ name: "JTRMediaQA", storeName: "jtr_media_qa" });
 function theRand(){
 	Words.sort(function(a,b){
 	  return a.length - b.length; //ASC, For Descending order use: b - a
@@ -394,7 +395,7 @@ document.getElementsByClassName("chkbb")[4].oncontextmenu=function clrdb(e){
 	e.preventDefault()
 	var c = confirm("کیا تم ڈاٹا دوبارہ ریلوڈ کرنا چاہتے ہو")
 	if(c){
-		localStorage.removeItem("db")
+		localStorage.removeItem("jtr_media_qa_db")
 		location.reload()
 	}
 }
@@ -403,11 +404,11 @@ if(location.href.includes("Select")){
 		$(".some").css("background","rgb(214, 227, 214)")
 		elem.style.background = "rgb(13, 233, 13)"
 		var loada = elem.getAttribute("data-load")
-		if(!localStorage.loada){
-			localStorage.loada = "1"
+		if(!localStorage.jtr_media_qa_loada){
+			localStorage.jtr_media_qa_loada = "1"
 		}
 		Words = ""
-				if(!localStorage.loada.includes(loada)){
+				if(!localStorage.jtr_media_qa_loada.includes(loada)){
 				stringData = $.ajax({
 					url: loada,
 					async: false
@@ -418,7 +419,7 @@ if(location.href.includes("Select")){
 					Words = stringData.split("\n")
 				}
 				rns2()
-				localforage.setItem(loada,stringData,function(){localStorage.loada+=loada})
+				localforage.setItem(loada,stringData,function(){localStorage.jtr_media_qa_loada+=loada})
 				}else{
 							localforage.getItem(loada).then(function(value) {
 							stringData = value;
@@ -438,7 +439,7 @@ if(location.href.includes("Select")){
 	document.getElementById("theitems").style.padding = "7";
 }
 var Words;
-if(!localStorage.db){
+if(!localStorage.jtr_media_qa_db){
 		var Words;
 		var stringData;
 		$.ajax({
@@ -471,11 +472,11 @@ if(!localStorage.db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.db="3"})
+				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="3"})
 				theRand()
 			}
 		});
-}else if(localStorage.db!="3"){
+}else if(localStorage.jtr_media_qa_db!="3"){
 		var Words;
 		var stringData;
 		$.ajax({
@@ -508,7 +509,7 @@ if(!localStorage.db){
 				}else{
 					Words = stringData.split("\n")
 				}
-				localforage.setItem("Data",stringData,function(){localStorage.db="3"})
+				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="3"})
 				theRand()
 			}
 		});
@@ -535,12 +536,12 @@ window.onscroll = function(){
 }
  function excs(data){
 		var txtToR = "|"+data.textContent;
-		var lclst = localStorage.searchT;
+		var lclst = localStorage.jtr_media_qa_searchT;
 		var nData = lclst.replace(txtToR,"");
-		localStorage.searchT = nData;
+		localStorage.jtr_media_qa_searchT = nData;
 		var tt = "";
 		var tt2 = "";
-        var dd = localStorage.getItem("searchT");
+        var dd = localStorage.getItem("jtr_media_qa_searchT");
         dd = dd.split("|")
         for (i = 0; i < dd.length; i++) {
             tt += "<span id='hrf' oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</span>&nbsp;"
@@ -727,25 +728,25 @@ window.onscroll = function(){
     function searchTT() {
 	   console.log("بسم اللہ الرحمن الرحیم");
         var ee = $("#txt")[0].value;
-        if (localStorage.getItem("searchT")) {
-            var aa = localStorage.getItem("searchT");
+        if (localStorage.getItem("jtr_media_qa_searchT")) {
+            var aa = localStorage.getItem("jtr_media_qa_searchT");
             if (ee != "") {
-                if (localStorage.getItem("searchT").includes(ee)) {
+                if (localStorage.getItem("jtr_media_qa_searchT").includes(ee)) {
 
                 } else {
                     var gg = aa + "|" + ee;
-                    localStorage.setItem("searchT", gg);
+                    localStorage.setItem("jtr_media_qa_searchT", gg);
                 }
             } else {
 
             }
         } else {
             var ff = "اللہ اکبر|محمد رسول اللہ|نماز کس/کیس/طریق&جمع فر۔ض/وق'ت/شر،ط/و'ج'ب"
-            localStorage.setItem("searchT", ff);
+            localStorage.setItem("jtr_media_qa_searchT", ff);
         }
         var tt = "";
 		var tt2 = "";
-        var dd = localStorage.getItem("searchT");
+        var dd = localStorage.getItem("jtr_media_qa_searchT");
         dd = dd.split("|")
         for (i = 0; i < dd.length; i++) {
             tt += "<span id='hrf' oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</span>&nbsp;"

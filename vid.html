@@ -1,44 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>JTR Media Q&amp;A</title>
 <style>
-video {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+* {
+    box-sizing: border-box;
 }
-.rapper {
-    text-align: center;
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
 }
-
-button {
-    width: 95%;
-    height: 50px;
-    position: relative;
+.player-wrap {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+iframe, video {
+    flex: 1 1 auto;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #000;
+}
+.bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 12px;
+    background: #111;
+    font-size: 13px;
+}
+.title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #ddd;
+}
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+.actions a, .actions button {
+    color: #9cc2ff;
+    background: transparent;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.actions a:hover, .actions button:hover {
+    background: #222;
 }
 </style>
-<script src="jquery.min.js"></script>
-<meta content="text/html; charset=utf-8" http-equiv=Content-Type>
+</head>
 <body>
-</body>
+<div class="player-wrap" id="wrap"></div>
 <script>
-function getUrlVars() {
-    var vars = {};
-    var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
-        vars[key] = value;
-    });
-    return vars;
+function getParam(name) {
+    var params = new URLSearchParams(window.location.search);
+    return params.get(name) || "";
 }
-var youtube= decodeURIComponent(getUrlVars()["ytube"] || "");
-var mytext = getUrlVars()["video"] || "";
-mytext = decodeURIComponent(mytext).replace(/\s{0,4}\?/,"?").replace(/(.*)\?.*/,"$1")
-mytext = mytext+".mp4"
-console.log(decodeURI(mytext))
-mytext = "file://D:/Short Clips Aap Kay Masail Live Transmission/"+decodeURI(mytext)
-console.log(mytext)
-thedata = '<video controls autoplay width="95%"><source src="'+mytext+'" type="video/mp4"></video>';
-document.getElementsByTagName("body")[0].innerHTML = thedata
-document.getElementsByTagName("body")[0].innerHTML += "<div class='rapper'><button onclick=\"document.getElementsByTagName('video')[0].playbackRate=1.8\">Speed</button></div>"
-setTimeout(function(){
-	if(document.getElementsByTagName("video")[0].readyState!=4){
-		location.href = youtube;
-	}
-},2800)
+
+function extractYouTubeInfo(rawUrl) {
+    var idMatch = rawUrl.match(/(?:[?&]v=|youtu\.be\/|\/embed\/|\/shorts\/)([\w-]{11})/);
+    var tMatch = rawUrl.match(/[?&]t=(\d+)s?/);
+    return {
+        id: idMatch ? idMatch[1] : "",
+        start: tMatch ? tMatch[1] : ""
+    };
+}
+
+function renderBar(title, youtubeUrl, videoEl) {
+    var bar = document.createElement("div");
+    bar.className = "bar";
+    var titleEl = document.createElement("span");
+    titleEl.className = "title";
+    titleEl.dir = "auto";
+    titleEl.textContent = title;
+    bar.appendChild(titleEl);
+    var actions = document.createElement("div");
+    actions.className = "actions";
+    if (videoEl) {
+        var speedBtn = document.createElement("button");
+        speedBtn.type = "button";
+        speedBtn.textContent = "1.8x Speed";
+        speedBtn.onclick = function() {
+            videoEl.playbackRate = videoEl.playbackRate === 1.8 ? 1 : 1.8;
+            speedBtn.textContent = videoEl.playbackRate === 1.8 ? "1x Speed" : "1.8x Speed";
+        };
+        actions.appendChild(speedBtn);
+    }
+    if (youtubeUrl) {
+        var link = document.createElement("a");
+        link.href = youtubeUrl;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Open on YouTube";
+        actions.appendChild(link);
+    }
+    bar.appendChild(actions);
+    return bar;
+}
+
+var wrap = document.getElementById("wrap");
+var youtube = getParam("ytube");
+var rawTitle = getParam("video");
+if (rawTitle) {
+    document.title = rawTitle;
+}
+
+function showEmbed() {
+    wrap.innerHTML = "";
+    var info = extractYouTubeInfo(youtube);
+    if (!info.id) {
+        if (youtube) {
+            location.href = youtube;
+        }
+        return;
+    }
+    var embedUrl = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(info.id) + "?autoplay=1&rel=0&playsinline=1";
+    if (info.start) {
+        embedUrl += "&start=" + encodeURIComponent(info.start);
+    }
+    var iframe = document.createElement("iframe");
+    iframe.src = embedUrl;
+    iframe.title = rawTitle || "Video";
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    iframe.allowFullscreen = true;
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+    wrap.appendChild(iframe);
+    wrap.appendChild(renderBar(rawTitle, youtube, null));
+}
+
+function showLocalOrEmbed() {
+    var cleanName = rawTitle.replace(/\s{0,4}\?/, "?").replace(/(.*)\?.*/, "$1") + ".mp4";
+    var localSrc = "file://D:/Short Clips Aap Kay Masail Live Transmission/" + cleanName;
+    var video = document.createElement("video");
+    video.controls = true;
+    video.autoplay = true;
+    var source = document.createElement("source");
+    source.src = localSrc;
+    source.type = "video/mp4";
+    var fellBack = false;
+    function fallback() {
+        if (fellBack) {
+            return;
+        }
+        fellBack = true;
+        showEmbed();
+    }
+    source.addEventListener("error", fallback);
+    video.addEventListener("error", fallback);
+    video.appendChild(source);
+    wrap.appendChild(video);
+    wrap.appendChild(renderBar(rawTitle, youtube, video));
+    setTimeout(function() {
+        if (video.readyState < 2) {
+            fallback();
+        }
+    }, 1500);
+}
+
+if (location.protocol === "file:") {
+    showLocalOrEmbed();
+} else {
+    showEmbed();
+}
 </script>
+</body>
+</html>

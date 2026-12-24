@@ -300,14 +300,14 @@ def validate_lines(lines, cfg):
 
 def bump_db_version():
     txt = open(INDEX_PATH, "r", encoding="utf-8").read()
-    m = re.search(r'localStorage\.db="(\d+)"', txt)
+    m = re.search(r'localStorage\.jtr_media_qa_db="(\d+)"', txt)
     if not m:
-        print("bump_db: localStorage.db assignment not found")
+        print("bump_db: localStorage.jtr_media_qa_db assignment not found")
         return False
     old_v = int(m.group(1))
     new_v = str(old_v + 1)
-    txt2 = txt.replace(f'localStorage.db="{old_v}"', f'localStorage.db="{new_v}"')
-    txt2 = txt2.replace(f'localStorage.db!="{old_v}"', f'localStorage.db!="{new_v}"')
+    txt2 = txt.replace(f'localStorage.jtr_media_qa_db="{old_v}"', f'localStorage.jtr_media_qa_db="{new_v}"')
+    txt2 = txt2.replace(f'localStorage.jtr_media_qa_db!="{old_v}"', f'localStorage.jtr_media_qa_db!="{new_v}"')
     if txt2 != txt:
         open(INDEX_PATH, "w", encoding="utf-8", newline="").write(txt2)
         print(f"bump_db: {old_v} -> {new_v}")
