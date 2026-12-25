@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="ur" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0B6E4F">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="Description" content="Maktabatullah &amp; JTR Media Q&amp;A regex search engine for Deobandi Hanafi fatwa, fiqh, and masail Q&amp;A videos (مکتبہ جبریل سرچ)">
@@ -14,27 +14,31 @@
 <script src="localforage.js"></script>
 <style>
 :root {
-    --bg: #f3f7f5;
+    --bg: #f6f8f7;
+    --bg-glass: rgba(246, 248, 247, 0.94);
     --surface: #ffffff;
-    --surface-2: #eaf2ee;
-    --surface-3: #dfece6;
-    --border: #d6e3dc;
-    --text: #12211a;
-    --text-2: #3b5247;
-    --muted: #60786c;
+    --surface-glass: rgba(255, 255, 255, 0.94);
+    --surface-2: #f0f4f2;
+    --surface-3: #e4ece8;
+    --border: #dfe7e3;
+    --border-soft: #ebf0ed;
+    --text: #111c17;
+    --text-2: #3b4f45;
+    --muted: #62756b;
     --primary: #0b6e4f;
-    --primary-hover: #095b41;
-    --primary-soft: #e3f4ec;
-    --primary-ink: #074733;
+    --primary-hover: #085940;
+    --primary-soft: #e6f5ee;
+    --primary-border: #8fd3b8;
+    --primary-ink: #074c36;
     --accent: #b45309;
     --accent-soft: #fef3c7;
     --mark-bg: #fde047;
     --mark-text: #111827;
     --danger: #dc2626;
     --danger-soft: #fee2e2;
-    --shadow-sm: 0 1px 2px rgba(11, 45, 32, 0.06);
-    --shadow-md: 0 6px 20px rgba(11, 45, 32, 0.08);
-    --shadow-lg: 0 16px 40px rgba(8, 28, 20, 0.22);
+    --shadow-sm: 0 1px 3px rgba(15, 35, 25, 0.06);
+    --shadow-md: 0 4px 16px rgba(15, 35, 25, 0.08);
+    --shadow-lg: 0 16px 40px rgba(8, 28, 20, 0.2);
     --radius-sm: 10px;
     --radius-md: 16px;
     --radius-lg: 22px;
@@ -42,20 +46,24 @@
     --font-urdu: "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", "Nafees Web Naskh", "Segoe UI", Tahoma, sans-serif;
     --urdu-scale: 1;
     --tabbar-h: 64px;
-    --topbar-h: 58px;
+    --topbar-h: 56px;
 }
 [data-theme="dark"] {
     --bg: #0c1411;
-    --surface: #131e19;
-    --surface-2: #1b2a23;
-    --surface-3: #23362d;
-    --border: #263a31;
+    --bg-glass: rgba(12, 20, 17, 0.94);
+    --surface: #141f1a;
+    --surface-glass: rgba(20, 31, 26, 0.94);
+    --surface-2: #1c2b24;
+    --surface-3: #24372e;
+    --border: #283c32;
+    --border-soft: #1f3028;
     --text: #eef5f1;
-    --text-2: #b9ccc2;
-    --muted: #849c90;
+    --text-2: #bccfc5;
+    --muted: #869e92;
     --primary: #22c58b;
     --primary-hover: #2bd99b;
     --primary-soft: rgba(34, 197, 139, 0.14);
+    --primary-border: rgba(34, 197, 139, 0.45);
     --primary-ink: #7ef3c7;
     --accent: #f59e0b;
     --accent-soft: rgba(245, 158, 11, 0.16);
@@ -64,23 +72,29 @@
     --danger: #f87171;
     --danger-soft: rgba(248, 113, 113, 0.15);
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.42);
     --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.65);
 }
 [data-urdu-font="naskh"] {
     --font-urdu: "Nafees Web Naskh", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
 }
-* {
+*, *::before, *::after {
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
 }
-html, body {
+html {
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+}
+body {
     margin: 0;
     padding: 0;
     background: var(--bg);
     color: var(--text);
     font-family: var(--font-ui);
-    min-height: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
 }
@@ -91,40 +105,27 @@ button, input, select, textarea {
 .hidden {
     display: none !important;
 }
-.sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    border: 0;
-}
 .app-shell {
     min-height: 100vh;
-    padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 16px);
+    min-height: 100dvh;
+    padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 20px);
 }
 .topbar {
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 40;
-    height: calc(var(--topbar-h) + env(safe-area-inset-top));
-    padding-top: env(safe-area-inset-top);
-    background: color-mix(in srgb, var(--surface) 88%, transparent);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background: var(--surface);
     border-bottom: 1px solid var(--border);
+    padding-top: env(safe-area-inset-top);
 }
 .topbar-inner {
-    max-width: 1040px;
+    max-width: 960px;
     height: var(--topbar-h);
     margin: 0 auto;
-    padding: 0 14px;
+    padding: 0 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
+    gap: 8px;
 }
 .brand {
     display: flex;
@@ -132,6 +133,7 @@ button, input, select, textarea {
     gap: 10px;
     min-width: 0;
     cursor: pointer;
+    flex: 1 1 auto;
 }
 .brand-logo {
     width: 34px;
@@ -167,12 +169,13 @@ button, input, select, textarea {
     background: var(--surface-2);
     padding: 4px;
     border-radius: 14px;
+    flex-shrink: 0;
 }
 .desktop-nav-btn {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 7px 14px;
+    padding: 7px 13px;
     border: 0;
     border-radius: 10px;
     background: transparent;
@@ -180,6 +183,7 @@ button, input, select, textarea {
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
+    white-space: nowrap;
     transition: background 0.15s, color 0.15s;
 }
 .desktop-nav-btn.active {
@@ -197,8 +201,8 @@ button, input, select, textarea {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
     border-radius: 12px;
     border: 1px solid var(--border);
     background: var(--surface);
@@ -206,34 +210,42 @@ button, input, select, textarea {
     cursor: pointer;
     transition: background 0.15s, color 0.15s, border-color 0.15s;
     text-decoration: none;
+    flex-shrink: 0;
 }
 .icon-btn:hover {
     background: var(--surface-2);
     color: var(--primary);
 }
 .main-wrap {
-    max-width: 1040px;
+    max-width: 960px;
     margin: 0 auto;
-    padding: 12px 14px 24px;
+    padding: 0 12px 24px;
 }
-.search-dock {
+.search-sticky {
     position: sticky;
-    top: calc(var(--topbar-h) + env(safe-area-inset-top));
-    z-index: 30;
-    background: color-mix(in srgb, var(--bg) 94%, transparent);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    padding: 8px 0 10px;
-    margin: -8px 0 6px;
+    top: 0;
+    z-index: 35;
+    background: var(--bg-glass);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: calc(8px + env(safe-area-inset-top)) 0 8px;
+    margin: 0 -12px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s;
+}
+.search-sticky.is-stuck {
+    border-bottom-color: var(--border);
 }
 .search-box {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 4px;
     background: var(--surface);
     border: 1.5px solid var(--border);
-    border-radius: 18px;
-    padding: 6px 8px 6px 12px;
+    border-radius: 16px;
+    padding: 5px 6px 5px 10px;
     box-shadow: var(--shadow-md);
     transition: border-color 0.15s, box-shadow 0.15s;
 }
@@ -245,15 +257,18 @@ button, input, select, textarea {
     color: var(--primary);
     flex-shrink: 0;
     display: flex;
+    padding-right: 2px;
 }
 #txt {
-    flex: 1;
+    flex: 1 1 auto;
     min-width: 0;
+    width: 100%;
     border: 0;
     outline: 0;
     background: transparent;
     font-size: 16px;
-    padding: 8px 6px;
+    line-height: 1.4;
+    padding: 8px 4px;
     color: var(--text);
     font-family: var(--font-ui), var(--font-urdu);
 }
@@ -266,10 +281,10 @@ button, input, select, textarea {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     border: 0;
-    border-radius: 12px;
+    border-radius: 11px;
     background: transparent;
     color: var(--muted);
     cursor: pointer;
@@ -294,10 +309,11 @@ button, input, select, textarea {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    height: 38px;
-    padding: 0 14px;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 10px;
     border: 0;
-    border-radius: 13px;
+    border-radius: 12px;
     background: var(--primary);
     color: #fff;
     font-size: 13px;
@@ -310,41 +326,47 @@ button, input, select, textarea {
     background: var(--primary-hover);
 }
 .search-go-btn:active {
-    transform: scale(0.97);
+    transform: scale(0.96);
+}
+.search-go-label {
+    display: none;
 }
 .filter-within-wrap {
     margin-top: 8px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 4px 10px;
+    border-radius: 13px;
+    padding: 3px 8px 3px 10px;
 }
 .filter-within-wrap.disabled-bar {
     display: none;
 }
 #txtR {
-    flex: 1;
+    flex: 1 1 auto;
     min-width: 0;
+    width: 100%;
     border: 0;
     outline: 0;
     background: transparent;
-    font-size: 14px;
+    font-size: 15px;
     padding: 7px 4px;
     color: var(--text);
     font-family: var(--font-ui), var(--font-urdu);
 }
 #txtR::placeholder {
     color: var(--muted);
+    font-size: 13px;
 }
 .chip-row {
     display: flex;
     align-items: center;
     gap: 8px;
     overflow-x: auto;
-    padding: 8px 2px 4px;
+    -webkit-overflow-scrolling: touch;
+    padding: 6px 2px 6px;
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
@@ -355,7 +377,8 @@ button, input, select, textarea {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 7px 13px;
+    min-height: 36px;
+    padding: 6px 13px;
     border-radius: 999px;
     border: 1px solid var(--border);
     background: var(--surface);
@@ -365,7 +388,7 @@ button, input, select, textarea {
     white-space: nowrap;
     cursor: pointer;
     flex-shrink: 0;
-    transition: all 0.15s;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 .topic-chip:hover {
     border-color: var(--primary);
@@ -380,56 +403,97 @@ button, input, select, textarea {
     font-family: var(--font-urdu);
     font-size: 15px;
     font-weight: 400;
+    line-height: 1.2;
 }
-.controls-bar {
+.results-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
     gap: 8px;
-    margin: 8px 0 10px;
-}
-.status-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--text-2);
+    margin: 4px 0 8px;
 }
 #cnt {
     color: var(--primary-ink);
     background: var(--primary-soft);
-    padding: 4px 11px;
+    padding: 5px 12px;
     border-radius: 999px;
     font-size: 12px;
     font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
-.controls-actions {
+.header-quick-btns {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 6px;
+    flex-shrink: 0;
 }
-.pill-select, .pill-btn {
+.filters-strip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 2px 2px 10px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.filters-strip::-webkit-scrollbar {
+    display: none;
+}
+.select-wrap {
+    position: relative;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    height: 34px;
+    flex-shrink: 0;
+}
+.pill-select {
+    appearance: none;
+    -webkit-appearance: none;
+    height: 36px;
+    padding: 0 30px 0 12px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-2);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: 0;
+    max-width: 195px;
+    text-overflow: ellipsis;
+}
+.pill-select:focus {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+.select-chevron {
+    position: absolute;
+    right: 9px;
+    pointer-events: none;
+    color: var(--muted);
+    display: flex;
+}
+.pill-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 36px;
     padding: 0 11px;
     border-radius: 11px;
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--text-2);
-    font-size: 12px;
+    font-size: 12.5px;
     font-weight: 600;
     cursor: pointer;
-    max-width: 175px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
-.pill-select {
-    outline: 0;
-}
-.pill-btn:hover, .pill-select:focus {
+.pill-btn:hover {
     border-color: var(--primary);
     color: var(--primary);
 }
@@ -442,7 +506,7 @@ button, input, select, textarea {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 12px;
+    padding: 13px;
     margin-bottom: 12px;
     box-shadow: var(--shadow-sm);
 }
@@ -450,6 +514,7 @@ button, input, select, textarea {
     border: 0;
     margin: 0;
     padding: 0;
+    min-width: 0;
 }
 .options-panel legend {
     font-size: 12px;
@@ -461,6 +526,7 @@ button, input, select, textarea {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
     width: 100%;
 }
 #theitems {
@@ -473,7 +539,8 @@ button, input, select, textarea {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 7px 12px;
+    min-height: 36px;
+    padding: 6px 12px;
     border-radius: 999px;
     border: 1px solid var(--border);
     background: var(--surface-2);
@@ -482,7 +549,7 @@ button, input, select, textarea {
     font-weight: 600;
     cursor: pointer;
     user-select: none;
-    transition: all 0.15s;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 .chkbb input {
     display: none;
@@ -497,13 +564,10 @@ button, input, select, textarea {
     border-color: transparent;
     color: var(--danger);
 }
-.chkbb-danger:hover {
-    filter: brightness(0.95);
-}
 .regex-bar {
     margin-top: 10px;
     padding-top: 10px;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--border-soft);
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -513,12 +577,14 @@ button, input, select, textarea {
     font-size: 11px;
     font-weight: 700;
     color: var(--muted);
-    margin-right: 4px;
+    width: 100%;
+    margin-bottom: 2px;
 }
 .rx-key {
     display: inline-flex;
     align-items: center;
     gap: 4px;
+    min-height: 34px;
     padding: 5px 10px;
     border-radius: 9px;
     border: 1px solid var(--border);
@@ -540,7 +606,7 @@ button, input, select, textarea {
 #srch {
     margin-top: 12px;
     padding-top: 10px;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--border-soft);
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
@@ -556,7 +622,8 @@ button, input, select, textarea {
 .some {
     display: inline-flex;
     align-items: center;
-    padding: 6px 12px;
+    min-height: 36px;
+    padding: 5px 12px;
     border-radius: 999px;
     border: 1px solid var(--border);
     background: var(--surface-2);
@@ -575,21 +642,26 @@ button, input, select, textarea {
     align-items: center;
     gap: 6px;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
     padding: 2px 0 8px;
     scrollbar-width: none;
 }
 #searchT::-webkit-scrollbar {
     display: none;
 }
+#searchT:empty {
+    display: none;
+}
 .hist-chip {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 5px 10px;
+    gap: 4px;
+    min-height: 32px;
+    padding: 4px 10px;
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--border);
-    font-size: 12px;
+    font-size: 12.5px;
     color: var(--text-2);
     white-space: nowrap;
     flex-shrink: 0;
@@ -606,12 +678,16 @@ button, input, select, textarea {
     background: transparent;
     color: var(--muted);
     cursor: pointer;
-    padding: 0 2px;
+    width: 22px;
+    height: 22px;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
+    border-radius: 50%;
 }
 .hist-chip-del:hover {
     color: var(--danger);
+    background: var(--danger-soft);
 }
 #div {
     display: flex;
@@ -622,13 +698,14 @@ button, input, select, textarea {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 14px 15px;
+    padding: 14px;
     box-shadow: var(--shadow-sm);
-    transition: border-color 0.15s, transform 0.12s, box-shadow 0.15s;
-    position: relative;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    max-width: 100%;
+    overflow-wrap: anywhere;
 }
 .qa-card:hover {
-    border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+    border-color: var(--primary-border);
     box-shadow: var(--shadow-md);
 }
 .qa-card-main {
@@ -641,26 +718,32 @@ button, input, select, textarea {
     direction: rtl;
     text-align: right;
     font-family: var(--font-urdu);
-    font-size: calc(21px * var(--urdu-scale));
-    line-height: 1.85;
+    font-size: calc(clamp(18px, 4.6vw, 22px) * var(--urdu-scale));
+    line-height: 2.08;
     color: var(--text);
     word-spacing: 2px;
     margin: 0 0 6px;
+    padding: 2px 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 .qa-latin {
     direction: ltr;
     text-align: left;
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 13.5px;
+    line-height: 1.55;
     color: var(--text-2);
     margin: 0 0 10px;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 .qa-plain {
     direction: auto;
     font-family: var(--font-urdu);
-    font-size: calc(19px * var(--urdu-scale));
-    line-height: 1.75;
+    font-size: calc(clamp(17px, 4.2vw, 20px) * var(--urdu-scale));
+    line-height: 1.95;
     margin: 0 0 10px;
+    overflow-wrap: anywhere;
 }
 .theQ {
     display: block;
@@ -684,8 +767,8 @@ button, input, select, textarea {
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 8px;
-    padding-top: 8px;
-    border-top: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+    padding-top: 9px;
+    border-top: 1px solid var(--border-soft);
 }
 .qa-badges {
     display: flex;
@@ -693,6 +776,7 @@ button, input, select, textarea {
     flex-wrap: wrap;
     gap: 6px;
     min-width: 0;
+    flex: 1 1 180px;
 }
 .badge {
     display: inline-flex;
@@ -704,7 +788,7 @@ button, input, select, textarea {
     font-weight: 600;
     background: var(--surface-2);
     color: var(--text-2);
-    max-width: 240px;
+    max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -720,15 +804,18 @@ button, input, select, textarea {
 .qa-actions {
     display: flex;
     align-items: center;
-    gap: 4px;
+    flex-wrap: wrap;
+    gap: 6px;
     flex-shrink: 0;
+    margin-left: auto;
 }
 .card-act-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
-    height: 34px;
+    min-width: 36px;
+    height: 36px;
     padding: 0 10px;
     border-radius: 10px;
     border: 1px solid var(--border);
@@ -737,7 +824,7 @@ button, input, select, textarea {
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.15s;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
 .card-act-btn:hover {
     border-color: var(--primary);
@@ -753,17 +840,19 @@ button, input, select, textarea {
     background: var(--primary);
     border-color: var(--primary);
     color: #fff;
+    padding: 0 12px;
 }
 .card-act-btn.play-btn:hover {
     background: var(--primary-hover);
 }
 .note-box {
-    margin-top: 8px;
-    padding: 8px 10px;
+    margin: 0 0 10px;
+    padding: 8px 11px;
     border-radius: 10px;
     background: var(--surface-2);
     font-size: 13px;
     color: var(--text-2);
+    line-height: 1.5;
 }
 #more {
     display: flex;
@@ -771,13 +860,14 @@ button, input, select, textarea {
     justify-content: center;
     gap: 8px;
     width: 100%;
-    padding: 14px;
+    min-height: 48px;
+    padding: 12px 16px;
     margin-top: 4px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border);
     background: var(--surface);
     color: var(--primary);
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
     cursor: pointer;
     box-shadow: var(--shadow-sm);
@@ -790,13 +880,13 @@ button, input, select, textarea {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
-    padding: 28px 20px;
+    padding: 26px 18px;
     text-align: center;
     box-shadow: var(--shadow-sm);
 }
 .state-card h3 {
-    margin: 10px 0 6px;
-    font-size: 18px;
+    margin: 6px 0 6px;
+    font-size: 17px;
 }
 .state-card p {
     margin: 0 0 16px;
@@ -806,7 +896,7 @@ button, input, select, textarea {
 }
 .progress-track {
     width: 100%;
-    max-width: 340px;
+    max-width: 320px;
     height: 8px;
     background: var(--surface-2);
     border-radius: 999px;
@@ -824,8 +914,9 @@ button, input, select, textarea {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 7px;
-    padding: 10px 16px;
+    gap: 6px;
+    min-height: 40px;
+    padding: 8px 14px;
     border-radius: 12px;
     border: 1px solid var(--border);
     background: var(--surface-2);
@@ -834,6 +925,7 @@ button, input, select, textarea {
     font-weight: 600;
     cursor: pointer;
     text-decoration: none;
+    white-space: nowrap;
 }
 .btn-primary {
     background: var(--primary);
@@ -850,27 +942,37 @@ button, input, select, textarea {
 }
 .tab-section {
     display: none;
+    padding-top: 12px;
 }
 .tab-section.active {
     display: block;
 }
+#tab-search {
+    padding-top: 0;
+}
 .section-head {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 10px;
-    margin: 4px 0 14px;
+    margin: 0 0 14px;
 }
 .section-title {
     margin: 0;
-    font-size: 19px;
+    font-size: 18px;
     font-weight: 700;
 }
 .section-sub {
-    margin: 2px 0 0;
+    margin: 3px 0 0;
     font-size: 13px;
     color: var(--muted);
+}
+.head-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 .settings-grid {
     display: grid;
@@ -881,7 +983,7 @@ button, input, select, textarea {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
-    padding: 16px;
+    padding: 15px;
     box-shadow: var(--shadow-sm);
 }
 .setting-card h3 {
@@ -896,9 +998,10 @@ button, input, select, textarea {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
     padding: 10px 0;
-    border-bottom: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+    border-bottom: 1px solid var(--border-soft);
 }
 .setting-row:last-child {
     border-bottom: 0;
@@ -923,7 +1026,8 @@ button, input, select, textarea {
     border: 0;
     background: transparent;
     color: var(--text-2);
-    padding: 6px 11px;
+    min-height: 32px;
+    padding: 5px 11px;
     border-radius: 8px;
     font-size: 12px;
     font-weight: 600;
@@ -933,6 +1037,11 @@ button, input, select, textarea {
     background: var(--surface);
     color: var(--primary);
     box-shadow: var(--shadow-sm);
+}
+#fontScaleRange {
+    width: 145px;
+    max-width: 100%;
+    accent-color: var(--primary);
 }
 .guide-grid {
     display: grid;
@@ -946,7 +1055,6 @@ button, input, select, textarea {
     padding: 14px;
     display: flex;
     align-items: flex-start;
-    justify-content: space-between;
     gap: 12px;
 }
 .guide-sym {
@@ -974,25 +1082,26 @@ button, input, select, textarea {
 }
 .guide-ur {
     font-family: var(--font-urdu);
-    font-size: 17px;
+    font-size: 18px;
+    line-height: 1.9;
     direction: rtl;
     text-align: right;
     color: var(--text-2);
 }
 .stat-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
     margin-bottom: 12px;
 }
 .stat-box {
     background: var(--surface-2);
     border-radius: 12px;
-    padding: 10px;
+    padding: 10px 6px;
     text-align: center;
 }
 .stat-val {
-    font-size: 17px;
+    font-size: clamp(14px, 4vw, 18px);
     font-weight: 800;
     color: var(--primary);
 }
@@ -1009,10 +1118,17 @@ button, input, select, textarea {
     z-index: 45;
     height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
     padding-bottom: env(safe-area-inset-bottom);
-    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    background: var(--surface-glass);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: center;
+}
+.bottom-tabs-inner {
+    width: 100%;
+    max-width: 560px;
+    height: var(--tabbar-h);
     display: grid;
     grid-template-columns: repeat(4, 1fr);
 }
@@ -1024,7 +1140,7 @@ button, input, select, textarea {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 4px;
+    gap: 3px;
     font-size: 11px;
     font-weight: 600;
     cursor: pointer;
@@ -1047,8 +1163,8 @@ button, input, select, textarea {
 }
 .tab-badge {
     position: absolute;
-    top: 6px;
-    right: calc(50% - 22px);
+    top: 5px;
+    right: calc(50% - 24px);
     min-width: 17px;
     height: 17px;
     padding: 0 5px;
@@ -1061,23 +1177,52 @@ button, input, select, textarea {
     align-items: center;
     justify-content: center;
 }
+.fab-top {
+    position: fixed;
+    right: 16px;
+    bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 14px);
+    z-index: 42;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: var(--shadow-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+}
+.fab-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
 .modal-backdrop {
     position: fixed;
     inset: 0;
     z-index: 80;
     background: rgba(6, 16, 12, 0.72);
     backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     display: none;
     align-items: flex-end;
     justify-content: center;
+    overscroll-behavior: contain;
 }
 .modal-backdrop.open {
     display: flex;
 }
 .player-sheet {
     width: 100%;
-    max-width: 920px;
-    max-height: 94vh;
+    max-width: 880px;
+    max-height: 92vh;
+    max-height: 92dvh;
     background: var(--surface);
     border-radius: 22px 22px 0 0;
     overflow: hidden;
@@ -1085,6 +1230,9 @@ button, input, select, textarea {
     flex-direction: column;
     box-shadow: var(--shadow-lg);
     animation: slideUp 0.2s ease-out;
+}
+.note-sheet {
+    max-width: 520px;
 }
 @keyframes slideUp {
     from { transform: translateY(24px); opacity: 0; }
@@ -1096,6 +1244,7 @@ button, input, select, textarea {
     border-radius: 999px;
     background: var(--border);
     margin: 8px auto 4px;
+    flex-shrink: 0;
 }
 .sheet-head {
     display: flex;
@@ -1104,6 +1253,7 @@ button, input, select, textarea {
     gap: 10px;
     padding: 6px 14px 10px;
     border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
 }
 .sheet-head-title {
     font-size: 14px;
@@ -1118,6 +1268,7 @@ button, input, select, textarea {
     width: 100%;
     padding-top: 56.25%;
     background: #000;
+    flex-shrink: 0;
 }
 .video-aspect iframe {
     position: absolute;
@@ -1127,14 +1278,33 @@ button, input, select, textarea {
     border: 0;
 }
 .sheet-body {
-    padding: 14px 16px calc(16px + env(safe-area-inset-bottom));
+    padding: 14px 16px calc(18px + env(safe-area-inset-bottom));
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
 }
 .sheet-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 12px;
+}
+.note-textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.5;
+    resize: vertical;
+    outline: 0;
+}
+.note-textarea:focus {
+    border-color: var(--primary);
+    background: var(--surface);
 }
 .toast {
     position: fixed;
@@ -1161,15 +1331,63 @@ button, input, select, textarea {
     opacity: 1;
     transform: translateX(-50%) translateY(0);
 }
-@media (min-width: 768px) {
+@media (min-width: 600px) {
+    .main-wrap {
+        padding: 0 18px 28px;
+    }
+    .topbar-inner {
+        padding: 0 18px;
+    }
+    .search-sticky {
+        margin: 0 -18px;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+    .search-go-btn {
+        padding: 0 16px;
+    }
+    .search-go-label {
+        display: inline;
+    }
+    .qa-card {
+        padding: 16px 18px;
+    }
+    .settings-grid, .guide-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .regex-label {
+        width: auto;
+        margin-bottom: 0;
+        margin-right: 4px;
+    }
+}
+@media (min-width: 860px) {
     .app-shell {
-        padding-bottom: 32px;
+        padding-bottom: 36px;
+    }
+    .topbar {
+        position: sticky;
+        top: 0;
+        background: var(--surface-glass);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+    }
+    .brand {
+        flex: 0 1 auto;
     }
     .desktop-nav {
         display: inline-flex;
     }
     .bottom-tabs {
         display: none;
+    }
+    .search-sticky {
+        top: var(--topbar-h);
+        padding-top: 10px;
+    }
+    .fab-top {
+        bottom: 24px;
+        right: 24px;
     }
     .modal-backdrop {
         align-items: center;
@@ -1180,9 +1398,6 @@ button, input, select, textarea {
     }
     .sheet-handle {
         display: none;
-    }
-    .settings-grid, .guide-grid {
-        grid-template-columns: 1fr 1fr;
     }
     .toast {
         bottom: 24px;
@@ -1218,12 +1433,12 @@ button, input, select, textarea {
                 </button>
                 <button type="button" class="desktop-nav-btn" data-tab="guide" onclick="switchTab('guide')">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                    <span>Guide &amp; Settings</span>
+                    <span>Guide</span>
                 </button>
             </nav>
 
             <div class="topbar-actions">
-                <button type="button" class="icon-btn" id="themeBtn" onclick="cycleTheme()" title="Toggle Theme" aria-label="Toggle Theme">
+                <button type="button" class="icon-btn" id="themeBtn" onclick="cycleTheme()" title="Toggle Light / Dark Theme" aria-label="Toggle Light or Dark Theme">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
                 </button>
                 <a class="icon-btn" href="help.html" title="Search Help Guide" aria-label="Open Help Page">
@@ -1235,24 +1450,27 @@ button, input, select, textarea {
 
     <main class="main-wrap">
         <section id="tab-search" class="tab-section active">
-            <div class="search-dock">
+            <div class="search-sticky" id="searchSticky">
                 <div id="theInputs">
                     <div class="search-box">
                         <span class="search-icon" aria-hidden="true">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                         </span>
-                        <input type="text" id="txt" dir="auto" autocomplete="off" spellcheck="false" placeholder="Loading صرف کچھ سیکنڈ انتظار..." aria-label="Search fatwas in Urdu, Roman Urdu, or English">
+                        <input type="text" id="txt" dir="auto" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Loading صرف کچھ سیکنڈ انتظار..." aria-label="Search fatwas in Urdu, Roman Urdu, or English">
                         <button type="button" class="search-mini-btn hidden" id="clearTxtBtn" onclick="clearSearchInput()" title="Clear search" aria-label="Clear search">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
                         </button>
                         <button type="button" class="search-mini-btn" id="voiceBtn" onclick="toggleVoiceSearch()" title="Voice Search (Urdu/English)" aria-label="Voice Search">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
                         </button>
-                        <button type="button" class="search-go-btn" onclick="runUserSearch()">Search</button>
+                        <button type="button" class="search-go-btn" onclick="runUserSearch()" aria-label="Run search">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <span class="search-go-label">Search</span>
+                        </button>
                     </div>
 
                     <div class="filter-within-wrap disabled-bar" id="filterWithinWrap">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted);flex-shrink:0" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted);flex-shrink:0" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
                         <input type="text" id="txtR" dir="auto" autocomplete="off" placeholder="Filter within results... (تلاش کو فلٹر کریں)" disabled="disabled" oninput="rns3()" aria-label="Filter within current results">
                         <button type="button" class="search-mini-btn hidden" id="clearFilterBtn" onclick="clearResultFilter()" title="Clear filter" aria-label="Clear filter">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -1260,30 +1478,14 @@ button, input, select, textarea {
                     </div>
                 </div>
                 <input type="hidden" id="txtH">
-
-                <div class="chip-row" id="topicChips" aria-label="Quick fiqh topics"></div>
             </div>
 
+            <div class="chip-row" id="topicChips" aria-label="Quick fiqh topics"></div>
             <div id="searchT" aria-label="Recent searches"></div>
 
-            <div class="controls-bar">
-                <div class="status-pill">
-                    <span id="cnt">Loading database...</span>
-                </div>
-                <div class="controls-actions">
-                    <select class="pill-select" id="scholarFilter" onchange="applyPostFilters()" aria-label="Filter by scholar">
-                        <option value="">All Scholars</option>
-                    </select>
-                    <select class="pill-select" id="typeFilter" onchange="applyPostFilters()" aria-label="Filter by clip type">
-                        <option value="all">All Formats</option>
-                        <option value="timestamp">Timestamped Q&amp;A</option>
-                        <option value="clip">Standalone Clips</option>
-                    </select>
-                    <select class="pill-select" id="sortFilter" onchange="applyPostFilters()" aria-label="Sort results">
-                        <option value="default">Relevance</option>
-                        <option value="short">Shortest Title</option>
-                        <option value="timestamp">Timestamped First</option>
-                    </select>
+            <div class="results-header">
+                <span id="cnt">Loading database...</span>
+                <div class="header-quick-btns">
                     <button type="button" class="pill-btn" id="optionsToggleBtn" onclick="toggleOptionsPanel()" aria-expanded="false">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
                         <span>Options</span>
@@ -1292,6 +1494,31 @@ button, input, select, textarea {
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
                         <span>Discover</span>
                     </button>
+                </div>
+            </div>
+
+            <div class="filters-strip" aria-label="Filter and sort results">
+                <div class="select-wrap">
+                    <select class="pill-select" id="scholarFilter" onchange="applyPostFilters()" aria-label="Filter by scholar">
+                        <option value="">All Scholars</option>
+                    </select>
+                    <span class="select-chevron" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg></span>
+                </div>
+                <div class="select-wrap">
+                    <select class="pill-select" id="typeFilter" onchange="applyPostFilters()" aria-label="Filter by clip type">
+                        <option value="all">All Formats</option>
+                        <option value="timestamp">Timestamped Q&amp;A</option>
+                        <option value="clip">Standalone Clips</option>
+                    </select>
+                    <span class="select-chevron" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg></span>
+                </div>
+                <div class="select-wrap">
+                    <select class="pill-select" id="sortFilter" onchange="applyPostFilters()" aria-label="Sort results">
+                        <option value="default">Sort: Relevance</option>
+                        <option value="short">Sort: Shortest</option>
+                        <option value="timestamp">Sort: Timestamped</option>
+                    </select>
+                    <span class="select-chevron" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg></span>
                 </div>
             </div>
 
@@ -1304,9 +1531,9 @@ button, input, select, textarea {
                     <div id="theitems">
                         <label class="chkbb is-on" for="dpsrch"><input id="dpsrch" type="checkbox" checked="checked" onchange="onOptionToggle('dpsrch')">مترادف الفاظ (Synonyms)</label>
                         <label class="chkbb" for="engsrch"><input id="engsrch" type="checkbox" onchange="clr()">انگریزی سرچ (Direct Regex)</label>
-                        <label class="chkbb is-on" for="ch"><input id="ch" type="checkbox" checked="checked" onchange="onOptionToggle('ch')">اعراب کو نظرانداز (Ignore Diacritics)</label>
-                        <label class="chkbb" for="od"><input id="od" type="checkbox" onchange="onOptionToggle('od')">ترتیب نظرانداز (Any Word Order)</label>
-                        <button type="button" class="chkbb chkbb-danger" id="shC" onclick="clearSearchHistoryConfirm()">سرچ رزلٹ ختم (Clear History)</button>
+                        <label class="chkbb is-on" for="ch"><input id="ch" type="checkbox" checked="checked" onchange="onOptionToggle('ch')">اعراب کو نظرانداز (Diacritics)</label>
+                        <label class="chkbb" for="od"><input id="od" type="checkbox" onchange="onOptionToggle('od')">ترتیب نظرانداز (Any Order)</label>
+                        <button type="button" class="chkbb chkbb-danger" id="shC" onclick="clearSearchHistoryConfirm()">سرچ رزلٹ ختم</button>
                         <button type="button" class="chkbb" onclick="reloadDatabaseConfirm()">Reload Database</button>
                     </div>
                     <div class="regex-bar" aria-label="Regex quick insert">
@@ -1316,9 +1543,9 @@ button, input, select, textarea {
                         <button type="button" class="rx-key" onclick="insertOperator('/')" title="Word OR"><code>/</code> Word OR</button>
                         <button type="button" class="rx-key" onclick="insertOperator('&')" title="Clause OR"><code>&amp;</code> Clause OR</button>
                         <button type="button" class="rx-key" onclick="insertOperator('\'')" title="Optional 1 char"><code>'</code> 0–1 Char</button>
-                        <button type="button" class="rx-key" onclick="insertOperator('٪')" title="Exact word"><code>٪</code> Exact Word</button>
-                        <button type="button" class="rx-key" onclick="insertOperator('؟')" title="0 to 2 chars"><code>؟</code> 0–2 Chars</button>
-                        <button type="button" class="rx-key" onclick="insertOperator('٭')" title="Starts with"><code>٭</code> Starts</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('٪')" title="Exact word"><code>٪</code> Exact</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('؟')" title="0 to 2 chars"><code>؟</code> 0–2</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('٭')" title="Starts with"><code>٭</code> Start</button>
                     </div>
                     <div id="srch" class="hidden">
                         <span id="srch-info">تلاش کا دائرہ منتخب کریں</span>
@@ -1355,8 +1582,8 @@ button, input, select, textarea {
                     <h2 class="section-title">Saved Fatwas (محفوظ مسائل)</h2>
                     <p class="section-sub">Your bookmarked Q&amp;A clips and personal notes</p>
                 </div>
-                <div class="controls-actions">
-                    <button type="button" class="btn" onclick="exportUserData()">Export Backup</button>
+                <div class="head-actions">
+                    <button type="button" class="btn" onclick="exportUserData()">Export</button>
                     <label class="btn" style="margin:0;cursor:pointer">Import<input type="file" accept=".json" style="display:none" onchange="importUserData(event)"></label>
                 </div>
             </div>
@@ -1364,9 +1591,9 @@ button, input, select, textarea {
                 <span class="search-icon" aria-hidden="true">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                 </span>
-                <input type="text" id="savedSearchInput" dir="auto" placeholder="Filter saved fatwas..." oninput="renderSavedTab()" style="flex:1;border:0;outline:0;background:transparent;padding:8px 6px;font-size:14px">
+                <input type="text" id="savedSearchInput" dir="auto" placeholder="Filter saved fatwas..." oninput="renderSavedTab()" style="flex:1;min-width:0;border:0;outline:0;background:transparent;padding:8px 6px;font-size:15px">
             </div>
-            <div id="savedList"></div>
+            <div id="savedList" style="display:flex;flex-direction:column;gap:10px"></div>
         </section>
 
         <section id="tab-history" class="tab-section">
@@ -1375,7 +1602,7 @@ button, input, select, textarea {
                     <h2 class="section-title">History (تاریخچہ)</h2>
                     <p class="section-sub">Recent searches and watched Q&amp;A videos</p>
                 </div>
-                <div class="controls-actions">
+                <div class="head-actions">
                     <button type="button" class="btn btn-danger" onclick="clearSearchHistoryConfirm()">Clear Searches</button>
                     <button type="button" class="btn" onclick="clearWatchedConfirm()">Clear Watched</button>
                 </div>
@@ -1407,7 +1634,7 @@ button, input, select, textarea {
                         <div class="stat-box"><div class="stat-val" id="statVideos">—</div><div class="stat-lbl">Unique Videos</div></div>
                         <div class="stat-box"><div class="stat-val" id="statScholars">—</div><div class="stat-lbl">Scholars</div></div>
                     </div>
-                    <div class="controls-actions">
+                    <div class="head-actions">
                         <button type="button" class="btn btn-primary" onclick="reloadDatabaseConfirm()">Refresh Database</button>
                         <label class="btn" style="margin:0;cursor:pointer">Load Local data.AM<input type="file" accept=".AM,.txt" style="display:none" onchange="handleManualDataFile(event)"></label>
                     </div>
@@ -1418,10 +1645,10 @@ button, input, select, textarea {
                     <div class="setting-row">
                         <div>
                             <div class="setting-label">Theme</div>
-                            <div class="setting-desc">Light, Dark, or System</div>
+                            <div class="setting-desc">White (default), Dark, or Auto</div>
                         </div>
                         <div class="seg-group" id="themeSeg">
-                            <button type="button" class="seg-btn" data-val="light" onclick="setTheme('light')">Light</button>
+                            <button type="button" class="seg-btn active" data-val="light" onclick="setTheme('light')">White</button>
                             <button type="button" class="seg-btn" data-val="dark" onclick="setTheme('dark')">Dark</button>
                             <button type="button" class="seg-btn" data-val="system" onclick="setTheme('system')">Auto</button>
                         </div>
@@ -1432,7 +1659,7 @@ button, input, select, textarea {
                             <div class="setting-desc">Nastaleeq or Naskh</div>
                         </div>
                         <div class="seg-group" id="fontSeg">
-                            <button type="button" class="seg-btn" data-val="nastaleeq" onclick="setUrduFont('nastaleeq')">Nastaleeq</button>
+                            <button type="button" class="seg-btn active" data-val="nastaleeq" onclick="setUrduFont('nastaleeq')">Nastaleeq</button>
                             <button type="button" class="seg-btn" data-val="naskh" onclick="setUrduFont('naskh')">Naskh</button>
                         </div>
                     </div>
@@ -1456,24 +1683,30 @@ button, input, select, textarea {
         </section>
     </main>
 
+    <button type="button" class="fab-top" id="fabTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
     <nav class="bottom-tabs" aria-label="Mobile navigation">
-        <button type="button" class="tab-btn active" data-tab="search" onclick="switchTab('search')">
-            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-            <span>Search</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="saved" onclick="switchTab('saved')">
-            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
-            <span class="tab-badge hidden" id="savedBadgeMobile">0</span>
-            <span>Saved</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="history" onclick="switchTab('history')">
-            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-            <span>History</span>
-        </button>
-        <button type="button" class="tab-btn" data-tab="guide" onclick="switchTab('guide')">
-            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
-            <span>Guide</span>
-        </button>
+        <div class="bottom-tabs-inner">
+            <button type="button" class="tab-btn active" data-tab="search" onclick="switchTab('search')">
+                <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                <span>Search</span>
+            </button>
+            <button type="button" class="tab-btn" data-tab="saved" onclick="switchTab('saved')">
+                <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+                <span class="tab-badge hidden" id="savedBadgeMobile">0</span>
+                <span>Saved</span>
+            </button>
+            <button type="button" class="tab-btn" data-tab="history" onclick="switchTab('history')">
+                <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+                <span>History</span>
+            </button>
+            <button type="button" class="tab-btn" data-tab="guide" onclick="switchTab('guide')">
+                <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                <span>Guide</span>
+            </button>
+        </div>
     </nav>
 </div>
 
@@ -1496,6 +1729,25 @@ button, input, select, textarea {
     </div>
 </div>
 
+<div class="modal-backdrop" id="noteModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle" onclick="if(event.target===this)closeNoteModal()">
+    <div class="player-sheet note-sheet">
+        <div class="sheet-handle"></div>
+        <div class="sheet-head">
+            <span class="sheet-head-title" id="noteModalTitle">Personal Note</span>
+            <button type="button" class="icon-btn" onclick="closeNoteModal()" aria-label="Close note editor">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="sheet-body">
+            <textarea class="note-textarea" id="noteTextarea" dir="auto" placeholder="Write your personal note or reference for this fatwa..."></textarea>
+            <div class="sheet-actions" style="justify-content:flex-end">
+                <button type="button" class="btn" onclick="closeNoteModal()">Cancel</button>
+                <button type="button" class="btn btn-primary" onclick="saveNoteFromModal()">Save Note</button>
+            </div>
+        </div>
+    </div>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1512,13 +1764,14 @@ var stringData = "";
 var inp = "";
 var ActiveTopic = "";
 var CurrentPlayerEntry = null;
+var EditingNoteKey = null;
 var SearchDebounceTimer = null;
 var ToastTimer = null;
 var VoiceRec = null;
 var EngUrMap = null;
 var Bookmarks = [];
 var Watched = [];
-var Prefs = { theme: "system", urduFont: "nastaleeq", fontScale: 1 };
+var Prefs = { theme: "light", urduFont: "nastaleeq", fontScale: 1 };
 
 var TOPICS = [
     { id: "", label: "All", ur: "تمام", query: "" },
@@ -1599,8 +1852,8 @@ function loadPrefs() {
         var raw = localStorage.getItem("jtr_media_qa_prefs");
         if (raw) {
             var p = JSON.parse(raw);
-            if (p.theme) Prefs.theme = p.theme;
-            if (p.urduFont) Prefs.urduFont = p.urduFont;
+            if (p.theme === "light" || p.theme === "dark" || p.theme === "system") Prefs.theme = p.theme;
+            if (p.urduFont === "nastaleeq" || p.urduFont === "naskh") Prefs.urduFont = p.urduFont;
             if (p.fontScale) Prefs.fontScale = parseFloat(p.fontScale) || 1;
         }
     } catch (e) {}
@@ -1626,7 +1879,13 @@ function applyPrefs() {
     updateSegButtons("themeSeg", Prefs.theme);
     updateSegButtons("fontSeg", Prefs.urduFont);
     var metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute("content", effectiveTheme === "dark" ? "#0C1411" : "#0B6E4F");
+    if (metaTheme) metaTheme.setAttribute("content", effectiveTheme === "dark" ? "#0C1411" : "#FFFFFF");
+    var tBtn = document.getElementById("themeBtn");
+    if (tBtn) {
+        tBtn.innerHTML = effectiveTheme === "dark"
+            ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>'
+            : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    }
 }
 
 function updateSegButtons(containerId, activeVal) {
@@ -1647,7 +1906,7 @@ function setTheme(val) {
 function cycleTheme() {
     var cur = document.documentElement.getAttribute("data-theme");
     setTheme(cur === "dark" ? "light" : "dark");
-    showToast(cur === "dark" ? "Light mode" : "Dark mode");
+    showToast(cur === "dark" ? "White theme enabled" : "Dark theme enabled");
 }
 
 function setUrduFont(val) {
@@ -1917,7 +2176,7 @@ function buildIndexFromRaw(rawText) {
     if (stS) stS.textContent = scholarList.length.toLocaleString();
     var txtEl = document.getElementById("txt");
     if (txtEl) {
-        txtEl.placeholder = "Search Urdu, Roman Urdu, or English... (تلاش یہاں سے شروع کریں)";
+        txtEl.placeholder = "Search Urdu, Roman Urdu, English... (تلاش کریں)";
         txtEl.style.opacity = "1";
     }
     document.title = "JTR Media Q&A — Maktabatullah Search Engine (مکتبہ جبریل سرچ)";
@@ -2397,9 +2656,9 @@ function applyPostFilters() {
     var cntEl = document.getElementById("cnt");
     var hasQuery = !!document.getElementById("txt").value.trim();
     if (!hasQuery && CurrentMatches.length === 0) {
-        cntEl.textContent = "Discover • " + Entries.length.toLocaleString() + " Fatwas";
+        cntEl.textContent = "Discover • " + Entries.length.toLocaleString();
     } else if (FilteredMatches.length !== CurrentMatches.length) {
-        cntEl.textContent = "Showing " + FilteredMatches.length.toLocaleString() + " of " + CurrentMatches.length.toLocaleString();
+        cntEl.textContent = FilteredMatches.length.toLocaleString() + " of " + CurrentMatches.length.toLocaleString();
     } else {
         cntEl.textContent = "Total Result: " + FilteredMatches.length.toLocaleString();
     }
@@ -2555,7 +2814,7 @@ function createCardElement(entry, extraNote) {
     saveBtn.className = "card-act-btn" + (isBookmarked(entry.key) ? " saved" : "");
     saveBtn.title = "Save bookmark";
     saveBtn.setAttribute("aria-label", "Save bookmark");
-    saveBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
+    saveBtn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
     saveBtn.onclick = function(e) { e.stopPropagation(); toggleBookmarkByKey(entry.key, saveBtn); };
     actions.appendChild(saveBtn);
 
@@ -2565,7 +2824,7 @@ function createCardElement(entry, extraNote) {
         shareBtn.className = "card-act-btn";
         shareBtn.title = "Copy or Share link";
         shareBtn.setAttribute("aria-label", "Copy or Share link");
-        shareBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
+        shareBtn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
         shareBtn.onclick = function(e) { e.stopPropagation(); shareOrCopyEntry(entry); };
         actions.appendChild(shareBtn);
     }
@@ -2622,7 +2881,7 @@ function theRand() {
     document.getElementById("txtR").disabled = false;
     document.getElementById("filterWithinWrap").classList.add("disabled-bar");
     applyPostFilters();
-    document.getElementById("cnt").textContent = "Discover • " + Entries.length.toLocaleString() + " Fatwas";
+    document.getElementById("cnt").textContent = "Discover • " + Entries.length.toLocaleString();
 }
 
 function openEntryPlayer(entry) {
@@ -2710,10 +2969,43 @@ function openEntryPlayer(entry) {
 
 function closePlayerModal() {
     var modal = document.getElementById("playerModal");
+    if (!modal.classList.contains("open")) return;
     modal.classList.remove("open");
     document.getElementById("modalVideoStage").innerHTML = "";
     document.body.style.overflow = "";
     CurrentPlayerEntry = null;
+}
+
+function openNoteModal(bmKey, currentNote) {
+    EditingNoteKey = bmKey;
+    var ta = document.getElementById("noteTextarea");
+    ta.value = currentNote || "";
+    document.getElementById("noteModal").classList.add("open");
+    document.body.style.overflow = "hidden";
+    setTimeout(function() { ta.focus(); }, 60);
+}
+
+function closeNoteModal() {
+    var modal = document.getElementById("noteModal");
+    if (!modal.classList.contains("open")) return;
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+    EditingNoteKey = null;
+}
+
+function saveNoteFromModal() {
+    if (!EditingNoteKey) return;
+    var val = document.getElementById("noteTextarea").value.trim();
+    for (var i = 0; i < Bookmarks.length; i++) {
+        if (Bookmarks[i].key === EditingNoteKey) {
+            Bookmarks[i].note = val;
+            break;
+        }
+    }
+    saveBookmarks();
+    closeNoteModal();
+    renderSavedTab();
+    showToast(val ? "Note saved" : "Note cleared");
 }
 
 function popup(url) {
@@ -2863,7 +3155,7 @@ function renderGuideCards() {
                 '<div class="guide-body">' +
                 '<div class="guide-title">' + escapeHtml(item.title) + '</div>' +
                 '<div class="guide-ur">' + escapeHtml(item.ur) + '</div>' +
-                '<div style="margin-top:8px"><button type="button" class="pill-btn" style="height:30px">Try: ' + escapeHtml(item.example) + '</button></div>' +
+                '<div style="margin-top:8px"><button type="button" class="pill-btn" style="height:32px">Try: ' + escapeHtml(item.example) + '</button></div>' +
                 '</div>';
             card.querySelector("button").onclick = function() {
                 switchTab("search");
@@ -2898,15 +3190,10 @@ function renderSavedTab() {
             var noteBtn = document.createElement("button");
             noteBtn.type = "button";
             noteBtn.className = "card-act-btn";
-            noteBtn.textContent = bm.note ? "Edit Note" : "Add Note";
+            noteBtn.textContent = bm.note ? "Edit Note" : "Note";
             noteBtn.onclick = function(e) {
                 e.stopPropagation();
-                var text = prompt("Personal note for this fatwa:", bm.note || "");
-                if (text !== null) {
-                    bm.note = text.trim();
-                    saveBookmarks();
-                    renderSavedTab();
-                }
+                openNoteModal(bm.key, bm.note);
             };
             card.querySelector(".qa-actions").appendChild(noteBtn);
             frag.appendChild(card);
@@ -3202,18 +3489,28 @@ function firstME() {
             e.preventDefault();
             clearTimeout(SearchDebounceTimer);
             runUserSearch();
+            txtEl.blur();
         }
     });
 
     document.addEventListener("keydown", function(e) {
         if (e.key === "Escape") {
             closePlayerModal();
+            closeNoteModal();
         } else if (e.key === "/" && document.activeElement !== txtEl && document.activeElement !== document.getElementById("txtR") && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
             e.preventDefault();
             switchTab("search");
             txtEl.focus();
         }
     });
+
+    var stickyEl = document.getElementById("searchSticky");
+    var fabTop = document.getElementById("fabTop");
+    window.addEventListener("scroll", function() {
+        var y = window.scrollY || window.pageYOffset || 0;
+        if (stickyEl) stickyEl.classList.toggle("is-stuck", y > 56);
+        if (fabTop) fabTop.classList.toggle("visible", y > 420);
+    }, { passive: true });
 
     if ("IntersectionObserver" in window) {
         var obs = new IntersectionObserver(function(entries) {

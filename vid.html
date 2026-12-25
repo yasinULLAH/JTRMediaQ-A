@@ -2,23 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#0B1410">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" href="icon.png">
 <title>JTR Media Q&amp;A Player</title>
 <style>
 :root {
-    --bg: #0b110e;
-    --surface: #141d18;
-    --surface-2: #1d2922;
-    --border: rgba(255, 255, 255, 0.1);
-    --text: #f3f7f4;
-    --muted: #9db0a5;
-    --accent: #22c58b;
-    --accent-soft: rgba(34, 197, 139, 0.16);
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f1f5f3;
+    --border: #dfe7e3;
+    --text: #111c17;
+    --muted: #5a6f64;
+    --primary: #0b6e4f;
+    --primary-hover: #085940;
+    --primary-soft: #e6f5ee;
 }
-* {
+*, *::before, *::after {
     box-sizing: border-box;
     -webkit-tap-highlight-color: transparent;
 }
@@ -27,6 +28,7 @@ html, body {
     padding: 0;
     width: 100%;
     height: 100%;
+    height: 100dvh;
     background: var(--bg);
     color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", sans-serif;
@@ -37,6 +39,7 @@ html, body {
     flex-direction: column;
     width: 100%;
     height: 100%;
+    height: 100dvh;
     padding-top: env(safe-area-inset-top);
     padding-bottom: env(safe-area-inset-bottom);
 }
@@ -44,7 +47,7 @@ html, body {
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 10px 14px;
+    padding: 10px 12px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
     flex-shrink: 0;
@@ -53,8 +56,8 @@ html, body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
     border-radius: 12px;
     border: 1px solid var(--border);
     background: var(--surface-2);
@@ -64,7 +67,8 @@ html, body {
     text-decoration: none;
 }
 .back-btn:hover {
-    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--primary);
+    color: var(--primary);
 }
 .meta {
     min-width: 0;
@@ -73,7 +77,7 @@ html, body {
 .title {
     display: block;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.4;
     color: var(--text);
     overflow: hidden;
@@ -83,7 +87,8 @@ html, body {
 .sub-meta {
     display: flex;
     align-items: center;
-    gap: 8px;
+    flex-wrap: wrap;
+    gap: 6px;
     margin-top: 2px;
     font-size: 11px;
     color: var(--muted);
@@ -91,12 +96,11 @@ html, body {
 .badge {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
     padding: 2px 8px;
     border-radius: 999px;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-weight: 600;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 700;
 }
 .stage {
     flex: 1 1 auto;
@@ -106,6 +110,7 @@ html, body {
     align-items: center;
     justify-content: center;
     min-height: 0;
+    width: 100%;
 }
 iframe, video {
     width: 100%;
@@ -119,7 +124,7 @@ iframe, video {
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 8px;
-    padding: 10px 14px;
+    padding: 10px 12px;
     background: var(--surface);
     border-top: 1px solid var(--border);
     flex-shrink: 0;
@@ -141,34 +146,38 @@ iframe, video {
 .btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 6px;
+    min-height: 38px;
     color: var(--text);
     background: var(--surface-2);
     border: 1px solid var(--border);
     border-radius: 10px;
-    padding: 8px 12px;
+    padding: 7px 12px;
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 600;
     text-decoration: none;
     cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    white-space: nowrap;
 }
 .btn:hover {
-    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--primary);
+    color: var(--primary);
 }
 .btn-primary {
-    background: var(--accent);
-    color: #05261a;
-    border-color: transparent;
-    font-weight: 600;
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
 }
 .btn-primary:hover {
-    background: #2bd99b;
+    background: var(--primary-hover);
+    color: #fff;
 }
 .empty-state {
     text-align: center;
     padding: 32px 20px;
     max-width: 420px;
+    color: #fff;
 }
 .empty-state h2 {
     margin: 0 0 8px;
@@ -176,21 +185,21 @@ iframe, video {
 }
 .empty-state p {
     margin: 0 0 18px;
-    color: var(--muted);
+    color: #cbd5e1;
     font-size: 14px;
     line-height: 1.5;
 }
 .toast {
     position: fixed;
     left: 50%;
-    bottom: 72px;
+    bottom: 74px;
     transform: translateX(-50%) translateY(16px);
-    background: #1f2d25;
+    background: #13281f;
     color: #fff;
-    border: 1px solid var(--border);
     padding: 9px 16px;
     border-radius: 999px;
     font-size: 13px;
+    font-weight: 600;
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.2s ease, transform 0.2s ease;
