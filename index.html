@@ -1,967 +1,2083 @@
-<html manifest="maktab.appcache">
+<!DOCTYPE html>
+<html lang="ur">
 <head>
-<title>Maktabatullah Maktaba Jibreel Advance Search Engine with Regular expression</title>
-<meta name="Description" content="Maktabatullah regex(regular expression) searching engine for Maktaba Jibreel مکتبہ جبریل سرچ (تلاش)">
-<meta name="Keywords" content="Maktabatullah,Fatawa and fiqha search,maktaba jibreel search engine,islamic search engine,fatwa search,fatawa' fatwa and fiqha advance with regex search engine">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B6E4F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="Description" content="Maktabatullah &amp; JTR Media Q&amp;A regex search engine for Deobandi Hanafi fatwa, fiqh, and masail Q&amp;A videos (مکتبہ جبریل سرچ)">
+<meta name="Keywords" content="Maktabatullah,Fatawa and fiqha search,maktaba jibreel search engine,islamic search engine,fatwa search,JTR Media Q&A,Deobandi Hanafi Masail">
+<title>JTR Media Q&amp;A — Maktabatullah Search Engine (مکتبہ جبریل سرچ)</title>
+<link rel="icon" type="image/png" href="icon.png">
 <script src="jquery.min.js"></script>
-<meta content="text/html; charset=utf-8" http-equiv=Content-Type>
 <script src="localforage.js"></script>
-<link rel="icon" type="image/ico" href="icon.png" />
 <style>
-.jml {
-    display: inline-block;
-    font-family: jameel noori nastaleeq;
-    word-spacing: 4px;
-    background: #54b9544d;
-    padding-left: 4px !important;
-    padding-right: 4px;
+:root {
+    --bg: #f3f7f5;
+    --surface: #ffffff;
+    --surface-2: #eaf2ee;
+    --surface-3: #dfece6;
+    --border: #d6e3dc;
+    --text: #12211a;
+    --text-2: #3b5247;
+    --muted: #60786c;
+    --primary: #0b6e4f;
+    --primary-hover: #095b41;
+    --primary-soft: #e3f4ec;
+    --primary-ink: #074733;
+    --accent: #b45309;
+    --accent-soft: #fef3c7;
+    --mark-bg: #fde047;
+    --mark-text: #111827;
+    --danger: #dc2626;
+    --danger-soft: #fee2e2;
+    --shadow-sm: 0 1px 2px rgba(11, 45, 32, 0.06);
+    --shadow-md: 0 6px 20px rgba(11, 45, 32, 0.08);
+    --shadow-lg: 0 16px 40px rgba(8, 28, 20, 0.22);
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 22px;
+    --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    --font-urdu: "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", "Nafees Web Naskh", "Segoe UI", Tahoma, sans-serif;
+    --urdu-scale: 1;
+    --tabbar-h: 64px;
+    --topbar-h: 58px;
 }
-.hidden{
-	display:none;
+[data-theme="dark"] {
+    --bg: #0c1411;
+    --surface: #131e19;
+    --surface-2: #1b2a23;
+    --surface-3: #23362d;
+    --border: #263a31;
+    --text: #eef5f1;
+    --text-2: #b9ccc2;
+    --muted: #849c90;
+    --primary: #22c58b;
+    --primary-hover: #2bd99b;
+    --primary-soft: rgba(34, 197, 139, 0.14);
+    --primary-ink: #7ef3c7;
+    --accent: #f59e0b;
+    --accent-soft: rgba(245, 158, 11, 0.16);
+    --mark-bg: #facc15;
+    --mark-text: #0f172a;
+    --danger: #f87171;
+    --danger-soft: rgba(248, 113, 113, 0.15);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+    --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.65);
 }
-#txt,#txtR{
-	font-size:120%;
-	text-align:center;
+[data-urdu-font="naskh"] {
+    --font-urdu: "Nafees Web Naskh", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
 }
-#txt{
-    width: 50%;
-    height: 48px;
-    margin-left: 9px;
-}
-.theQ {
-	font-size:22px;
-	background: #c8e9be;
-	display: inline-block;
-	width: 100%;
-	text-align: center;
-	border-bottom-left-radius: 24px;
-	border-bottom-right-radius: 24px;
-	margin-top: -1px;
-	border-bottom: 1px solid red;
-	border-left: 1px solid red;
-	border-right: 1px solid red;
-	font-family:muhammadi quranic font;
-}
-p {
-    margin-top: -16px !important;
-    padding-right: 15px;
-    padding-left: 17px;
-    border-radius: 14px;
-    word-spacing: 2px;
-    font-size: 1.5vw;
-    font-family: jameel noori nastaleeq;
-    border: 1px solid #ff0606;
-	 background: #f0ececb3;
-	 <--! box-shadow: 0px -5px 9px; -->
-}
-
-#div {
-	margin-top: 22px;
-	direction: rtl;
-	margin-right: 8px;
-}
-#div a {
-    text-decoration: none !important;
-}
-#searchT {
-	direction: rtl;
-		word-break:keep-all;
-}
-
 * {
-	transition: all .5s;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
 }
-
-input {
-	background: rgba(0, 200, 0, 0.5) none repeat scroll 0 0;
-	box-shadow: 0 0 8px rgba(0, 0, 0, 0.1) inset, 0 0 16px rgba(0, 0, 0, 0.1);
+html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-ui);
+    min-height: 100%;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
 }
-
-Label, legend {
-	display: block;
-	margin-left: 3px;
-	padding-top: 2px;
-	text-shadow: 2px 2px 3px rgba(150, 150, 150, 0.75);
-	font-family: Verdana, Geneva, sans-serif;
-	font-size: .9em;
+button, input, select, textarea {
+    font-family: inherit;
+    color: inherit;
+}
+.hidden {
+    display: none !important;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+.app-shell {
+    min-height: 100vh;
+    padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 16px);
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: calc(var(--topbar-h) + env(safe-area-inset-top));
+    padding-top: env(safe-area-inset-top);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+    max-width: 1040px;
+    height: var(--topbar-h);
+    margin: 0 auto;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    cursor: pointer;
+}
+.brand-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-sm);
+}
+.brand-text {
+    min-width: 0;
+}
+.brand-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.brand-sub {
+    font-size: 11px;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 4px;
+    background: var(--surface-2);
+    padding: 4px;
+    border-radius: 14px;
+}
+.desktop-nav-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text-2);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+}
+.desktop-nav-btn.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-2);
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+    text-decoration: none;
+}
+.icon-btn:hover {
+    background: var(--surface-2);
+    color: var(--primary);
+}
+.main-wrap {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 12px 14px 24px;
+}
+.search-dock {
+    position: sticky;
+    top: calc(var(--topbar-h) + env(safe-area-inset-top));
+    z-index: 30;
+    background: color-mix(in srgb, var(--bg) 94%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 8px 0 10px;
+    margin: -8px 0 6px;
+}
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 18px;
+    padding: 6px 8px 6px 12px;
+    box-shadow: var(--shadow-md);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.search-box:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft), var(--shadow-md);
+}
+.search-icon {
+    color: var(--primary);
+    flex-shrink: 0;
+    display: flex;
+}
+#txt {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 16px;
+    padding: 8px 6px;
+    color: var(--text);
+    font-family: var(--font-ui), var(--font-urdu);
+}
+#txt::placeholder {
+    color: var(--muted);
+    font-size: 14px;
+    opacity: 1;
+}
+.search-mini-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s, color 0.15s;
+}
+.search-mini-btn:hover {
+    background: var(--surface-2);
+    color: var(--text);
+}
+.search-mini-btn.listening {
+    background: var(--danger-soft);
+    color: var(--danger);
+    animation: pulse 1.2s infinite;
+}
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+.search-go-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 38px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 13px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background 0.15s, transform 0.1s;
+}
+.search-go-btn:hover {
+    background: var(--primary-hover);
+}
+.search-go-btn:active {
+    transform: scale(0.97);
+}
+.filter-within-wrap {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 4px 10px;
+}
+.filter-within-wrap.disabled-bar {
+    display: none;
+}
+#txtR {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 14px;
+    padding: 7px 4px;
+    color: var(--text);
+    font-family: var(--font-ui), var(--font-urdu);
+}
+#txtR::placeholder {
+    color: var(--muted);
+}
+.chip-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 8px 2px 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.chip-row::-webkit-scrollbar {
+    display: none;
+}
+.topic-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-2);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.15s;
+}
+.topic-chip:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+.topic-chip.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+.topic-chip .ur {
+    font-family: var(--font-urdu);
+    font-size: 15px;
+    font-weight: 400;
+}
+.controls-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 8px 0 10px;
+}
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-2);
 }
 #cnt {
-    position: absolute;
-    width: 96%;
-    left: 1%;
+    color: var(--primary-ink);
+    background: var(--primary-soft);
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
 }
-.st {
-	background: yellow;
-	text-decoration: none !important;
+.controls-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
 }
-
-.inline, legend {
-	display: inline-block;
-	padding: 0px !important;
-	margin: 0px;
-}
-
-fieldset {
-	direction: rtl !important;
-	padding: 0px !important;
-}
-
-legend {
-	border-bottom: 5px solid #009;
-	tex-align: center;
-	width: 99.5%;
-	text-shadow: 2px 2px 3px rgba(150, 150, 150, 0.75);
-	font-family: Verdana, Geneva, sans-serif;
-	font-size: 1.4em;
-	border-top: 2px solid #009;
-	border-left: 2px solid #009;
-	border-right: 2px solid #009;
-	border-radius: 10px;
-	-webkit-box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-	-moz-box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-	box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-	padding: 3px;
-
-}
-
-fieldset {
-    font-family: Jameel Noori Nastaleeq;
-    border: 2px solid #009;
-    -webkit-border-radius: 10px;
-    -moz-border-radius: 10px;
-    border-radius: 10px;
-    -webkit-box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-    -moz-box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-    box-shadow: 4px 4px 5px rgba(50, 50, 50, 0.75);
-    margin-bottom: 12px;
-    margin-top: 9px;
-}
-
-::placeholder {
-	color: red;
-	opacity: 1 !important;
-	font-size: 120% !important;
-}
-
-#hrf {
-	color: blue;
-	cursor: pointer;
-	padding-left:6px;
-	font-weight:bold;
-	border-bottom: 1px dotted #605252;
-}
-
-.chkbb {
-    border: 1px solid #605555 !important;
-    padding-left: 14 !important;
-    cursor: pointer !important;
-    background: rgba(9, 3, 4, .1);
-    box-shadow: 5px 2px 8px;
-    padding-right: 14px;
-    border-radius: 20px;
-    margin-left: -10;
-    background: #e6dddd;
-}
-
-#shC {
+.pill-select, .pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    padding: 0 11px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-2);
+    font-size: 12px;
+    font-weight: 600;
     cursor: pointer;
-    font-size: 13;
-    font: bold !important;
-    border-radius: 16px;
-    background: #09ef09;
-    top: -3px;
-    position: relative;
+    max-width: 175px;
 }
-
-@media screen and (max-width: 1100px) {
-	.mblV{
-		display:block !important;
-	}
-	#div {
-		width: 100% !important;
-		 margin-top: 23px !important;
-	}
-	.theQ {
-		font-size: 4.5vw !important;
-	}
-	::placeholder {
-			color: red;
-			font-weight: normal !important;
-			opacity: 1 !important;
-			font-size: 90% !important;
-		}
-	#div {
-    margin-top: 5vw !important;
-	}
-	#txt{
-		width:100% !important;
-		height:80px !important;
-		font-size:5vw !important;
-		font-weight:bold;
-		margin-left:0px !important;
-		font-family: 'jameel noori nastaleeq',serif !important;
-		word-spacing:1px;
-	}
-	p{
-		font-size:4.5vw !important;
-		margin-top: -4vw !important;
-		text-align:center !important;
-		font-family: 'jameel noori nastaleeq',serif !important;
-		word-spacing:1px;
-	}
-	 #txtR	{
-        display:none !important;
-    }
-	fieldset{
-		display:none !important;
-	}
-	#searchT{
-		display:none !important;
-	}
-	h3{
-		display:none !important;
-	}
+.pill-select {
+    outline: 0;
 }
-#div > p{
-	tex-align:right;
+.pill-btn:hover, .pill-select:focus {
+    border-color: var(--primary);
+    color: var(--primary);
 }
-
-#hrf::before {
-    content: "{ ";
+.pill-btn.active {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary-ink);
 }
-#hrf::after {
-
-    content: " }";
-
+.options-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 12px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow-sm);
 }
-.theOther {
-    font-size: 110%;
+.options-panel fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
 }
-/* Hide Long Text
-#div a:hover {
-    overflow: visible;
-    white-space: nowrap;
-}
-#div a {
-    width: 250px;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    white-space: nowrap;
-    display: inline-block;
-}
-*/
-#hlp {
-    position: relative;
-    left: 87%;
-    top: -2px;
-}
-#hlp a {
-    font-size: 125%;
+.options-panel legend {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
 }
 #theitems {
-    padding: 5px;
-    display: inline-block;
-    font-size: 18px;
-	 text-align:center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
 }
-#srch span {
-    margin-right: 0.3%;
-    position: relative;
+.chkbb {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-2);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.15s;
 }
-.some:hover,.chkbb:hover {
-    background: rgb(13, 233, 13) !important;
+.chkbb input {
+    display: none;
 }
-.some{
-	  border: 1px solid #605555 !important;
-    padding-left: 14 !important;
-    cursor: pointer !important;
-    background: rgba(9, 3, 4, .1);
-    box-shadow: 5px 2px 8px;
-    padding-right: 14px;
-    border-radius: 20px;
-    margin-left: -10;
-    background: #e6dddd;
-	 white-space:nowrap;
+.chkbb.is-on {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
 }
-#srch-info {
-    position: absolute !important;
-    top: -40px;
-    right: -0.4%;
-    font-size: 23px;
-    background: white;
-    border: 1px solid black;
-    border-bottom: none !important;
-    border-radius: 7px;
-    border-bottom-right-radius: 0px !important;
-    padding-left: 14;
-    padding-right: 12;
+.chkbb-danger {
+    background: var(--danger-soft);
+    border-color: transparent;
+    color: var(--danger);
+}
+.chkbb-danger:hover {
+    filter: brightness(0.95);
+}
+.regex-bar {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.regex-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-right: 4px;
+}
+.rx-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 10px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.rx-key:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+.rx-key code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 700;
+    color: var(--primary);
 }
 #srch {
-    display: inline-block;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    direction: rtl;
+}
+#srch-info {
+    width: 100%;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+.some {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-family: var(--font-urdu);
+    font-size: 16px;
+    cursor: pointer;
+}
+.some.active {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+}
+#searchT {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 2px 0 8px;
+    scrollbar-width: none;
+}
+#searchT::-webkit-scrollbar {
+    display: none;
+}
+.hist-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text-2);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.hist-chip-text {
+    cursor: pointer;
+    font-family: var(--font-ui), var(--font-urdu);
+}
+.hist-chip-text:hover {
+    color: var(--primary);
+}
+.hist-chip-del {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 0 2px;
+    display: inline-flex;
+    align-items: center;
+}
+.hist-chip-del:hover {
+    color: var(--danger);
+}
+#div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.qa-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 15px;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.15s, transform 0.12s, box-shadow 0.15s;
     position: relative;
-    margin-right: 19px;
-    border: 1px solid black;
-    padding-right: 8px;
-    padding-top: 2px;
-    padding-bottom: 3px;
-    width: 95%;
 }
-.mblV {
-	display:none;
+.qa-card:hover {
+    border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+    box-shadow: var(--shadow-md);
 }
- </style>
+.qa-card-main {
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+.qa-urdu {
+    direction: rtl;
+    text-align: right;
+    font-family: var(--font-urdu);
+    font-size: calc(21px * var(--urdu-scale));
+    line-height: 1.85;
+    color: var(--text);
+    word-spacing: 2px;
+    margin: 0 0 6px;
+}
+.qa-latin {
+    direction: ltr;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-2);
+    margin: 0 0 10px;
+}
+.qa-plain {
+    direction: auto;
+    font-family: var(--font-urdu);
+    font-size: calc(19px * var(--urdu-scale));
+    line-height: 1.75;
+    margin: 0 0 10px;
+}
+.theQ {
+    display: block;
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+    padding: 6px 10px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+.st {
+    background: var(--mark-bg);
+    color: var(--mark-text);
+    border-radius: 4px;
+    padding: 0 3px;
+    font-weight: 700;
+}
+.qa-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+}
+.qa-badges {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 0;
+}
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    background: var(--surface-2);
+    color: var(--text-2);
+    max-width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.badge-primary {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+}
+.badge-time {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+.qa-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+.card-act-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-2);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+.card-act-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    background: var(--primary-soft);
+}
+.card-act-btn.saved {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+}
+.card-act-btn.play-btn {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+.card-act-btn.play-btn:hover {
+    background: var(--primary-hover);
+}
+.note-box {
+    margin-top: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    font-size: 13px;
+    color: var(--text-2);
+}
+#more {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 14px;
+    margin-top: 4px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--primary);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+}
+#more:hover {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+}
+.state-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+.state-card h3 {
+    margin: 10px 0 6px;
+    font-size: 18px;
+}
+.state-card p {
+    margin: 0 0 16px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+.progress-track {
+    width: 100%;
+    max-width: 340px;
+    height: 8px;
+    background: var(--surface-2);
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 14px auto 8px;
+}
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--primary);
+    border-radius: 999px;
+    transition: width 0.2s ease;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+.btn-danger {
+    background: var(--danger-soft);
+    border-color: transparent;
+    color: var(--danger);
+}
+.tab-section {
+    display: none;
+}
+.tab-section.active {
+    display: block;
+}
+.section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 4px 0 14px;
+}
+.section-title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+}
+.section-sub {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+.settings-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+.setting-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+}
+.setting-card h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+}
+.setting-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+.setting-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+.setting-desc {
+    font-size: 12px;
+    color: var(--muted);
+}
+.seg-group {
+    display: inline-flex;
+    background: var(--surface-2);
+    padding: 3px;
+    border-radius: 11px;
+    gap: 3px;
+}
+.seg-btn {
+    border: 0;
+    background: transparent;
+    color: var(--text-2);
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.seg-btn.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: var(--shadow-sm);
+}
+.guide-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.guide-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+.guide-sym {
+    min-width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 18px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.guide-body {
+    flex: 1;
+    min-width: 0;
+}
+.guide-title {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+.guide-ur {
+    font-family: var(--font-urdu);
+    font-size: 17px;
+    direction: rtl;
+    text-align: right;
+    color: var(--text-2);
+}
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+.stat-box {
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+}
+.stat-val {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--primary);
+}
+.stat-lbl {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+.bottom-tabs {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 45;
+    height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.tab-btn {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+}
+.tab-btn.active {
+    color: var(--primary);
+}
+.tab-btn.active .tab-pill {
+    background: var(--primary-soft);
+}
+.tab-pill {
+    width: 48px;
+    height: 28px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s;
+}
+.tab-badge {
+    position: absolute;
+    top: 6px;
+    right: calc(50% - 22px);
+    min-width: 17px;
+    height: 17px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    background: rgba(6, 16, 12, 0.72);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: flex-end;
+    justify-content: center;
+}
+.modal-backdrop.open {
+    display: flex;
+}
+.player-sheet {
+    width: 100%;
+    max-width: 920px;
+    max-height: 94vh;
+    background: var(--surface);
+    border-radius: 22px 22px 0 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-lg);
+    animation: slideUp 0.2s ease-out;
+}
+@keyframes slideUp {
+    from { transform: translateY(24px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+.sheet-handle {
+    width: 40px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border);
+    margin: 8px auto 4px;
+}
+.sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 6px 14px 10px;
+    border-bottom: 1px solid var(--border);
+}
+.sheet-head-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.video-aspect {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    background: #000;
+}
+.video-aspect iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.sheet-body {
+    padding: 14px 16px calc(16px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+}
+.sheet-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 14px);
+    transform: translateX(-50%) translateY(16px);
+    background: #13281f;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 95;
+    white-space: nowrap;
+    max-width: 90vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+@media (min-width: 768px) {
+    .app-shell {
+        padding-bottom: 32px;
+    }
+    .desktop-nav {
+        display: inline-flex;
+    }
+    .bottom-tabs {
+        display: none;
+    }
+    .modal-backdrop {
+        align-items: center;
+        padding: 20px;
+    }
+    .player-sheet {
+        border-radius: 22px;
+    }
+    .sheet-handle {
+        display: none;
+    }
+    .settings-grid, .guide-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .toast {
+        bottom: 24px;
+    }
+}
+</style>
 </head>
+<body onload="searchTT();firstME();">
+<div class="app-shell" id="demo">
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand" onclick="switchTab('search')" role="button" tabindex="0" aria-label="JTR Media Q&A Home">
+                <img class="brand-logo" src="icon.png" alt="JTR Media Q&amp;A">
+                <div class="brand-text">
+                    <div class="brand-title">JTR Media Q&amp;A</div>
+                    <div class="brand-sub" id="dbBadge">Maktabatullah Fatwa Search</div>
+                </div>
+            </div>
 
-<body onLoad="searchTT();firstME();">
-<h1 style="display:none">Allaahh Ho Akbar اللہ اکبر </h1>
-<div style="text-align:center;display:none" id="searchT">
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <button type="button" class="desktop-nav-btn active" data-tab="search" onclick="switchTab('search')">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <span>Search</span>
+                </button>
+                <button type="button" class="desktop-nav-btn" data-tab="saved" onclick="switchTab('saved')">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    <span>Saved</span>
+                    <span id="savedCountDesktop"></span>
+                </button>
+                <button type="button" class="desktop-nav-btn" data-tab="history" onclick="switchTab('history')">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>History</span>
+                </button>
+                <button type="button" class="desktop-nav-btn" data-tab="guide" onclick="switchTab('guide')">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    <span>Guide &amp; Settings</span>
+                </button>
+            </nav>
+
+            <div class="topbar-actions">
+                <button type="button" class="icon-btn" id="themeBtn" onclick="cycleTheme()" title="Toggle Theme" aria-label="Toggle Theme">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a class="icon-btn" href="help.html" title="Search Help Guide" aria-label="Open Help Page">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-wrap">
+        <section id="tab-search" class="tab-section active">
+            <div class="search-dock">
+                <div id="theInputs">
+                    <div class="search-box">
+                        <span class="search-icon" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        </span>
+                        <input type="text" id="txt" dir="auto" autocomplete="off" spellcheck="false" placeholder="Loading صرف کچھ سیکنڈ انتظار..." aria-label="Search fatwas in Urdu, Roman Urdu, or English">
+                        <button type="button" class="search-mini-btn hidden" id="clearTxtBtn" onclick="clearSearchInput()" title="Clear search" aria-label="Clear search">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        </button>
+                        <button type="button" class="search-mini-btn" id="voiceBtn" onclick="toggleVoiceSearch()" title="Voice Search (Urdu/English)" aria-label="Voice Search">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                        </button>
+                        <button type="button" class="search-go-btn" onclick="runUserSearch()">Search</button>
+                    </div>
+
+                    <div class="filter-within-wrap disabled-bar" id="filterWithinWrap">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted);flex-shrink:0" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                        <input type="text" id="txtR" dir="auto" autocomplete="off" placeholder="Filter within results... (تلاش کو فلٹر کریں)" disabled="disabled" oninput="rns3()" aria-label="Filter within current results">
+                        <button type="button" class="search-mini-btn hidden" id="clearFilterBtn" onclick="clearResultFilter()" title="Clear filter" aria-label="Clear filter">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                        </button>
+                    </div>
+                </div>
+                <input type="hidden" id="txtH">
+
+                <div class="chip-row" id="topicChips" aria-label="Quick fiqh topics"></div>
+            </div>
+
+            <div id="searchT" aria-label="Recent searches"></div>
+
+            <div class="controls-bar">
+                <div class="status-pill">
+                    <span id="cnt">Loading database...</span>
+                </div>
+                <div class="controls-actions">
+                    <select class="pill-select" id="scholarFilter" onchange="applyPostFilters()" aria-label="Filter by scholar">
+                        <option value="">All Scholars</option>
+                    </select>
+                    <select class="pill-select" id="typeFilter" onchange="applyPostFilters()" aria-label="Filter by clip type">
+                        <option value="all">All Formats</option>
+                        <option value="timestamp">Timestamped Q&amp;A</option>
+                        <option value="clip">Standalone Clips</option>
+                    </select>
+                    <select class="pill-select" id="sortFilter" onchange="applyPostFilters()" aria-label="Sort results">
+                        <option value="default">Relevance</option>
+                        <option value="short">Shortest Title</option>
+                        <option value="timestamp">Timestamped First</option>
+                    </select>
+                    <button type="button" class="pill-btn" id="optionsToggleBtn" onclick="toggleOptionsPanel()" aria-expanded="false">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                        <span>Options</span>
+                    </button>
+                    <button type="button" class="pill-btn" id="shuffleBtn" onclick="theRand()" title="Show fresh random masail">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+                        <span>Discover</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="options-panel hidden" id="optionsPanel">
+                <fieldset>
+                    <legend>
+                        <span>Search Options &amp; Regex Tools</span>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLo3sP1OMxs0gpMhm7PHuhZvWV38xV3XwH" style="color:var(--primary);text-decoration:none;text-transform:none;font-size:12px">Video Tutorial</a>
+                    </legend>
+                    <div id="theitems">
+                        <label class="chkbb is-on" for="dpsrch"><input id="dpsrch" type="checkbox" checked="checked" onchange="onOptionToggle('dpsrch')">مترادف الفاظ (Synonyms)</label>
+                        <label class="chkbb" for="engsrch"><input id="engsrch" type="checkbox" onchange="clr()">انگریزی سرچ (Direct Regex)</label>
+                        <label class="chkbb is-on" for="ch"><input id="ch" type="checkbox" checked="checked" onchange="onOptionToggle('ch')">اعراب کو نظرانداز (Ignore Diacritics)</label>
+                        <label class="chkbb" for="od"><input id="od" type="checkbox" onchange="onOptionToggle('od')">ترتیب نظرانداز (Any Word Order)</label>
+                        <button type="button" class="chkbb chkbb-danger" id="shC" onclick="clearSearchHistoryConfirm()">سرچ رزلٹ ختم (Clear History)</button>
+                        <button type="button" class="chkbb" onclick="reloadDatabaseConfirm()">Reload Database</button>
+                    </div>
+                    <div class="regex-bar" aria-label="Regex quick insert">
+                        <span class="regex-label">Insert Operator:</span>
+                        <button type="button" class="rx-key" onclick="insertOperator('۔')" title="0 or more chars"><code>۔</code> Any 0+</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('،')" title="1 or more chars"><code>،</code> Any 1+</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('/')" title="Word OR"><code>/</code> Word OR</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('&')" title="Clause OR"><code>&amp;</code> Clause OR</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('\'')" title="Optional 1 char"><code>'</code> 0–1 Char</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('٪')" title="Exact word"><code>٪</code> Exact Word</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('؟')" title="0 to 2 chars"><code>؟</code> 0–2 Chars</button>
+                        <button type="button" class="rx-key" onclick="insertOperator('٭')" title="Starts with"><code>٭</code> Starts</button>
+                    </div>
+                    <div id="srch" class="hidden">
+                        <span id="srch-info">تلاش کا دائرہ منتخب کریں</span>
+                        <span class="some" data-load="quran.AM" onclick="dataC(this)">قرآن تفسیر</span>
+                        <span class="some active" data-load="data.AM" onclick="dataC(this)">فتاوی فقہ</span>
+                        <span class="some" data-load="lughat.AM" onclick="dataC(this)">لغات</span>
+                        <span class="some" data-load="funoon.AM" onclick="dataC(this)">فنون عصریہ</span>
+                        <span class="some" data-load="aqaid.AM" onclick="dataC(this)">عقائد و علم الکلام</span>
+                        <span class="some" data-load="seerat.AM" onclick="dataC(this)">سیرت</span>
+                        <span class="some" data-load="zuban.AM" onclick="dataC(this)">زبان و ادب</span>
+                        <span class="some" data-load="rasail.AM" onclick="dataC(this)">رسائل جرائد مجلات اخبارات</span>
+                        <span class="some" data-load="dua.AM" onclick="dataC(this)">دعائیں وظائف و عملیات</span>
+                        <span class="some" data-load="dNizami.AM" onclick="dataC(this)">درس نظامی</span>
+                        <span class="some" data-load="tareekh.AM" onclick="dataC(this)">تاریخ جغرافیہ و ممالک</span>
+                        <span class="some" data-load="arabi.AM" onclick="dataC(this)">الکتب العربیۃ</span>
+                        <span class="some" data-load="Aslah.AM" onclick="dataC(this)">اصلاحی کتب</span>
+                        <span class="some" data-load="khatmeNabuwat.AM" onclick="dataC(this)">ختم نبوت</span>
+                        <span class="some" data-load="deoband.AM" onclick="dataC(this)">دیوبند آف لائن</span>
+                        <span class="some" data-load="jtr.AM" onclick="dataC(this)">ویڈیوں جامعۃ الرشید</span>
+                        <span class="some" data-load="All.AM" onclick="dataC(this)">تمام کتب</span>
+                    </div>
+                </fieldset>
+            </div>
+
+            <div id="div" aria-live="polite">
+                <noscript><div class="state-card"><h3>JavaScript Required</h3><p>مہربانی فرماکر JavaScript کو آن فرمائیے</p></div></noscript>
+            </div>
+            <div id="scrollSentinel" style="height:2px"></div>
+        </section>
+
+        <section id="tab-saved" class="tab-section">
+            <div class="section-head">
+                <div>
+                    <h2 class="section-title">Saved Fatwas (محفوظ مسائل)</h2>
+                    <p class="section-sub">Your bookmarked Q&amp;A clips and personal notes</p>
+                </div>
+                <div class="controls-actions">
+                    <button type="button" class="btn" onclick="exportUserData()">Export Backup</button>
+                    <label class="btn" style="margin:0;cursor:pointer">Import<input type="file" accept=".json" style="display:none" onchange="importUserData(event)"></label>
+                </div>
+            </div>
+            <div class="search-box" style="margin-bottom:12px">
+                <span class="search-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </span>
+                <input type="text" id="savedSearchInput" dir="auto" placeholder="Filter saved fatwas..." oninput="renderSavedTab()" style="flex:1;border:0;outline:0;background:transparent;padding:8px 6px;font-size:14px">
+            </div>
+            <div id="savedList"></div>
+        </section>
+
+        <section id="tab-history" class="tab-section">
+            <div class="section-head">
+                <div>
+                    <h2 class="section-title">History (تاریخچہ)</h2>
+                    <p class="section-sub">Recent searches and watched Q&amp;A videos</p>
+                </div>
+                <div class="controls-actions">
+                    <button type="button" class="btn btn-danger" onclick="clearSearchHistoryConfirm()">Clear Searches</button>
+                    <button type="button" class="btn" onclick="clearWatchedConfirm()">Clear Watched</button>
+                </div>
+            </div>
+            <div class="setting-card" style="margin-bottom:14px">
+                <h3>Recent Searches</h3>
+                <div id="historySearchList" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+            </div>
+            <div class="setting-card">
+                <h3>Recently Watched</h3>
+                <div id="watchedList" style="display:flex;flex-direction:column;gap:10px"></div>
+            </div>
+        </section>
+
+        <section id="tab-guide" class="tab-section">
+            <div class="section-head">
+                <div>
+                    <h2 class="section-title">Guide &amp; Settings (رہنمائی و ترتیبات)</h2>
+                    <p class="section-sub">Tap any regex example to test it immediately</p>
+                </div>
+                <a class="btn btn-primary" href="help.html">Full Help Page</a>
+            </div>
+
+            <div class="settings-grid" style="margin-bottom:16px">
+                <div class="setting-card">
+                    <h3>Database Status</h3>
+                    <div class="stat-grid">
+                        <div class="stat-box"><div class="stat-val" id="statEntries">—</div><div class="stat-lbl">Total Q&amp;As</div></div>
+                        <div class="stat-box"><div class="stat-val" id="statVideos">—</div><div class="stat-lbl">Unique Videos</div></div>
+                        <div class="stat-box"><div class="stat-val" id="statScholars">—</div><div class="stat-lbl">Scholars</div></div>
+                    </div>
+                    <div class="controls-actions">
+                        <button type="button" class="btn btn-primary" onclick="reloadDatabaseConfirm()">Refresh Database</button>
+                        <label class="btn" style="margin:0;cursor:pointer">Load Local data.AM<input type="file" accept=".AM,.txt" style="display:none" onchange="handleManualDataFile(event)"></label>
+                    </div>
+                </div>
+
+                <div class="setting-card">
+                    <h3>Appearance &amp; Reading</h3>
+                    <div class="setting-row">
+                        <div>
+                            <div class="setting-label">Theme</div>
+                            <div class="setting-desc">Light, Dark, or System</div>
+                        </div>
+                        <div class="seg-group" id="themeSeg">
+                            <button type="button" class="seg-btn" data-val="light" onclick="setTheme('light')">Light</button>
+                            <button type="button" class="seg-btn" data-val="dark" onclick="setTheme('dark')">Dark</button>
+                            <button type="button" class="seg-btn" data-val="system" onclick="setTheme('system')">Auto</button>
+                        </div>
+                    </div>
+                    <div class="setting-row">
+                        <div>
+                            <div class="setting-label">Urdu Font Style</div>
+                            <div class="setting-desc">Nastaleeq or Naskh</div>
+                        </div>
+                        <div class="seg-group" id="fontSeg">
+                            <button type="button" class="seg-btn" data-val="nastaleeq" onclick="setUrduFont('nastaleeq')">Nastaleeq</button>
+                            <button type="button" class="seg-btn" data-val="naskh" onclick="setUrduFont('naskh')">Naskh</button>
+                        </div>
+                    </div>
+                    <div class="setting-row">
+                        <div>
+                            <div class="setting-label">Urdu Text Size</div>
+                            <div class="setting-desc" id="fontSizeVal">100%</div>
+                        </div>
+                        <input type="range" min="0.85" max="1.35" step="0.05" value="1" id="fontScaleRange" oninput="setFontScale(this.value)" aria-label="Urdu text size">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-head" style="margin-top:8px">
+                <div>
+                    <h3 class="section-title" style="font-size:16px">Search &amp; Regex Operators</h3>
+                    <p class="section-sub">Works in Urdu, Roman Urdu, and English</p>
+                </div>
+            </div>
+            <div class="guide-grid" id="guideCards"></div>
+        </section>
+    </main>
+
+    <nav class="bottom-tabs" aria-label="Mobile navigation">
+        <button type="button" class="tab-btn active" data-tab="search" onclick="switchTab('search')">
+            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+            <span>Search</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="saved" onclick="switchTab('saved')">
+            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+            <span class="tab-badge hidden" id="savedBadgeMobile">0</span>
+            <span>Saved</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="history" onclick="switchTab('history')">
+            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <span>History</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="guide" onclick="switchTab('guide')">
+            <span class="tab-pill"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+            <span>Guide</span>
+        </button>
+    </nav>
 </div>
-<div id="demo">
 
-    <fieldset>
-        <legend dir="ltr">&nbsp; Options <span style="text-align: center" id="cnt">Maktabatullah a maktaba Jibreel search Engine</span>
-		<span id="hlp"><a target="_blank" title="مدد حاصل کرنے کیلئے یہاں کلک کریں" onMouseOver="document.getElementById('cnt').textContent='مدد حاصل کرنے کیلئے یہاں کلک کریں'" onmouseleave="document.getElementById('cnt').textContent='Maktabatullah a maktaba Jibreel search Engine'" href="https://www.youtube.com/playlist?list=PLo3sP1OMxs0gpMhm7PHuhZvWV38xV3XwH">?</a></span>
-		</legend>
-			<span id="theitems">
-            <span class="chkbb"><input style="display:none" id="dpsrch" onClick="rns2()" checked="checked" type="checkbox">مترادف الفاظ </span>
-            <span class="chkbb"><input style="display:none" id="engsrch" onClick="clr();" type="checkbox">انگریزی سرچ </span>
-            <span class="chkbb"><input style="display:none" id="ch" checked="" onClick="rns2()" type="checkbox">اعراب کو نظر </span>
-            <span class="chkbb" style="display:none"><input style="display:none" id="od" onClick="rns2()" type="checkbox">ترتیب نظرانداز </span>
-            <span class="chkbb" style="padding-left: 14px !important;"><button id="shC" value="سرچ رزلٹ ختم" style="display:none;" onClick="if(confirm('کیا تم تلاش کئے گئے الفاظ ختم کرنا چاہتے ہو')){localStorage.removeItem('jtr_media_qa_searchT');location.reload()}"><b>سرچ رزلٹ ختم </b></button><b>سرچ رزلٹ ختم </b></span>
-            <div id="srch">
-				<span id="srch-info">تلاش کا دائرہ منتحب کریں</span>
-				<span class="some" data-load="quran.AM" onClick="dataC(this)">قرآن تفسیر</span>
-				<span class="some" data-load="data.AM" onClick="dataC(this)" style="background:rgb(13, 233, 13)">فتاوی فقہ</span>
-				<span class="some" data-load="lughat.AM" onClick="dataC(this)">لغات</span>
-				<span class="some" data-load="funoon.AM" onClick="dataC(this)">فنون عصریہ</span>
-				<span class="some" data-load="aqaid.AM" onClick="dataC(this)">عقائد و علم الکلام</span>
-				<span class="some" data-load="seerat.AM" onClick="dataC(this)">سیرت</span>
-				<span class="some" data-load="zuban.AM" onClick="dataC(this)">زبان و  ادب</span>
-				<span class="some" data-load="rasail.AM" onClick="dataC(this)">رسائل جرائد مجلات اخبارات</span>
-				<span class="some" data-load="dua.AM" onClick="dataC(this)">دعائیں وظائف و عملیات</span>
-				<span class="some" data-load="dNizami.AM" onClick="dataC(this)">درس نظامی</span>
-				<span class="some" data-load="tareekh.AM" onClick="dataC(this)">تاریخ جغرافیہ و ممالک</span>
-				<span class="some" data-load="arabi.AM" onClick="dataC(this)">الکتب العربیۃ</span>
-				<span class="some" data-load="Aslah.AM" onClick="dataC(this)">اصلاحی کتب</span>
-				<span class="some" data-load="khatmeNabuwat.AM" onClick="dataC(this)">ختم نبوت</span>
-				<span class="some" data-load="deoband.AM" onClick="dataC(this)">دیوبند آف لائن</span>
-				<span class="some" data-load="jtr.AM" onClick="dataC(this)">ویڈیوں جامعۃ الرشید</span>
-				<span class="some" data-load="All.AM" onClick="dataC(this)">تمام کتب</span>
-				</div>
-			</span>
-    </fieldset>
-	<div id="theInputs" style="margin-left: 9;">
-    <input type="text" id="txtR" onClick="checka()" dir="auto" placeholder=" Filter تلاش کو فلٹر کریں" style="width: 48%; height: 48px;opacity:0.4" disabled="disabled" oninput="rns3()"/>
-    <input type="text" id="txt" contextmenu="mymenu" dir="auto" autofocus placeholder=" Loading صرف کچھ سیکنڈ انتظار" style="opacity:0.7" onChange="rns2();searchTT();"/>
-	<menu type="context" id="mymenu" class="searchTTE">
-  </menu>
-</menu>
-	</div>
-	<input type="hidden" id="txtH"/>
-<h3 style="text-align:center;display:none;">Maktabatullah a maktab jibreel search. advance searching engine with regex(modified) support</h3>
-
-   <div id="div">
-   <noscript dir="auto"><h1 style="text-align:center;font-family:jameel noori nastaleeq;word-spacing:3px;font-size:4vw">مہربانی فرماکر javascript کو آن فرمایئے</h1></noscript>
-   </div>
+<div class="modal-backdrop" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this)closePlayerModal()">
+    <div class="player-sheet">
+        <div class="sheet-handle"></div>
+        <div class="sheet-head">
+            <span class="sheet-head-title" id="modalTitle">Video Player</span>
+            <button type="button" class="icon-btn" onclick="closePlayerModal()" aria-label="Close player">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="video-aspect" id="modalVideoStage"></div>
+        <div class="sheet-body">
+            <div id="modalUrdu" class="qa-urdu"></div>
+            <div id="modalLatin" class="qa-latin"></div>
+            <div id="modalBadges" class="qa-badges"></div>
+            <div class="sheet-actions" id="modalActions"></div>
+        </div>
+    </div>
 </div>
-</body>
-</html>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
 localforage.config({ name: "JTRMediaQA", storeName: "jtr_media_qa" });
-function theRand(){
-	Words.sort(function(a,b){
-	  return a.length - b.length; //ASC, For Descending order use: b - a
-	});
-	var theData = ""
-	var max = Words.length-1
-	for(i=0;i<20;i++){
-		theData += "<p>"+Words[Math.round(1+Math.random()*max)]+"</p>"
-	}
-	document.getElementById("div").innerHTML = theData
-	 $("a").click(function (e) {
-		e.preventDefault();
-		var url = $(this).attr('href');
-		if(/^https{0,1}:\/\/.*youtube.com/.test(url)){
-			popup("vid.html?video="+encodeURIComponent($(this)[0].textContent)+"&ytube="+encodeURIComponent(url))
-			}else{
-				popup(url)
-			}
-		});
-		$("#div").prepend("<a class='mblV' style='color:red' target='_blank' href='https://www.youtube.com/playlist?list=PLo3sP1OMxs0gpMhm7PHuhZvWV38xV3XwH'><p>استعمال کرنے کا طریق اور مزید معلومات کیلئے کلک کریں</p></a>")
+
+var Words = [];
+var Entries = [];
+var CurrentMatches = [];
+var FilteredMatches = [];
+var ActiveHighlightRegexes = [];
+var RenderedCount = 0;
+var PAGE_SIZE = 50;
+var stringData = "";
+var inp = "";
+var ActiveTopic = "";
+var CurrentPlayerEntry = null;
+var SearchDebounceTimer = null;
+var ToastTimer = null;
+var VoiceRec = null;
+var EngUrMap = null;
+var Bookmarks = [];
+var Watched = [];
+var Prefs = { theme: "system", urduFont: "nastaleeq", fontScale: 1 };
+
+var TOPICS = [
+    { id: "", label: "All", ur: "تمام", query: "" },
+    { id: "namaz", label: "Namaz", ur: "نماز", query: "نماز" },
+    { id: "roza", label: "Roza", ur: "روزہ", query: "روزہ" },
+    { id: "zakat", label: "Zakat", ur: "زکوٰۃ", query: "زکوۃ/زکات" },
+    { id: "nikah", label: "Nikah & Talaq", ur: "نکاح طلاق", query: "نکاح/طلاق" },
+    { id: "business", label: "Business & Riba", ur: "کاروبار سود", query: "کاروبار/سود/بیع" },
+    { id: "taharah", label: "Wuzu & Ghusl", ur: "وضو غسل", query: "وضو/غسل/پاکی" },
+    { id: "hajj", label: "Hajj & Umrah", ur: "حج عمرہ", query: "حج/عمرہ" },
+    { id: "dua", label: "Dua & Wazaif", ur: "دعا وظائف", query: "دعا/وظیفہ" },
+    { id: "women", label: "Women", ur: "خواتین", query: "عورت/خواتین/پردہ" }
+];
+
+var GUIDE_ITEMS = [
+    { sym: "۔", title: "Wildcard (0 or more chars)", ur: "کوئی بھی حرف کتنی ہی بار یا کوئی نہیں", example: "فر۔ض" },
+    { sym: "،", title: "Wildcard (1 or more chars)", ur: "کم از کم ایک یا زیادہ حروف", example: "شر،ط" },
+    { sym: "/", title: "Word OR", ur: "دو یا زیادہ الفاظ کے درمیان «یا»", example: "نماز وقت/اوقات" },
+    { sym: "&", title: "Clause OR", ur: "دو مکمل تلاشوں کے درمیان «یا»", example: "نماز فضیلت&نماز فضائل" },
+    { sym: "'", title: "Optional 1 Char", ur: "کوئی بھی ایک حرف یا کوئی نہیں", example: "انک'ر" },
+    { sym: "٪", title: "Exact Whole Word", ur: "مکمل اور الگ لفظ کی تلاش", example: "دم٪" },
+    { sym: "؟", title: "0 to 2 Characters", ur: "صفر سے دو حروف تک", example: "کت؟ب" },
+    { sym: "!", title: "Direct English / Roman-Urdu", ur: "انگریزی یا رومن اردو میں براہِ راست تلاش", example: "!crypto zakat" }
+];
+
+function repAll(str, find, replace) {
+    if (typeof str !== "string") return "";
+    return str.split(find).join(replace);
 }
-loadScript("eng_ur_db.js", function () {});
-loadScript("fatawa.js", function () {});
-document.getElementsByClassName("chkbb")[4].oncontextmenu=function clrdb(e){
-	e.preventDefault()
-	var c = confirm("کیا تم ڈاٹا دوبارہ ریلوڈ کرنا چاہتے ہو")
-	if(c){
-		localStorage.removeItem("jtr_media_qa_db")
-		location.reload()
-	}
+
+function escapeHtml(str) {
+    return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
 }
-if(location.href.includes("Select")){
-	function dataC(elem){
-		$(".some").css("background","rgb(214, 227, 214)")
-		elem.style.background = "rgb(13, 233, 13)"
-		var loada = elem.getAttribute("data-load")
-		if(!localStorage.jtr_media_qa_loada){
-			localStorage.jtr_media_qa_loada = "1"
-		}
-		Words = ""
-				if(!localStorage.jtr_media_qa_loada.includes(loada)){
-				stringData = $.ajax({
-					url: loada,
-					async: false
-				}).responseText;
-				if(stringData.includes("--1--")){
-					Words = stringData.split("--1--")
-				}else{
-					Words = stringData.split("\n")
-				}
-				rns2()
-				localforage.setItem(loada,stringData,function(){localStorage.jtr_media_qa_loada+=loada})
-				}else{
-							localforage.getItem(loada).then(function(value) {
-							stringData = value;
-							if(stringData.includes("--1--")){
-								Words = stringData.split("--1--")
-							}else{
-								Words = stringData.split("\n")
-							}
-							rns2()
-							}).catch(function(err) {
-							});
-				}
-	}
-}else{
-	document.getElementById("srch").style.display = "none";
-	document.getElementById("theitems").style.display = "block";
-	document.getElementById("theitems").style.padding = "7";
+
+function escapeRegExp(str) {
+    return String(str || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
-var Words;
-if(!localStorage.jtr_media_qa_db){
-		var Words;
-		var stringData;
-		$.ajax({
-			xhr: function () {
-				var xhr = new window.XMLHttpRequest();
-				xhr.upload.addEventListener("progress", function (evt) {
-				}, false);
-				xhr.addEventListener("progress", function (evt) {
-					if (evt.lengthComputable) {
-						var percentComplete = evt.loaded / evt.total;
-						document.getElementById("div").innerHTML = "<p style=\"text-align:center;font-size:37px !important;width: 95%;margin: 0px !important;direction: ltr;color: #0008a5;\">"+Math.round(percentComplete*100)+"% Completed انتظار فرمایئے یہ لوڈنگ صرف پہلی بار ہوگا"+"</p>";
-						document.title = Math.round(percentComplete*100)+"% Completed انتظار فرمایئے یہ لوڈنگ صرف پہلی بار ہوگا";
-					}
-				}, false);
-				return xhr;
-			},
-			url: "data.AM",
-			dataType: "text",
-			error: function(){
-				location.reload();
-			},
-			success: function (data) {
-				document.getElementById("txt").placeholder = " تلاش یہاں سے شروع کریں"
-				document.getElementById("txt").style.opacity = "1";
-				document.getElementById("div").innerHTML = "";
-				stringData = data;
-				document.title = "Maktabatullah Maktaba Jibreel Advance Search Engine with Regular expression (Regex) مکتبہ جبریل سرچ";
-				if(stringData.includes("--1--")){
-					Words = stringData.split("--1--")
-				}else{
-					Words = stringData.split("\n")
-				}
-				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="7"})
-				theRand()
-			}
-		});
-}else if(localStorage.jtr_media_qa_db!="7"){
-		var Words;
-		var stringData;
-		$.ajax({
-			xhr: function () {
-				var xhr = new window.XMLHttpRequest();
-				xhr.upload.addEventListener("progress", function (evt) {
-				}, false);
-				xhr.addEventListener("progress", function (evt) {
-					if (evt.lengthComputable) {
-						var percentComplete = evt.loaded / evt.total;
-						document.getElementById("div").innerHTML = "<p style=\"text-align:center;font-size:37px !important;width: 95%;margin: 0px !important;direction: ltr;color: #0008a5;\">"+Math.round(percentComplete*100)+"% Completed انتظار فرمایئے یہ لوڈنگ صرف پہلی بار ہوگا"+"</p>";
-						document.title = Math.round(percentComplete*100)+"% Completed نیا ڈیٹا لوڈ ہورہا ہیں";
-					}
-				}, false);
-				return xhr;
-			},
-			url: "data.AM",
-			dataType: "text",
-			error: function(){
-				location.reload();
-			},
-			success: function (data) {
-				document.getElementById("txt").placeholder = " تلاش یہاں سے شروع کریں"
-				document.getElementById("txt").style.opacity = "1";
-				document.getElementById("div").innerHTML = "";
-				stringData = data;
-				document.title = "Maktabatullah Maktaba Jibreel Advance Search Engine with Regular expression (Regex) مکتبہ جبریل سرچ";
-				if(stringData.includes("--1--")){
-					Words = stringData.split("--1--")
-				}else{
-					Words = stringData.split("\n")
-				}
-				localforage.setItem("Data",stringData,function(){localStorage.jtr_media_qa_db="7"})
-				theRand()
-			}
-		});
-}else{
-			localforage.getItem('Data').then(function(value) {
-			document.getElementById("txt").placeholder = " تلاش یہاں سے شروع کریں"
-			document.getElementById("txt").style.opacity = "1";
-			stringData = value;
-			if(stringData.includes("--1--")){
-				Words = stringData.split("--1--")
-			}else{
-				Words = stringData.split("\n")
-			}
-			theRand()
-			}).catch(function(err) {
-			});
+
+function stripDiacritics(str) {
+    return String(str || "").replace(/[ًٌٍَُِِّْٰٓۡٔؒ]/g, "");
 }
-window.onscroll = function(){
-	if(window.scrollMaxY==window.scrollY){
-	if(document.getElementById("more")!=null){
-		document.getElementById("more").click()
-		}
-	}
+
+function decodeBasicEntities(str) {
+    return String(str || "")
+        .replace(/&amp;/g, "&")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'");
 }
- function excs(data){
-		var txtToR = "|"+data.textContent;
-		var lclst = localStorage.jtr_media_qa_searchT;
-		var nData = lclst.replace(txtToR,"");
-		localStorage.jtr_media_qa_searchT = nData;
-		var tt = "";
-		var tt2 = "";
-        var dd = localStorage.getItem("jtr_media_qa_searchT");
-        dd = dd.split("|")
-        for (i = 0; i < dd.length; i++) {
-            tt += "<span id='hrf' oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</span>&nbsp;"
-			tt2 += "<menuitem oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</menuitem>"
+
+function formatTimeSec(sec) {
+    var s = parseInt(sec, 10);
+    if (!s || s <= 0) return "";
+    var h = Math.floor(s / 3600);
+    var m = Math.floor((s % 3600) / 60);
+    var r = s % 60;
+    var pad = function(n) { return n < 10 ? "0" + n : String(n); };
+    return h > 0 ? h + ":" + pad(m) + ":" + pad(r) : m + ":" + pad(r);
+}
+
+function showToast(msg) {
+    var el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(ToastTimer);
+    ToastTimer = setTimeout(function() { el.classList.remove("show"); }, 2400);
+}
+
+function loadPrefs() {
+    try {
+        var raw = localStorage.getItem("jtr_media_qa_prefs");
+        if (raw) {
+            var p = JSON.parse(raw);
+            if (p.theme) Prefs.theme = p.theme;
+            if (p.urduFont) Prefs.urduFont = p.urduFont;
+            if (p.fontScale) Prefs.fontScale = parseFloat(p.fontScale) || 1;
         }
-		$(".searchTTE")[0].innerHTML = tt2;
-        $("#searchT")[0].innerHTML = tt;
-		
- }
- function theFunc(){
-	if($("#div span[class='hidden']")[0] == undefined){
-		document.getElementById("more").style.display = "none";
-	}else{
-		$("#div span[class='hidden']")[0].setAttribute("class","show")
-		}
- }
- function filterItems(data,query) {
- query = new RegExp(query,"i");
-  return	data.filter(function(el) {
-		return query.test(el.replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, ""))
-  })
+    } catch (e) {}
+    applyPrefs();
 }
-    function clmm() {
-	try{
-		if ($("#ch:checked").length > 0) {
-		inp = inp.replace(/ؤ|و/g, "(و|ؤ)")
-		inp = inp.replace(/ك|ک/g, "(ك|ک)")
-		inp = inp.replace(/آ|ا|أ|إ/g, "(آ|ا|أ|إ)")
-		inp = inp.replace(/ى|ی|ي/g, "(ى|ی|ي)")
-		inp = inp.replace(/ہ|ھ|ة|ۃ|ه/g, "(ہ|ھ|ة|ۃ|ه)")
-		inp = inp.replace(/م/g, "(مٰ|م)")
-		inp = inp.replace(/[ًٌٍََُِِّْٓ]/g, "")
-		}
-		cnt = 0;
-		Worda = []
-		inp = inp.replace(/(\S+)٪/g,"(^| )$1( |$)")
-		inp = inp.replaceAll("@", "[")
-		inp = inp.replaceAll("#", "]")
-		inp = inp.replaceAll("!", ",")
-		if(inp.includes("&")){
-			var j = inp.split("&")
-			for(i=0;i<j.length;i++){
-				Worda.push(filterItems(Words,j[i].split(".*")[0]))
-			}
-			Worda = Worda.join().split(",")
-			Worda = [...new Set(Worda)];
-		}else{
-			Worda = filterItems(Words,inp.split(".*")[0]);
-			Worda = [...new Set(Worda)];
-		}
-		var theData = "";
-		if(inp.includes("&")){
-				inpv = inp.split("&")
-				for(j=0;j<inpv.length;j++){
-				inp = inpv[j].split(".*");
-				var mMatch = "";
-				for (i = 0; i < Worda.length; i++) {
-				aWords = Worda[i];
-				for(e=0;e<inp.length;e++){
-				theRag = new RegExp(inp[e],"i");
-					if(theRag.test(Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, ""))){
-							mMatch = "true";
-							if(/^<a/.test(Worda[i])){
-								mWords = aWords.replace(Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0], "<font class='st'>" + Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0] + "</font>")
-								aWords = aWords.replace(/(.*\">)(.*)(<\/.*)/g,"$1"+mWords+"$3")
-							}else{
-								mWords = aWords.replace(Worda[i].replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0], "<font class='st'>" + Worda[i].replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0] + "</font>")
-								aWords = mWords
-							}
-					}else{
-						mMatch = "false";
-						break;
-					}
-				}
-				if(mMatch=="true"){
-							if(aWords.includes("&des")){
-										aWords = "<span class='theQ'>"+aWords.replace(/&des/,"</span><br>");
-								}else if(aWords.includes("--2--")){
-										aWords = "<span class='theQ'>"+aWords.replace("--2--","</span><br>");
-								}else if(aWords.includes("ترجمہ:")){
-										aWords = "<span class='theQ'>"+aWords.replace("ترجمہ:","</span><br>");
-								}
-							cnt += 1;
-							$("#cnt")[0].innerHTML = "Total Result: " + cnt
-							//Here 2
-							if(cnt%101==0){
-									theData += "[txtToSpan]<p>"+aWords+"</p>";
-							}else{
-									theData += "<p>"+aWords+"</p>";
-							}
-					}
-				}
-			}
-		}else{
-				inp = inp.split(".*");
-				var mMatch = "";
-				for (i = 0; i < Worda.length; i++) {
-				aWords = Worda[i];
-				for(e=0;e<inp.length;e++){
-				var theRag = new RegExp(inp[e],"i");
-					if(theRag.test(Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, ""))){
-							mMatch = "true";
-							if(/^<a/.test(Worda[i])){
-								mWords = aWords.replace(Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0], "<font class='st'>" + Worda[i].replace(/<.*?>/g,"").replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0] + "</font>")
-								aWords = aWords.replace(/(.*\">)(.*)(<\/.*)/,"$1"+mWords+"$3")
-							}else{
-								mWords = aWords.replace(Worda[i].replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0], "<font class='st'>" + Worda[i].replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "").match(theRag,"i")[0] + "</font>")
-								aWords = mWords
-							}
-					}else{
-						mMatch = "false";
-						break;
-					}
-				}
-				if(mMatch=="true"){
-							if(aWords.includes("&des")){
-										aWords = "<span class='theQ'>"+aWords.replace(/&des/,"</span><br>");
-								}else if(aWords.includes("--2--")){
-										aWords = "<span class='theQ'>"+aWords.replace("--2--","</span><br>");
-								}else if(aWords.includes("ترجمہ:")){
-										aWords = "<span class='theQ'>"+aWords.replace("ترجمہ:","</span><br>");
-								}
-							cnt += 1;
-							$("#cnt")[0].innerHTML = "Total Result: " + cnt
-							if(cnt%101==0){
-									theData += "[txtToSpan]<p>"+aWords+"</p>";
-							}else{
-									theData += "<p>"+aWords+"</p>";
-							}
-					}
-		}
+
+function savePrefs() {
+    try { localStorage.setItem("jtr_media_qa_prefs", JSON.stringify(Prefs)); } catch (e) {}
 }
-}catch(err){
-	console.log("Error: "+err.message)
-	cnt = 0;
+
+function applyPrefs() {
+    var effectiveTheme = Prefs.theme;
+    if (effectiveTheme === "system") {
+        effectiveTheme = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+    }
+    document.documentElement.setAttribute("data-theme", effectiveTheme);
+    document.documentElement.setAttribute("data-urdu-font", Prefs.urduFont);
+    document.documentElement.style.setProperty("--urdu-scale", String(Prefs.fontScale));
+    var range = document.getElementById("fontScaleRange");
+    if (range) range.value = String(Prefs.fontScale);
+    var lbl = document.getElementById("fontSizeVal");
+    if (lbl) lbl.textContent = Math.round(Prefs.fontScale * 100) + "%";
+    updateSegButtons("themeSeg", Prefs.theme);
+    updateSegButtons("fontSeg", Prefs.urduFont);
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", effectiveTheme === "dark" ? "#0C1411" : "#0B6E4F");
 }
-		if(cnt<=0){
-			document.getElementById("cnt").textContent = "Total Result: 0";
-			document.getElementById("div").innerHTML = "";
-			$("#div").html('<p style="text-align: center;">کوئی نتیجہ نہیں ملا</p>');
-		}else{
-			theData = theData.replace("[txtToSpan]","<span class='hidden'>").replace(/\[txtToSpan\]/g,"</span><span class='hidden'>");
-			 $("#div").html("")
-			$("#div").append(theData)
-			if(cnt<101){
-			}else{
-			document.getElementById("div").innerHTML += '<div id="more" onclick="theFunc()" style="text-align: center;cursor: pointer;color: blue;text-decoration: underline;font-size: 21px;">مزید دکھایئے</div>';
-			}
-		}
-		 $("a").click(function (e) {
-            e.preventDefault();
-            var url = $(this).attr('href');
-			if(/^https{0,1}:\/\/.*youtube.com/.test(url)){
-				popup("vid.html?video="+encodeURIComponent($(this)[0].textContent)+"&ytube="+encodeURIComponent(url))
-				}else{
-					popup(url)
-				}
+
+function updateSegButtons(containerId, activeVal) {
+    var box = document.getElementById(containerId);
+    if (!box) return;
+    var btns = box.querySelectorAll(".seg-btn");
+    for (var i = 0; i < btns.length; i++) {
+        btns[i].classList.toggle("active", btns[i].getAttribute("data-val") === activeVal);
+    }
+}
+
+function setTheme(val) {
+    Prefs.theme = val;
+    savePrefs();
+    applyPrefs();
+}
+
+function cycleTheme() {
+    var cur = document.documentElement.getAttribute("data-theme");
+    setTheme(cur === "dark" ? "light" : "dark");
+    showToast(cur === "dark" ? "Light mode" : "Dark mode");
+}
+
+function setUrduFont(val) {
+    Prefs.urduFont = val;
+    savePrefs();
+    applyPrefs();
+}
+
+function setFontScale(val) {
+    Prefs.fontScale = parseFloat(val) || 1;
+    savePrefs();
+    applyPrefs();
+}
+
+function loadUserLists() {
+    try {
+        Bookmarks = JSON.parse(localStorage.getItem("jtr_media_qa_bookmarks") || "[]");
+        if (!Array.isArray(Bookmarks)) Bookmarks = [];
+    } catch (e) { Bookmarks = []; }
+    try {
+        Watched = JSON.parse(localStorage.getItem("jtr_media_qa_watched") || "[]");
+        if (!Array.isArray(Watched)) Watched = [];
+    } catch (e) { Watched = []; }
+    updateSavedBadges();
+}
+
+function saveBookmarks() {
+    try { localStorage.setItem("jtr_media_qa_bookmarks", JSON.stringify(Bookmarks)); } catch (e) {}
+    updateSavedBadges();
+}
+
+function saveWatched() {
+    try { localStorage.setItem("jtr_media_qa_watched", JSON.stringify(Watched.slice(0, 60))); } catch (e) {}
+}
+
+function updateSavedBadges() {
+    var count = Bookmarks.length;
+    var mob = document.getElementById("savedBadgeMobile");
+    if (mob) {
+        mob.textContent = count > 99 ? "99+" : String(count);
+        mob.classList.toggle("hidden", count === 0);
+    }
+    var desk = document.getElementById("savedCountDesktop");
+    if (desk) {
+        desk.textContent = count > 0 ? "(" + count + ")" : "";
+    }
+}
+
+function isBookmarked(entryKey) {
+    for (var i = 0; i < Bookmarks.length; i++) {
+        if (Bookmarks[i].key === entryKey) return true;
+    }
+    return false;
+}
+
+function toggleBookmarkByKey(entryKey, btnEl) {
+    var idx = -1;
+    for (var i = 0; i < Bookmarks.length; i++) {
+        if (Bookmarks[i].key === entryKey) { idx = i; break; }
+    }
+    if (idx >= 0) {
+        Bookmarks.splice(idx, 1);
+        saveBookmarks();
+        showToast("Removed from Saved");
+    } else {
+        var entry = findEntryByKey(entryKey);
+        if (!entry) return;
+        Bookmarks.unshift({
+            key: entry.key,
+            url: entry.url,
+            videoId: entry.videoId,
+            startSec: entry.startSec,
+            urdu: entry.urdu,
+            latin: entry.latin,
+            mufti: entry.mufti,
+            clipNum: entry.clipNum,
+            plain: entry.plain,
+            note: "",
+            savedAt: Date.now()
         });
+        saveBookmarks();
+        showToast("Saved to Bookmarks");
+    }
+    if (btnEl) {
+        btnEl.classList.toggle("saved", idx < 0);
+    }
+    if (document.getElementById("tab-saved").classList.contains("active")) {
+        renderSavedTab();
+    }
+}
 
+function findEntryByKey(key) {
+    for (var i = 0; i < Entries.length; i++) {
+        if (Entries[i].key === key) return Entries[i];
+    }
+    for (var j = 0; j < Bookmarks.length; j++) {
+        if (Bookmarks[j].key === key) return Bookmarks[j];
+    }
+    for (var k = 0; k < Watched.length; k++) {
+        if (Watched[k].key === key) return Watched[k];
+    }
+    return null;
+}
 
-        if (cnt<=0) {
-            $("#txtR").prop("disabled", true);
-            $("#txtR").css("opacity", ".4");
+function recordWatched(entry) {
+    if (!entry || !entry.key) return;
+    Watched = Watched.filter(function(item) { return item.key !== entry.key; });
+    Watched.unshift({
+        key: entry.key,
+        url: entry.url,
+        videoId: entry.videoId,
+        startSec: entry.startSec,
+        urdu: entry.urdu,
+        latin: entry.latin,
+        mufti: entry.mufti,
+        clipNum: entry.clipNum,
+        plain: entry.plain,
+        watchedAt: Date.now()
+    });
+    saveWatched();
+}
+
+function normalizeScholarName(raw) {
+    if (!raw) return "";
+    var s = raw.replace(/\s+/g, " ").replace(/[.:\-–—]+$/, "").trim();
+    if (/Mufti Tariq Masood|Mufti Tariq Masud/i.test(s)) return "Mufti Tariq Masood";
+    if (/Mufti Amjad/i.test(s)) return "Mufti Amjad M Mohammed";
+    if (/Mufti Zarwali/i.test(s)) return "Mufti Zarwali Khan";
+    if (/Mufti Online/i.test(s)) return "AL Mufti Online";
+    if (/Mufti Muhammad ibn Adam/i.test(s)) return "Mufti Muhammad ibn Adam";
+    if (/Mufti Abdur/i.test(s)) return "Mufti Abdur-Rahman";
+    return s;
+}
+
+function parseEntryLine(rawLine, idx) {
+    var line = rawLine.trim();
+    if (!line) return null;
+    var m = line.match(/^<a\s+href="([^"]+)">([\s\S]+)<\/a>$/i);
+    var url = "";
+    var text = line;
+    var isLink = false;
+    if (m) {
+        url = decodeBasicEntities(m[1]);
+        text = decodeBasicEntities(m[2]);
+        isLink = true;
+    } else {
+        text = decodeBasicEntities(line.replace(/<[^>]*>/g, ""));
+    }
+    var videoId = "";
+    var startSec = 0;
+    if (url) {
+        var idM = url.match(/(?:[?&]v=|youtu\.be\/|\/embed\/|\/shorts\/)([\w-]{11})/);
+        if (idM) videoId = idM[1];
+        var tM = url.match(/[?&]t=(\d+)s?/);
+        if (tM) startSec = parseInt(tM[1], 10) || 0;
+    }
+
+    var urdu = "";
+    var latin = "";
+    var tabIdx = text.indexOf("\t");
+    if (tabIdx !== -1) {
+        var leftPart = text.slice(0, tabIdx).trim();
+        var rightPart = text.slice(tabIdx + 1).trim();
+        var leftHasUr = /[\u0600-\u06FF]/.test(leftPart);
+        var rightHasUr = /[\u0600-\u06FF]/.test(rightPart);
+        if (rightHasUr && !leftHasUr) {
+            urdu = rightPart;
+            latin = leftPart;
+        } else if (leftHasUr && !rightHasUr) {
+            urdu = leftPart;
+            latin = rightPart;
         } else {
-            $("#txtR").prop("disabled", false);
-            $("#txtR").css("opacity", "1");
-        }
-		cnt = null
-		inpv = null
-		Worda = null;
-    }
-
-    function checka() {
-        if ($("#cnt")[0].innerHTML != "") {
-            var aa = parseInt($("#cnt")[0].innerHTML.substr(14));
-            if (aa >= 800) {
-                var pp = prompt("رزلٹ بہت زیادہ ہیں اسلئے فلٹر کیلئے الفاظ ہیاں لکھے");
-                $("#txtR")[0].value = pp;
-                rns3()
-            }
-        }
-    }
-
-    function searchTT() {
-	   console.log("بسم اللہ الرحمن الرحیم");
-        var ee = $("#txt")[0].value;
-        if (localStorage.getItem("jtr_media_qa_searchT")) {
-            var aa = localStorage.getItem("jtr_media_qa_searchT");
-            if (ee != "") {
-                if (localStorage.getItem("jtr_media_qa_searchT").includes(ee)) {
-
-                } else {
-                    var gg = aa + "|" + ee;
-                    localStorage.setItem("jtr_media_qa_searchT", gg);
-                }
+            var pipeM = leftPart.match(/^(.*?)\s*\|\s*([\u0600-\u06FF][\s\S]*)$/);
+            if (pipeM) {
+                latin = pipeM[1].trim() + (rightPart ? " — " + rightPart : "");
+                urdu = pipeM[2].trim();
             } else {
-
+                urdu = rightPart;
+                latin = leftPart;
             }
+        }
+    } else {
+        var pipeSplit = text.match(/^(.*?)\s*\|\s*([\u0600-\u06FF][\s\S]*)$/);
+        if (pipeSplit && !/[\u0600-\u06FF]/.test(pipeSplit[1])) {
+            latin = pipeSplit[1].trim();
+            urdu = pipeSplit[2].trim();
+        } else if (/[\u0600-\u06FF]/.test(text)) {
+            urdu = text;
         } else {
-            var ff = "اللہ اکبر|محمد رسول اللہ|نماز کس/کیس/طریق&جمع فر۔ض/وق'ت/شر،ط/و'ج'ب"
-            localStorage.setItem("jtr_media_qa_searchT", ff);
+            latin = text;
         }
-        var tt = "";
-		var tt2 = "";
-        var dd = localStorage.getItem("jtr_media_qa_searchT");
-        dd = dd.split("|")
-        for (i = 0; i < dd.length; i++) {
-            tt += "<span id='hrf' oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</span>&nbsp;"
-			tt2 += "<menuitem oncontextmenu='excs(this);return false;' onclick='$(\"#txt\")[0].value = this.innerHTML;rns2();'>" + dd[i] + "</menuitem>"
-        }
-		$(".searchTTE")[0].innerHTML = tt2;
-        $("#searchT")[0].innerHTML = tt;
     }
 
-    function loadScript(url, callback) {
-
-        var script = document.createElement("script")
-        script.type = "text/javascript";
-
-        if (script.readyState) { //IE
-            script.onreadystatechange = function () {
-                if (script.readyState == "loaded" ||
-                    script.readyState == "complete") {
-                    script.onreadystatechange = null;
-                    callback();
-                }
-            };
-        } else { //Others
-            script.onload = function () {
-                callback();
-            };
-        }
-
-        script.src = url;
-        document.getElementsByTagName("head")[0].appendChild(script);
+    var mufti = "";
+    var mfMatch = text.match(/Mufti\s+[A-Z][a-zA-Z.\s]{2,32}?(?=\s*(?:\||Sahib|Sb|SB|\t|$|[-–—]))/);
+    if (mfMatch) {
+        mufti = normalizeScholarName(mfMatch[0]);
+    } else if (/Jamia-Tur-Rasheed/i.test(text)) {
+        mufti = "Jamia-Tur-Rasheed";
+    } else if (/Fiqhour/i.test(text)) {
+        mufti = "Fiqhour";
     }
 
-    function rns3() {
-		$("#div span[class='hidden']").attr("class","show")
-		if(document.getElementById("more")!=null){
-			document.getElementById("more").style.display = "none";
-		}
-        $("br").remove()
-        inp = $("#txtR").val()
-        if (inp == "") {
-            $("p").css("display", "block")
-        }
-        str1 = "";
-        str2 = "";
-		if(inp.match(/(\S+)ٓ/)!=null){
-			inp = inp.replaceAll("ٓ","");
-			inp = inp.split("").join().replace(/,/g,"'");
-		}
-        inp = inp.replace(/(\d)(\۔)(\d*)/, ".{$1,$3}")
-        inp = inp.replaceAll("۔", ".{0,}")
-        inp = inp.replaceAll("،", ".+")
-        inp = inp.replaceAll("'", ".?")
-        inp = inp.replaceAll("؎", ".")
-        inp = inp.replace(/(\S+)؛/g, "($1){0,1}")
-		inp = inp.replaceAll("؟", ".{0,2}")
-        if (inp.includes("&")) {
-            inp = inp.replaceAll("&", "||")
-        }
-        if (inp.includes(" ")) {
-            if (inp.includes("||")) {
-                spl = inp.split("||")
-                for (i = 0; i < spl.length; i++) {
-                    str1 = spl[i].split(/\s/).reverse().join(" ");
-                    inp = inp + "|" + str1
-                }
+    var clipNum = "";
+    var clipM = text.match(/Short Clip\s*#\s*(\d+)/i);
+    if (clipM) clipNum = "Clip #" + clipM[1];
 
-            } else {
-                inp = inp + "|" + inp.split(/\s/).reverse().join(" ");
-            }
+    var plain = text.replace(/\t+/g, " ");
+    var norm = stripDiacritics(plain);
+
+    return {
+        idx: idx,
+        key: url || ("line_" + idx),
+        raw: line,
+        isLink: isLink,
+        url: url,
+        videoId: videoId,
+        startSec: startSec,
+        urdu: urdu,
+        latin: latin,
+        mufti: mufti,
+        clipNum: clipNum,
+        plain: plain,
+        norm: norm,
+        len: plain.length
+    };
+}
+
+function buildIndexFromRaw(rawText) {
+    stringData = rawText || "";
+    var rawLines = stringData.indexOf("--1--") !== -1 ? stringData.split("--1--") : stringData.split(/\r?\n/);
+    Words = [];
+    Entries = [];
+    var scholarCounts = {};
+    var uniqueVids = {};
+    for (var i = 0; i < rawLines.length; i++) {
+        var ln = rawLines[i];
+        if (!ln || !ln.trim()) continue;
+        Words.push(ln);
+        var entry = parseEntryLine(ln, Entries.length);
+        if (entry) {
+            Entries.push(entry);
+            if (entry.videoId) uniqueVids[entry.videoId] = 1;
+            if (entry.mufti) scholarCounts[entry.mufti] = (scholarCounts[entry.mufti] || 0) + 1;
         }
-		
-		inp = inp.replace(/ؤ|و/g, "(و|ؤ)")
-		inp = inp.replace(/ك|ک/g, "(ك|ک)")
-		inp = inp.replace(/آ|ا|أ|إ/g, "(آ|ا|أ|إ)")
-		inp = inp.replace(/ى|ی|ي/g, "(ى|ی|ي)")
-		inp = inp.replace(/ه|ھ/g, "(ه|ھ)")
-		inp = inp.replace(/ة|ۃ/g, "(ة|ۃ)")
-        inp = inp.replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, "")
-        inp = inp.replace(" ", ".*")
-        var reg = new RegExp(inp, "i");
-        $('p').each(function (i) {
-            if (reg.test($(this).text().replace(/[ًٌٍََُِِّْٰٓۡٔؒ]/g, ""))) {
-                $(this).css("display", "block")
-            } else {
-                $(this).css("display", "none");
+    }
+    var scholarList = Object.keys(scholarCounts).sort(function(x, y) {
+        return scholarCounts[y] - scholarCounts[x];
+    });
+    var sel = document.getElementById("scholarFilter");
+    if (sel) {
+        var opts = '<option value="">All Scholars (' + scholarList.length + ')</option>';
+        for (var s = 0; s < Math.min(scholarList.length, 40); s++) {
+            var name = scholarList[s];
+            opts += '<option value="' + escapeHtml(name) + '">' + escapeHtml(name) + ' (' + scholarCounts[name] + ')</option>';
+        }
+        sel.innerHTML = opts;
+    }
+    var vidCount = Object.keys(uniqueVids).length;
+    var badge = document.getElementById("dbBadge");
+    if (badge) badge.textContent = Entries.length.toLocaleString() + " Fatwas • " + vidCount.toLocaleString() + " Videos";
+    var stE = document.getElementById("statEntries");
+    var stV = document.getElementById("statVideos");
+    var stS = document.getElementById("statScholars");
+    if (stE) stE.textContent = Entries.length.toLocaleString();
+    if (stV) stV.textContent = vidCount.toLocaleString();
+    if (stS) stS.textContent = scholarList.length.toLocaleString();
+    var txtEl = document.getElementById("txt");
+    if (txtEl) {
+        txtEl.placeholder = "Search Urdu, Roman Urdu, or English... (تلاش یہاں سے شروع کریں)";
+        txtEl.style.opacity = "1";
+    }
+    document.title = "JTR Media Q&A — Maktabatullah Search Engine (مکتبہ جبریل سرچ)";
+
+    var params = new URLSearchParams(window.location.search);
+    var initQ = params.get("q");
+    if (initQ) {
+        document.getElementById("txt").value = initQ;
+        updateClearButtons();
+        rns2();
+    } else {
+        theRand();
+    }
+}
+
+function showLoadingProgress(pct, label) {
+    var div = document.getElementById("div");
+    if (!div) return;
+    var p = Math.max(0, Math.min(100, Math.round(pct)));
+    div.innerHTML =
+        '<div class="state-card">' +
+        '<h3>' + p + '% Loaded</h3>' +
+        '<div class="progress-track"><div class="progress-fill" style="width:' + p + '%"></div></div>' +
+        '<p class="qa-urdu" style="text-align:center">' + escapeHtml(label || "انتظار فرمائیے، یہ لوڈنگ صرف پہلی بار ہوگی") + '</p>' +
+        '</div>';
+    document.title = p + "% — Loading JTR Media Q&A";
+}
+
+function showLoadError() {
+    var div = document.getElementById("div");
+    if (!div) return;
+    var isFile = location.protocol === "file:";
+    div.innerHTML =
+        '<div class="state-card">' +
+        '<h3>Could not load data.AM</h3>' +
+        '<p>' + (isFile
+            ? 'Your browser blocked automatic loading of <code>data.AM</code> over <code>file://</code>. Select <code>data.AM</code> below or run a local server (e.g. <code>python -m http.server</code>).'
+            : 'Please check your connection or make sure <code>data.AM</code> is in the same folder as <code>index.html</code>.') + '</p>' +
+        '<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">' +
+        '<button type="button" class="btn btn-primary" onclick="fetchDataAM(false)">Retry</button>' +
+        '<label class="btn" style="margin:0;cursor:pointer">Select data.AM File<input type="file" accept=".AM,.txt" style="display:none" onchange="handleManualDataFile(event)"></label>' +
+        '</div></div>';
+    document.getElementById("cnt").textContent = "Database not loaded";
+}
+
+function handleManualDataFile(evt) {
+    var file = evt.target && evt.target.files && evt.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function(e) {
+        var text = e.target.result;
+        if (!text) return;
+        localforage.setItem("Data", text).then(function() {
+            localStorage.jtr_media_qa_db="7";
+        }).catch(function() {});
+        buildIndexFromRaw(text);
+        showToast("Loaded " + file.name + " (" + Entries.length.toLocaleString() + " entries)");
+        switchTab("search");
+    };
+    reader.readAsText(file, "utf-8");
+}
+
+function fetchDataAM(isUpdate) {
+    showLoadingProgress(5, isUpdate ? "نیا ڈیٹا لوڈ ہو رہا ہے..." : "انتظار فرمائیے، یہ لوڈنگ صرف پہلی بار ہوگی");
+    $.ajax({
+        xhr: function() {
+            var xhr = new window.XMLHttpRequest();
+            xhr.addEventListener("progress", function(evt) {
+                if (evt.lengthComputable && evt.total > 0) {
+                    showLoadingProgress((evt.loaded / evt.total) * 100, isUpdate ? "نیا ڈیٹا لوڈ ہو رہا ہے..." : "انتظار فرمائیے، یہ لوڈنگ صرف پہلی بار ہوگی");
+                }
+            }, false);
+            return xhr;
+        },
+        url: "data.AM",
+        dataType: "text",
+        error: function() {
+            showLoadError();
+        },
+        success: function(data) {
+            if (!data) {
+                showLoadError();
+                return;
             }
+            localforage.setItem("Data", data).then(function() {
+                localStorage.jtr_media_qa_db="7";
+            }).catch(function() {});
+            buildIndexFromRaw(data);
+        }
+    });
+}
+
+function initDatabase() {
+    if (!localStorage.jtr_media_qa_db) {
+        fetchDataAM(false);
+    } else if (localStorage.jtr_media_qa_db!="7") {
+        fetchDataAM(true);
+    } else {
+        showLoadingProgress(40, "محفوظ ڈیٹا لوڈ ہو رہا ہے...");
+        localforage.getItem("Data").then(function(value) {
+            if (typeof value === "string" && value.length > 0) {
+                buildIndexFromRaw(value);
+            } else {
+                fetchDataAM(false);
+            }
+        }).catch(function() {
+            fetchDataAM(false);
         });
-        var cnt = $("p[style*='display: block;']").length
-        $("#cnt")[0].innerHTML = "Total Result: " + cnt
-
     }
+}
 
+function loadScript(url, callback) {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.onload = function() {
+        if (typeof callback === "function") callback();
+    };
+    script.onerror = function() {
+        if (typeof callback === "function") callback();
+    };
+    script.src = url;
+    document.getElementsByTagName("head")[0].appendChild(script);
+}
 
-    function rns2() {
-        function isMatch(searchOnString, searchText) {
-            searchText = searchText.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-            return searchOnString.match(new RegExp("\\b" + searchText + "\\b", "i")) != null;
-        }
-		function datam(){
-		if(inp.match(/(\S+)ٓ/)!=null){
-			if(inp.match(/ٓ/g).length>1){
-				inp = inp.split("").join("'").replaceAll("ٓ","")
-			}else{
-			if(inp.includes("&")){
-				inp = inp.replace("&"," & ")
-			}
-			var b = inp.match(/(\S+)ٓ/)[0];
-			var c = inp.match(/(\S+)ٓ/)[1].split("").join("'");
-			inp = inp.replace(b,c);
-			inp = inp.replace(" & ","&")
-			}
-		}
-		inp = inp.trim()
-		inp = inp.replace(/^&|^\||&$|\|$/g,"")
-		inp = inp.replace(/\s+&/g,"&")
-		inp = inp.replace(/&\s+/g,"&")
-		inp = inp.replace(/\|/,"&")
-		inp = inp.replace(/(\d)\۔(\d+)/g, ".{$1!$2}")
-		inp = inp.replaceAll("۔", ".{0!}")
-		inp = inp.replace(/٭/g, "^")
-		inp = inp.replace(/(.):(.)/g, "@$1$2#")
-		inp = inp.replaceAll("،", ".+")
-		inp = inp.replaceAll("'", ".?")
-		inp = inp.replaceAll("ْ", ".")
-		inp = inp.replaceAll("؎", ".")
-		inp = inp.replace(/(\S+)؛/g, "($1){0!1}")
-		inp = inp.replaceAll("؟", ".{0!2}")
-		if($("#engsrch:checked").length == 0){
-			inp = inp.replace(/[a-zA-Z]+/g, "")
-		}
-		inp = inp.replaceAll("  ", " ")
-		inp = inp.trim();
-		$("#txtH").val(inp);
-		}
-        $("#txt")[0].value = $("#txt").val().replaceAll("&amp;", "&")
-        inp = $("#txt").val()
-		if(inp.includes("!")){
-			inp = inp.replaceAll("!","")
-			document.getElementById("dpsrch").checked = false;
-			document.getElementById("engsrch").checked = "checked";
-		}
-        if ($("#engsrch:checked").length == 0) {
-            dt = "";
-            $("#txtH").val(inp);
-            dt = inp
-                aa = a.split("|");
-                for (i = 0; i < aa.length; i++) {
-                    aaa = aa[i].split("-")
-					var gla = new RegExp(aaa[0].replaceAll("/","\|"),'i')
-					if(dt.match(gla)!=null){
-							var mking = "\\b"+aaa[0].replaceAll("/","\|")+"\\b";
-							var ala = new RegExp(mking,'i')
-                            dt = dt.replace(ala,aaa[1])
-                    }
-                }
-				inp = inp.replace(inp, dt)
-                datam()
-                rns();
-        } else {
-			datam()
-			rns();
-        };
-        var aas = document.getElementsByClassName("chkbb");
-        for (i = 0; i < aas.length; i++) {
-            if (aas[i].children[0].checked) {
-                aas[i].style.background = "#0de90d"
-            } else {
-                aas[i].style.background = "#e6dddd"
+function buildEngUrMap() {
+    if (EngUrMap || typeof window.a !== "string") return;
+    EngUrMap = [];
+    var pairs = window.a.split("|");
+    for (var i = 0; i < pairs.length; i++) {
+        var dash = pairs[i].indexOf("-");
+        if (dash <= 0) continue;
+        var keys = pairs[i].slice(0, dash).split("/");
+        var ur = pairs[i].slice(dash + 1).trim();
+        if (!ur) continue;
+        for (var k = 0; k < keys.length; k++) {
+            var key = keys[k].trim().toLowerCase();
+            if (key.length >= 2) {
+                EngUrMap.push({ key: key, ur: ur });
             }
         }
-    };
-
-
-    function popup(url) {
-        var width = screen.width / 1.2;
-        var height = screen.width / 1.5;
-        var left = (screen.width - width) / 2;
-        var top = (screen.height - height) / 2;
-        var params = 'width=' + width + ', height=' + height;
-        params += ', top=' + top + ', left=' + left;
-        params += ', directories=no';
-        params += ', location=no';
-        params += ', menubar=no';
-        params += ', resizable=no';
-        params += ', scrollbars=yes';
-        params += ', status=no';
-        params += ', toolbar=no';
-        newwin = window.open(url, 'Allaahh ho akbar', params);
-        if (window.focus) {
-            newwin.focus()
-        }
-        return false;
     }
+    EngUrMap.sort(function(x, y) { return y.key.length - x.key.length; });
+}
 
-    String.prototype.replaceAll = function (search, replacement) {
-        var target = this;
-        return target.replace(new RegExp(search, 'g'), replacement);
-    };
-
-    String.prototype.rp= function (theString) {
-        var aa = this;
-        var theString = theString.trim();
-        theString = theString.replaceAll("-", "|")
-		theString = theString.replaceAll(" ", ".{0!}")
-		theString = theString.replaceAll("\"", ".{0!}")
-		theString = theString.replaceAll("ـ", ".{0!}")
-		var rs = new RegExp(theString.replace(/٪/g,"").replace(/\.\{0!\}/g,".{0,}"),"g")
-        return aa.replace(rs, "(" + theString + ")")
-    };
-
-    function isMatch(searchOnString, searchText) {
-        searchText = searchText.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-        return searchOnString.match(new RegExp("\\b" + searchText + "\\b", "i")) != null;
+String.prototype.rp = function(theString) {
+    var aa = String(this);
+    var cleaned = String(theString || "").trim();
+    cleaned = repAll(cleaned, "-", "|");
+    cleaned = repAll(cleaned, " ", ".{0!}");
+    cleaned = repAll(cleaned, '"', ".{0!}");
+    cleaned = repAll(cleaned, "ـ", ".{0!}");
+    var pat = cleaned.replace(/٪/g, "").replace(/\.\{0!\}/g, ".{0,}");
+    try {
+        var rs = new RegExp(pat, "g");
+        return aa.replace(rs, "(" + cleaned + ")");
+    } catch (e) {
+        return aa;
     }
-	
+};
+
 if (!String.prototype.replaceLast) {
     String.prototype.replaceLast = function(find, replace) {
         var index = this.lastIndexOf(find);
@@ -969,154 +2085,1156 @@ if (!String.prototype.replaceLast) {
             return this.substring(0, index) + replace + this.substring(index + find.length);
         }
         return this.toString();
+    };
+}
+
+function normalizeArabicCharsInRegex(str) {
+    str = str.replace(/ؤ|و/g, "(و|ؤ)");
+    str = str.replace(/ك|ک/g, "(ك|ک)");
+    str = str.replace(/آ|ا|أ|إ/g, "(آ|ا|أ|إ)");
+    str = str.replace(/ى|ی|ي/g, "(ى|ی|ي)");
+    str = str.replace(/ہ|ھ|ة|ۃ|ه/g, "(ہ|ھ|ة|ۃ|ه)");
+    str = str.replace(/م/g, "(مٰ|م)");
+    str = str.replace(/[ًٌٍَُِِّْٓ]/g, "");
+    return str;
+}
+
+function applyCustomShortcuts(raw) {
+    var s = String(raw || "");
+    if (/(\S+)ٓ/.test(s)) {
+        var mAll = s.match(/ٓ/g);
+        if (mAll && mAll.length > 1) {
+            s = repAll(s.split("").join("'"), "ٓ", "");
+        } else {
+            if (s.indexOf("&") !== -1) s = s.replace("&", " & ");
+            var mt = s.match(/(\S+)ٓ/);
+            if (mt) {
+                var c = mt[1].split("").join("'");
+                s = s.replace(mt[0], c);
+            }
+            s = s.replace(" & ", "&");
+        }
+    }
+    s = s.trim();
+    s = s.replace(/^&|^\||&$|\|$/g, "");
+    s = s.replace(/\s+&/g, "&");
+    s = s.replace(/&\s+/g, "&");
+    s = s.replace(/\|/g, "&");
+    s = s.replace(/(\d)۔(\d+)/g, ".{$1!$2}");
+    s = repAll(s, "۔", ".{0!}");
+    s = s.replace(/٭/g, "^");
+    s = s.replace(/(.):(.)/g, "@$1$2#");
+    s = repAll(s, "،", ".+");
+    s = repAll(s, "'", ".?");
+    s = repAll(s, "ْ", ".");
+    s = repAll(s, "؎", ".");
+    s = s.replace(/(\S+)؛/g, "($1){0!1}");
+    s = repAll(s, "؟", ".{0!2}");
+    s = s.replace(/\s{2,}/g, " ").trim();
+    return s;
+}
+
+function translateEnglishBilingual(query) {
+    buildEngUrMap();
+    if (!EngUrMap || !/[a-zA-Z]{2,}/.test(query)) return query;
+    var lower = query.toLowerCase();
+    var translated = query;
+    var changed = false;
+    for (var i = 0; i < EngUrMap.length; i++) {
+        var item = EngUrMap[i];
+        if (lower.indexOf(item.key) !== -1) {
+            var rx = new RegExp("\\b" + escapeRegExp(item.key) + "\\b", "gi");
+            if (rx.test(translated)) {
+                translated = translated.replace(rx, item.ur);
+                changed = true;
+            }
+        }
+    }
+    if (!changed) return query;
+    var cleanTranslated = translated.replace(/[a-zA-Z]+/g, "").replace(/\s{2,}/g, " ").trim();
+    if (cleanTranslated && cleanTranslated !== query.trim()) {
+        return query.trim() + "&" + cleanTranslated;
+    }
+    return query;
+}
+
+function syncOptionStyles() {
+    var ids = ["dpsrch", "engsrch", "ch", "od"];
+    for (var i = 0; i < ids.length; i++) {
+        var el = document.getElementById(ids[i]);
+        if (el && el.parentElement) {
+            el.parentElement.classList.toggle("is-on", !!el.checked);
+        }
     }
 }
-    function clr() {
-        $("#dpsrch").prop("checked", false);
+
+function onOptionToggle(id) {
+    if (id === "dpsrch" && document.getElementById("dpsrch").checked) {
+        document.getElementById("engsrch").checked = false;
+    }
+    syncOptionStyles();
+    if (document.getElementById("txt").value.trim()) {
         rns2();
     }
+}
 
-    function rns() {
-        if ($("#dpsrch:checked").length > 0) {
-            $("#engsrch").prop("checked", false);
-        }
-        if ($("#engsrch:checked").length > 0) {
-            $("#dpsrch").prop("checked", false);
-        }
+function clr() {
+    if (document.getElementById("engsrch").checked) {
+        document.getElementById("dpsrch").checked = false;
+    }
+    syncOptionStyles();
+    if (document.getElementById("txt").value.trim()) {
+        rns2();
+    }
+}
 
-        inp = $("#txtH").val()
-		inp = inp.rp("اللہ-للَّه-الله-لِلَّه-للہ-اللَّهِ-لِلَّهِ-لِلَّهِ");
-		if(inp.match(/\s/g)!=null&&inp.match(/&/g)==null&&$("#od:checked").length>0){
-		if(inp.match(/\s/g).length>=2){
-					function *permute(a, n = a.length) {
-				  if (n <= 1) yield a.slice();
-				  else for (let i = 0; i < n; i++) {
-					yield *permute(a, n - 1);
-					const j = n % 2 ? 0 : i;
-					[a[n-1], a[j]] = [a[j], a[n-1]];
-				  }
-				}
-				inp = Array.from(permute(inp.split(' '))).map(perm => perm.join(' ')).toString().replace(/,/g,"%").trim();
-			}else if(inp.match(/\s/g).length>150){
-					var a = inp.replace(/(\S+)\s/g,"(?=.*$1)")
-						a = a.replaceLast(")",") ")
-						inp = a;
-				}
-		}
-        if (inp.includes("&")) {
-            var dta = inp.split("&")
-            var dta2 = "";
-            for (i = 0; i < dta.length; i++) {
-                if (dta[i].includes("/")) {
-                    dta2 += dta[i].replaceAll(/(\S+)\/(\S+)/gi, "($1|$2)") + "]]";
-                } else {
-                    dta2 += dta[i] + "]]";
+function rns2() {
+    var txtEl = document.getElementById("txt");
+    if (!txtEl) return;
+    txtEl.value = repAll(txtEl.value, "&amp;", "&");
+    inp = txtEl.value;
+    if (inp.indexOf("!") !== -1) {
+        inp = repAll(inp, "!", "");
+        document.getElementById("dpsrch").checked = false;
+        document.getElementById("engsrch").checked = true;
+    }
+    syncOptionStyles();
+
+    var isDirectEng = document.getElementById("engsrch").checked;
+    if (!isDirectEng) {
+        inp = translateEnglishBilingual(inp);
+    }
+    inp = applyCustomShortcuts(inp);
+    document.getElementById("txtH").value = inp;
+    rns();
+}
+
+function rns() {
+    if (document.getElementById("dpsrch").checked) {
+        document.getElementById("engsrch").checked = false;
+    }
+    syncOptionStyles();
+
+    inp = document.getElementById("txtH").value || "";
+    if (!inp.trim()) {
+        theRand();
+        return;
+    }
+
+    inp = inp.rp("اللہ-للَّه-الله-لِلَّه-للہ-اللَّهِ-لِلَّهِ");
+
+    var ignoreOrder = document.getElementById("od").checked;
+    var clauses = inp.split("&").map(function(c) { return c.trim(); }).filter(Boolean);
+    var processedClauses = [];
+
+    for (var i = 0; i < clauses.length; i++) {
+        var c = clauses[i];
+        c = c.replace(/(\S+)\/(\S+)/g, function(full) {
+            return "(" + full.split("/").join("|") + ")";
+        });
+        c = repAll(c, "/", "|");
+        c = repAll(c, '"', ".{0,}");
+        if (document.getElementById("dpsrch").checked && typeof window.synonoms === "function") {
+            inp = c;
+            window.synonoms();
+            c = inp;
+        }
+        processedClauses.push(c);
+    }
+
+    inp = processedClauses.join("&");
+    clmm(ignoreOrder);
+}
+
+function clmm(ignoreOrder) {
+    var ignoreDiacritics = document.getElementById("ch").checked;
+    var rawQuery = inp || "";
+    if (ignoreDiacritics) {
+        rawQuery = normalizeArabicCharsInRegex(rawQuery);
+    }
+    rawQuery = rawQuery.replace(/(\S+)٪/g, "(^| )$1( |$)");
+    rawQuery = repAll(rawQuery, "@", "[");
+    rawQuery = repAll(rawQuery, "#", "]");
+    rawQuery = repAll(rawQuery, "!", ",");
+
+    var clauses = rawQuery.split("&").map(function(c) { return c.trim(); }).filter(Boolean);
+    var compiledClauses = [];
+    ActiveHighlightRegexes = [];
+
+    for (var c = 0; c < clauses.length; c++) {
+        var tokens = clauses[c].split(/\s+/).filter(Boolean);
+        var tokenRegexes = [];
+        var validClause = true;
+        for (var t = 0; t < tokens.length; t++) {
+            try {
+                var rx = new RegExp(tokens[t], "i");
+                tokenRegexes.push(rx);
+                ActiveHighlightRegexes.push(new RegExp(tokens[t], "gi"));
+            } catch (e) {
+                try {
+                    var safeRx = new RegExp(escapeRegExp(tokens[t]), "i");
+                    tokenRegexes.push(safeRx);
+                    ActiveHighlightRegexes.push(new RegExp(escapeRegExp(tokens[t]), "gi"));
+                } catch (e2) {
+                    validClause = false;
                 }
             }
-            dta2 = dta2.replace("]]","]] ").split(' ').reverse().join(' ').replace(/]]/, '').split(' ').reverse().join(' ').replace("]] ","]]").replaceAll("]]", "&");
-            inp = dta2.replaceAll("/", "|")
-			
-        } else {
-            var dta = inp
-            var dta2 = "";
-            dta2 += dta.replaceAll("%"," % ").replaceAll(/(\S+)\/(\S+)/gi, "($1|$2)") + "]]";
-            dta2 = dta2.split(' ').reverse().join(' ').replace(/]]/, '').split(' ').reverse().join(' ');
-            dta2 = dta2.replaceAll("]]", "&").replaceAll(" % ","%")
-            inp = dta2.replaceAll("/", "|")
         }
-		inp = inp.replaceAll("\"", ".{0,}")
-        if (inp == "") {
-            $("#div").html("");
-            $("#cnt")[0].innerHTML = "Total Result: " + 0
-			$("#txtR").prop("disabled", true);
-            $("#txtR").css("opacity", ".4");
-        } else {
-            $("#div").html('<p style="text-align: center;font-size: 170% !important;">تلاش ہورہی ہیں</p>');
-            str1 = "";
-            str2 = "";
-
-			if(inp.match(/\s/g)==null){
-			
-			}else{
-				if (($("#od:checked").length > 0 && inp.match(/\s/g).length<2)||inp.match(/\|\|/g)!=null) {
-					if (inp.includes(" ")) {
-						if (inp.includes("||")) {
-							spl = inp.split("||")
-							for (i = 0; i < spl.length; i++) {
-								str1 = spl[i].split(/\s/).reverse().join(" ");
-								inp = inp + "|" + str1
-							}
-
-						} else {
-							inp = inp + "|" + inp.split(/\s/).reverse().join(" ");
-						}
-					}
-				}
-			}
-            cnt = 0;
-			inp = inp.replace(/\|\|/g, "|")
-			inp = inp.replaceAll(" ", ".*")
-            console.log("اللہ اکبر کبیرا")
-            if ($("#dpsrch:checked").length != 0) {
-					synonoms()
-                    inp = inp.trim();
-                    clmm()
+        if (validClause && tokenRegexes.length > 0) {
+            var orderedRx = null;
+            if (!ignoreOrder && tokens.length > 1) {
+                try {
+                    orderedRx = new RegExp(tokens.join(".*"), "i");
+                } catch (e) {
+                    orderedRx = null;
+                }
             }
-            if ($("#engsrch:checked").length == 0 && $("#dpsrch:checked").length == 0) {
-                clmm()
-            }
-
-            if ($("#engsrch:checked").length != 0) {
-                //loadScript("fatawa_eng.js", function () {
-                    inp = inp.trim();
-                    clmm()
-                //});
-            }
+            compiledClauses.push({ tokenRegexes: tokenRegexes, orderedRx: orderedRx });
         }
-
     }
 
-    function firstME() {
-		if(window.navigator.userAgent.match(/firefox/i)==null){
-			document.getElementById("mymenu").style.display="none";
-			document.getElementById("searchT").style.display = "block"
-		}
-		if(location.href.includes("Quran")||location.href.includes("quran")){
-			document.getElementById("dpsrch").checked = false
-		}else if(location.href.includes("Lughat")){
-			document.getElementById("dpsrch").checked = false
-			document.getElementById("engsrch").checked = "checked"
-			document.getElementsByTagName("style")[0].innerHTML += "p{font-family:'inherit !important';padding-top:3px;padding-bottom:2px;}"
-		}
-		if(location.href.includes("Hadith")||location.href.includes("hadith")){
-			document.getElementsByTagName("style")[0].innerHTML += "p{font-size:19px !important;word-spacing:2px !important;}.theQ{font-family:'muhammadi quranic font',arial !important;font-size:21;}"
-			document.getElementById("dpsrch").checked = false
-		}
-        document.getElementsByClassName("chkbb")[0].onclick = function () {
-            document.getElementsByClassName("chkbb")[0].children[0].click();
-        }
-        document.getElementsByClassName("chkbb")[1].onclick = function () {
-            document.getElementsByClassName("chkbb")[1].children[0].click();
-        }
-        document.getElementsByClassName("chkbb")[2].onclick = function () {
-            document.getElementsByClassName("chkbb")[2].children[0].click();
-        }
-        document.getElementsByClassName("chkbb")[3].onclick = function () {
-            document.getElementsByClassName("chkbb")[3].children[0].click();
-        }
-		document.getElementsByClassName("chkbb")[4].onclick = function () {
-			document.getElementsByClassName("chkbb")[4].style.background = "rgb(13, 233, 13) none repeat scroll 0% 0%";
-            document.getElementsByClassName("chkbb")[4].children[0].click();
+    CurrentMatches = [];
+    if (compiledClauses.length > 0) {
+        for (var i = 0; i < Entries.length; i++) {
+            var entry = Entries[i];
+            var target = entry.norm;
+            var matched = false;
+            for (var cl = 0; cl < compiledClauses.length; cl++) {
+                var obj = compiledClauses[cl];
+                if (obj.orderedRx) {
+                    if (obj.orderedRx.test(target)) {
+                        matched = true;
+                        break;
+                    }
+                } else {
+                    var allOk = true;
+                    for (var tr = 0; tr < obj.tokenRegexes.length; tr++) {
+                        if (!obj.tokenRegexes[tr].test(target)) {
+                            allOk = false;
+                            break;
+                        }
+                    }
+                    if (allOk) {
+                        matched = true;
+                        break;
+                    }
+                }
+            }
+            if (matched) {
+                CurrentMatches.push(entry);
+            }
         }
     }
+
+    var filterInput = document.getElementById("txtR");
+    var filterWrap = document.getElementById("filterWithinWrap");
+    if (CurrentMatches.length > 0) {
+        filterInput.disabled = false;
+        filterWrap.classList.remove("disabled-bar");
+    } else {
+        filterInput.disabled = true;
+        filterInput.value = "";
+        filterWrap.classList.add("disabled-bar");
+    }
+
+    applyPostFilters();
+}
+
+function buildFilterRegex(raw) {
+    if (!raw || !raw.trim()) return null;
+    var s = raw.trim();
+    if (/(\S+)ٓ/.test(s)) {
+        s = repAll(s, "ٓ", "").split("").join("'");
+    }
+    s = s.replace(/(\d)۔(\d*)/g, ".{$1,$2}");
+    s = repAll(s, "۔", ".{0,}");
+    s = repAll(s, "،", ".+");
+    s = repAll(s, "'", ".?");
+    s = repAll(s, "؎", ".");
+    s = s.replace(/(\S+)؛/g, "($1){0,1}");
+    s = repAll(s, "؟", ".{0,2}");
+    s = normalizeArabicCharsInRegex(s);
+    var clauses = s.split("&").map(function(part) {
+        return part.trim().split(/\s+/).filter(Boolean).join(".*");
+    }).filter(Boolean);
+    if (clauses.length === 0) return null;
+    try {
+        return new RegExp(clauses.join("|"), "i");
+    } catch (e) {
+        return new RegExp(escapeRegExp(raw.trim()), "i");
+    }
+}
+
+function rns3() {
+    var clearBtn = document.getElementById("clearFilterBtn");
+    if (clearBtn) {
+        clearBtn.classList.toggle("hidden", !document.getElementById("txtR").value);
+    }
+    applyPostFilters();
+}
+
+function applyPostFilters() {
+    var scholarVal = document.getElementById("scholarFilter").value;
+    var typeVal = document.getElementById("typeFilter").value;
+    var sortVal = document.getElementById("sortFilter").value;
+    var filterText = document.getElementById("txtR").value;
+    var filterRx = buildFilterRegex(filterText);
+
+    FilteredMatches = CurrentMatches.filter(function(entry) {
+        if (scholarVal && entry.mufti !== scholarVal) return false;
+        if (typeVal === "timestamp" && !entry.startSec) return false;
+        if (typeVal === "clip" && entry.startSec > 0) return false;
+        if (filterRx && !filterRx.test(entry.norm)) return false;
+        return true;
+    });
+
+    if (sortVal === "short") {
+        FilteredMatches.sort(function(a, b) { return a.len - b.len; });
+    } else if (sortVal === "timestamp") {
+        FilteredMatches.sort(function(a, b) { return (b.startSec > 0 ? 1 : 0) - (a.startSec > 0 ? 1 : 0); });
+    }
+
+    var cntEl = document.getElementById("cnt");
+    var hasQuery = !!document.getElementById("txt").value.trim();
+    if (!hasQuery && CurrentMatches.length === 0) {
+        cntEl.textContent = "Discover • " + Entries.length.toLocaleString() + " Fatwas";
+    } else if (FilteredMatches.length !== CurrentMatches.length) {
+        cntEl.textContent = "Showing " + FilteredMatches.length.toLocaleString() + " of " + CurrentMatches.length.toLocaleString();
+    } else {
+        cntEl.textContent = "Total Result: " + FilteredMatches.length.toLocaleString();
+    }
+
+    RenderedCount = 0;
+    var div = document.getElementById("div");
+    div.innerHTML = "";
+
+    if (FilteredMatches.length === 0) {
+        div.innerHTML =
+            '<div class="state-card">' +
+            '<h3>کوئی نتیجہ نہیں ملا — No Results Found</h3>' +
+            '<p>Try fewer words, check spelling, turn on <strong>Synonyms</strong>, or use <strong>Direct Regex</strong> for English/Roman Urdu.</p>' +
+            '<div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">' +
+            '<button type="button" class="btn btn-primary" onclick="clearSearchInput()">Clear Search</button>' +
+            '<button type="button" class="btn" onclick="switchTab(\'guide\')">View Search Guide</button>' +
+            '</div></div>';
+        return;
+    }
+
+    renderNextPage();
+}
+
+function highlightText(rawText) {
+    if (!rawText) return "";
+    if (!ActiveHighlightRegexes || ActiveHighlightRegexes.length === 0) {
+        return escapeHtml(rawText);
+    }
+    var ranges = [];
+    for (var r = 0; r < ActiveHighlightRegexes.length; r++) {
+        var rx = ActiveHighlightRegexes[r];
+        rx.lastIndex = 0;
+        var m;
+        var guard = 0;
+        while ((m = rx.exec(rawText)) !== null && guard < 20) {
+            guard++;
+            if (m[0].length === 0) { rx.lastIndex++; continue; }
+            ranges.push([m.index, m.index + m[0].length]);
+        }
+    }
+    if (ranges.length === 0) return escapeHtml(rawText);
+    ranges.sort(function(a, b) { return a[0] - b[0]; });
+    var merged = [ranges[0]];
+    for (var i = 1; i < ranges.length; i++) {
+        var prev = merged[merged.length - 1];
+        if (ranges[i][0] <= prev[1]) {
+            prev[1] = Math.max(prev[1], ranges[i][1]);
+        } else {
+            merged.push(ranges[i]);
+        }
+    }
+    var out = "";
+    var cursor = 0;
+    for (var j = 0; j < merged.length; j++) {
+        out += escapeHtml(rawText.slice(cursor, merged[j][0]));
+        out += '<mark class="st">' + escapeHtml(rawText.slice(merged[j][0], merged[j][1])) + '</mark>';
+        cursor = merged[j][1];
+    }
+    out += escapeHtml(rawText.slice(cursor));
+    return out;
+}
+
+function createCardElement(entry, extraNote) {
+    var card = document.createElement("article");
+    card.className = "qa-card";
+
+    var main = document.createElement("div");
+    main.className = "qa-card-main";
+    main.setAttribute("role", "button");
+    main.setAttribute("tabindex", "0");
+    main.onclick = function() { openEntryPlayer(entry); };
+    main.onkeydown = function(e) {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openEntryPlayer(entry);
+        }
+    };
+
+    if (entry.urdu) {
+        var uDiv = document.createElement("div");
+        uDiv.className = "qa-urdu";
+        var formattedUr = highlightText(entry.urdu);
+        if (entry.urdu.indexOf("&des") !== -1) {
+            formattedUr = '<span class="theQ">' + formattedUr.replace("&amp;des", '</span>');
+        } else if (entry.urdu.indexOf("--2--") !== -1) {
+            formattedUr = '<span class="theQ">' + formattedUr.replace("--2--", '</span>');
+        } else if (entry.urdu.indexOf("ترجمہ:") !== -1) {
+            formattedUr = '<span class="theQ">' + formattedUr.replace("ترجمہ:", '</span>');
+        }
+        uDiv.innerHTML = formattedUr;
+        main.appendChild(uDiv);
+    }
+    if (entry.latin) {
+        var lDiv = document.createElement("div");
+        lDiv.className = "qa-latin";
+        lDiv.innerHTML = highlightText(entry.latin);
+        main.appendChild(lDiv);
+    }
+    if (!entry.urdu && !entry.latin) {
+        var pDiv = document.createElement("div");
+        pDiv.className = "qa-plain";
+        pDiv.innerHTML = highlightText(entry.plain);
+        main.appendChild(pDiv);
+    }
+    card.appendChild(main);
+
+    if (extraNote) {
+        var nb = document.createElement("div");
+        nb.className = "note-box";
+        nb.textContent = "Note: " + extraNote;
+        card.appendChild(nb);
+    }
+
+    var foot = document.createElement("div");
+    foot.className = "qa-footer";
+
+    var badges = document.createElement("div");
+    badges.className = "qa-badges";
+    if (entry.mufti) {
+        var b1 = document.createElement("span");
+        b1.className = "badge badge-primary";
+        b1.textContent = entry.mufti;
+        badges.appendChild(b1);
+    }
+    if (entry.startSec > 0) {
+        var b2 = document.createElement("span");
+        b2.className = "badge badge-time";
+        b2.textContent = "At " + formatTimeSec(entry.startSec);
+        badges.appendChild(b2);
+    }
+    if (entry.clipNum) {
+        var b3 = document.createElement("span");
+        b3.className = "badge";
+        b3.textContent = entry.clipNum;
+        badges.appendChild(b3);
+    }
+    foot.appendChild(badges);
+
+    var actions = document.createElement("div");
+    actions.className = "qa-actions";
+
+    if (entry.url) {
+        var playBtn = document.createElement("button");
+        playBtn.type = "button";
+        playBtn.className = "card-act-btn play-btn";
+        playBtn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg><span>Watch</span>';
+        playBtn.onclick = function(e) { e.stopPropagation(); openEntryPlayer(entry); };
+        actions.appendChild(playBtn);
+    }
+
+    var saveBtn = document.createElement("button");
+    saveBtn.type = "button";
+    saveBtn.className = "card-act-btn" + (isBookmarked(entry.key) ? " saved" : "");
+    saveBtn.title = "Save bookmark";
+    saveBtn.setAttribute("aria-label", "Save bookmark");
+    saveBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>';
+    saveBtn.onclick = function(e) { e.stopPropagation(); toggleBookmarkByKey(entry.key, saveBtn); };
+    actions.appendChild(saveBtn);
+
+    if (entry.url) {
+        var shareBtn = document.createElement("button");
+        shareBtn.type = "button";
+        shareBtn.className = "card-act-btn";
+        shareBtn.title = "Copy or Share link";
+        shareBtn.setAttribute("aria-label", "Copy or Share link");
+        shareBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>';
+        shareBtn.onclick = function(e) { e.stopPropagation(); shareOrCopyEntry(entry); };
+        actions.appendChild(shareBtn);
+    }
+
+    foot.appendChild(actions);
+    card.appendChild(foot);
+    return card;
+}
+
+function renderNextPage() {
+    var div = document.getElementById("div");
+    var existingMore = document.getElementById("more");
+    if (existingMore) existingMore.remove();
+
+    var end = Math.min(RenderedCount + PAGE_SIZE, FilteredMatches.length);
+    var frag = document.createDocumentFragment();
+    for (var i = RenderedCount; i < end; i++) {
+        frag.appendChild(createCardElement(FilteredMatches[i]));
+    }
+    div.appendChild(frag);
+    RenderedCount = end;
+
+    if (RenderedCount < FilteredMatches.length) {
+        var moreBtn = document.createElement("button");
+        moreBtn.type = "button";
+        moreBtn.id = "more";
+        moreBtn.onclick = theFunc;
+        moreBtn.textContent = "مزید دکھائیے — Load More (" + (FilteredMatches.length - RenderedCount).toLocaleString() + " remaining)";
+        div.appendChild(moreBtn);
+    }
+}
+
+function theFunc() {
+    if (RenderedCount < FilteredMatches.length) {
+        renderNextPage();
+    }
+}
+
+function theRand() {
+    if (!Entries || Entries.length === 0) return;
+    ActiveHighlightRegexes = [];
+    CurrentMatches = [];
+    var seen = {};
+    var limit = Math.min(20, Entries.length);
+    var attempts = 0;
+    while (CurrentMatches.length < limit && attempts < limit * 5) {
+        attempts++;
+        var idx = Math.floor(Math.random() * Entries.length);
+        if (!seen[idx]) {
+            seen[idx] = true;
+            CurrentMatches.push(Entries[idx]);
+        }
+    }
+    document.getElementById("txtR").disabled = false;
+    document.getElementById("filterWithinWrap").classList.add("disabled-bar");
+    applyPostFilters();
+    document.getElementById("cnt").textContent = "Discover • " + Entries.length.toLocaleString() + " Fatwas";
+}
+
+function openEntryPlayer(entry) {
+    if (!entry) return;
+    recordWatched(entry);
+    if (!entry.url) {
+        showToast("Text entry opened");
+        return;
+    }
+    if (!entry.videoId) {
+        popup(entry.url);
+        return;
+    }
+    CurrentPlayerEntry = entry;
+    var modal = document.getElementById("playerModal");
+    var stage = document.getElementById("modalVideoStage");
+    var embedUrl = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(entry.videoId) + "?autoplay=1&rel=0&playsinline=1";
+    if (entry.startSec > 0) embedUrl += "&start=" + encodeURIComponent(String(entry.startSec));
+
+    stage.innerHTML = '<iframe src="' + embedUrl + '" title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    document.getElementById("modalTitle").textContent = entry.mufti || "JTR Media Q&A";
+    document.getElementById("modalUrdu").textContent = entry.urdu || "";
+    document.getElementById("modalUrdu").classList.toggle("hidden", !entry.urdu);
+    document.getElementById("modalLatin").textContent = entry.latin || "";
+    document.getElementById("modalLatin").classList.toggle("hidden", !entry.latin);
+
+    var badges = document.getElementById("modalBadges");
+    badges.innerHTML = "";
+    if (entry.mufti) {
+        var b1 = document.createElement("span");
+        b1.className = "badge badge-primary";
+        b1.textContent = entry.mufti;
+        badges.appendChild(b1);
+    }
+    if (entry.startSec > 0) {
+        var b2 = document.createElement("span");
+        b2.className = "badge badge-time";
+        b2.textContent = "Starts at " + formatTimeSec(entry.startSec);
+        badges.appendChild(b2);
+    }
+
+    var vidHref = "vid.html?video=" + encodeURIComponent(entry.plain) + "&ytube=" + encodeURIComponent(entry.url);
+    var saved = isBookmarked(entry.key);
+    var actions = document.getElementById("modalActions");
+    actions.innerHTML = "";
+
+    var bmBtn = document.createElement("button");
+    bmBtn.type = "button";
+    bmBtn.className = "btn" + (saved ? " btn-primary" : "");
+    bmBtn.textContent = saved ? "Saved" : "Save Bookmark";
+    bmBtn.onclick = function() {
+        toggleBookmarkByKey(entry.key);
+        var nowSaved = isBookmarked(entry.key);
+        bmBtn.textContent = nowSaved ? "Saved" : "Save Bookmark";
+        bmBtn.classList.toggle("btn-primary", nowSaved);
+    };
+    actions.appendChild(bmBtn);
+
+    var cpBtn = document.createElement("button");
+    cpBtn.type = "button";
+    cpBtn.className = "btn";
+    cpBtn.textContent = "Copy Link";
+    cpBtn.onclick = function() { copyText(entry.url, "YouTube link copied"); };
+    actions.appendChild(cpBtn);
+
+    var fullBtn = document.createElement("a");
+    fullBtn.className = "btn";
+    fullBtn.href = vidHref;
+    fullBtn.target = "_blank";
+    fullBtn.rel = "noopener noreferrer";
+    fullBtn.textContent = "Full Player";
+    actions.appendChild(fullBtn);
+
+    var ytBtn = document.createElement("a");
+    ytBtn.className = "btn btn-primary";
+    ytBtn.href = entry.url;
+    ytBtn.target = "_blank";
+    ytBtn.rel = "noopener noreferrer";
+    ytBtn.textContent = "Open on YouTube";
+    actions.appendChild(ytBtn);
+
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+}
+
+function closePlayerModal() {
+    var modal = document.getElementById("playerModal");
+    modal.classList.remove("open");
+    document.getElementById("modalVideoStage").innerHTML = "";
+    document.body.style.overflow = "";
+    CurrentPlayerEntry = null;
+}
+
+function popup(url) {
+    var w = Math.min(1100, Math.round(screen.width * 0.85));
+    var h = Math.min(720, Math.round(screen.height * 0.8));
+    var left = Math.round((screen.width - w) / 2);
+    var top = Math.round((screen.height - h) / 2);
+    var newwin = window.open(url, "JTRMediaQAPlayer", "width=" + w + ",height=" + h + ",top=" + top + ",left=" + left + ",scrollbars=yes,resizable=yes");
+    if (newwin && newwin.focus) {
+        newwin.focus();
+    } else {
+        window.open(url, "_blank", "noopener,noreferrer");
+    }
+    return false;
+}
+
+function copyText(text, msg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function() {
+            showToast(msg || "Copied");
+        }).catch(function() {
+            fallbackCopy(text, msg);
+        });
+    } else {
+        fallbackCopy(text, msg);
+    }
+}
+
+function fallbackCopy(text, msg) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); showToast(msg || "Copied"); } catch (e) {}
+    document.body.removeChild(ta);
+}
+
+function shareOrCopyEntry(entry) {
+    if (navigator.share && entry.url) {
+        navigator.share({ title: entry.urdu || entry.latin || "JTR Media Q&A", url: entry.url }).catch(function() {});
+    } else if (entry.url) {
+        copyText(entry.url, "YouTube link copied");
+    }
+}
+
+function getSearchHistoryArray() {
+    var raw = localStorage.getItem("jtr_media_qa_searchT");
+    if (!raw) {
+        raw = "اللہ اکبر|محمد رسول اللہ|نماز کس/کیس/طریق&جمع فر۔ض/وق'ت/شر،ط/و'ج'ب";
+        localStorage.setItem("jtr_media_qa_searchT", raw);
+    }
+    return raw.split("|").map(function(s) { return s.trim(); }).filter(Boolean);
+}
+
+function searchTT() {
+    var ee = (document.getElementById("txt").value || "").trim();
+    var list = getSearchHistoryArray();
+    if (ee && list.indexOf(ee) === -1) {
+        list.unshift(ee);
+        if (list.length > 40) list = list.slice(0, 40);
+        localStorage.setItem("jtr_media_qa_searchT", list.join("|"));
+    }
+    renderHistoryStrip(list);
+}
+
+function excs(termOrEl) {
+    var term = typeof termOrEl === "string" ? termOrEl : (termOrEl ? termOrEl.textContent : "");
+    var list = getSearchHistoryArray().filter(function(item) { return item !== term; });
+    localStorage.setItem("jtr_media_qa_searchT", list.join("|"));
+    renderHistoryStrip(list);
+    if (document.getElementById("tab-history").classList.contains("active")) {
+        renderHistoryTab();
+    }
+}
+
+function renderHistoryStrip(list) {
+    var container = document.getElementById("searchT");
+    if (!container) return;
+    container.innerHTML = "";
+    var maxShow = Math.min(list.length, 15);
+    for (var i = 0; i < maxShow; i++) {
+        (function(term) {
+            var chip = document.createElement("span");
+            chip.className = "hist-chip";
+            var txtSpan = document.createElement("span");
+            txtSpan.className = "hist-chip-text";
+            txtSpan.textContent = term;
+            txtSpan.onclick = function() {
+                document.getElementById("txt").value = term;
+                updateClearButtons();
+                rns2();
+            };
+            txtSpan.oncontextmenu = function(e) {
+                e.preventDefault();
+                excs(term);
+            };
+            var delBtn = document.createElement("button");
+            delBtn.type = "button";
+            delBtn.className = "hist-chip-del";
+            delBtn.setAttribute("aria-label", "Remove " + term);
+            delBtn.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+            delBtn.onclick = function() { excs(term); };
+            chip.appendChild(txtSpan);
+            chip.appendChild(delBtn);
+            container.appendChild(chip);
+        })(list[i]);
+    }
+}
+
+function renderTopicChips() {
+    var row = document.getElementById("topicChips");
+    if (!row) return;
+    row.innerHTML = "";
+    for (var i = 0; i < TOPICS.length; i++) {
+        (function(t) {
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "topic-chip" + (ActiveTopic === t.id ? " active" : "");
+            btn.innerHTML = '<span>' + escapeHtml(t.label) + '</span> <span class="ur">' + escapeHtml(t.ur) + '</span>';
+            btn.onclick = function() {
+                ActiveTopic = t.id;
+                renderTopicChips();
+                document.getElementById("txt").value = t.query;
+                updateClearButtons();
+                if (t.query) {
+                    rns2();
+                    searchTT();
+                } else {
+                    theRand();
+                }
+            };
+            row.appendChild(btn);
+        })(TOPICS[i]);
+    }
+}
+
+function renderGuideCards() {
+    var box = document.getElementById("guideCards");
+    if (!box) return;
+    box.innerHTML = "";
+    for (var i = 0; i < GUIDE_ITEMS.length; i++) {
+        (function(item) {
+            var card = document.createElement("div");
+            card.className = "guide-item";
+            card.innerHTML =
+                '<span class="guide-sym">' + escapeHtml(item.sym) + '</span>' +
+                '<div class="guide-body">' +
+                '<div class="guide-title">' + escapeHtml(item.title) + '</div>' +
+                '<div class="guide-ur">' + escapeHtml(item.ur) + '</div>' +
+                '<div style="margin-top:8px"><button type="button" class="pill-btn" style="height:30px">Try: ' + escapeHtml(item.example) + '</button></div>' +
+                '</div>';
+            card.querySelector("button").onclick = function() {
+                switchTab("search");
+                document.getElementById("txt").value = item.example;
+                updateClearButtons();
+                rns2();
+                searchTT();
+                showToast("Testing example: " + item.example);
+            };
+            box.appendChild(card);
+        })(GUIDE_ITEMS[i]);
+    }
+}
+
+function renderSavedTab() {
+    var box = document.getElementById("savedList");
+    if (!box) return;
+    var q = (document.getElementById("savedSearchInput").value || "").trim().toLowerCase();
+    var items = Bookmarks.filter(function(b) {
+        if (!q) return true;
+        return (b.plain || "").toLowerCase().indexOf(q) !== -1 || (b.note || "").toLowerCase().indexOf(q) !== -1;
+    });
+    box.innerHTML = "";
+    if (items.length === 0) {
+        box.innerHTML = '<div class="state-card"><h3>No Saved Fatwas Yet</h3><p>Tap the bookmark icon on any Q&amp;A result to save it here for quick offline access.</p></div>';
+        return;
+    }
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < items.length; i++) {
+        (function(bm) {
+            var card = createCardElement(bm, bm.note);
+            var noteBtn = document.createElement("button");
+            noteBtn.type = "button";
+            noteBtn.className = "card-act-btn";
+            noteBtn.textContent = bm.note ? "Edit Note" : "Add Note";
+            noteBtn.onclick = function(e) {
+                e.stopPropagation();
+                var text = prompt("Personal note for this fatwa:", bm.note || "");
+                if (text !== null) {
+                    bm.note = text.trim();
+                    saveBookmarks();
+                    renderSavedTab();
+                }
+            };
+            card.querySelector(".qa-actions").appendChild(noteBtn);
+            frag.appendChild(card);
+        })(items[i]);
+    }
+    box.appendChild(frag);
+}
+
+function renderHistoryTab() {
+    var sBox = document.getElementById("historySearchList");
+    var list = getSearchHistoryArray();
+    sBox.innerHTML = "";
+    if (list.length === 0) {
+        sBox.innerHTML = '<p style="color:var(--muted);font-size:13px;margin:0">No recent searches.</p>';
+    } else {
+        for (var i = 0; i < list.length; i++) {
+            (function(term) {
+                var chip = document.createElement("span");
+                chip.className = "hist-chip";
+                var t = document.createElement("span");
+                t.className = "hist-chip-text";
+                t.textContent = term;
+                t.onclick = function() {
+                    switchTab("search");
+                    document.getElementById("txt").value = term;
+                    updateClearButtons();
+                    rns2();
+                };
+                var d = document.createElement("button");
+                d.type = "button";
+                d.className = "hist-chip-del";
+                d.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+                d.onclick = function() { excs(term); };
+                chip.appendChild(t);
+                chip.appendChild(d);
+                sBox.appendChild(chip);
+            })(list[i]);
+        }
+    }
+
+    var wBox = document.getElementById("watchedList");
+    wBox.innerHTML = "";
+    if (Watched.length === 0) {
+        wBox.innerHTML = '<p style="color:var(--muted);font-size:13px;margin:0">Videos you watch will appear here.</p>';
+    } else {
+        var frag = document.createDocumentFragment();
+        for (var j = 0; j < Watched.length; j++) {
+            frag.appendChild(createCardElement(Watched[j]));
+        }
+        wBox.appendChild(frag);
+    }
+}
+
+function switchTab(tabName) {
+    var sections = document.querySelectorAll(".tab-section");
+    for (var i = 0; i < sections.length; i++) {
+        sections[i].classList.toggle("active", sections[i].id === "tab-" + tabName);
+    }
+    var navBtns = document.querySelectorAll("[data-tab]");
+    for (var j = 0; j < navBtns.length; j++) {
+        navBtns[j].classList.toggle("active", navBtns[j].getAttribute("data-tab") === tabName);
+    }
+    if (tabName === "saved") renderSavedTab();
+    if (tabName === "history") renderHistoryTab();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function toggleOptionsPanel() {
+    var panel = document.getElementById("optionsPanel");
+    var btn = document.getElementById("optionsToggleBtn");
+    var willOpen = panel.classList.contains("hidden");
+    panel.classList.toggle("hidden", !willOpen);
+    btn.classList.toggle("active", willOpen);
+    btn.setAttribute("aria-expanded", String(willOpen));
+}
+
+function insertOperator(op) {
+    var input = document.getElementById("txt");
+    var start = input.selectionStart || input.value.length;
+    var end = input.selectionEnd || input.value.length;
+    input.value = input.value.slice(0, start) + op + input.value.slice(end);
+    input.focus();
+    input.setSelectionRange(start + op.length, start + op.length);
+    updateClearButtons();
+}
+
+function updateClearButtons() {
+    var val = document.getElementById("txt").value;
+    document.getElementById("clearTxtBtn").classList.toggle("hidden", !val);
+}
+
+function clearSearchInput() {
+    document.getElementById("txt").value = "";
+    document.getElementById("txtR").value = "";
+    ActiveTopic = "";
+    renderTopicChips();
+    updateClearButtons();
+    theRand();
+    document.getElementById("txt").focus();
+}
+
+function clearResultFilter() {
+    document.getElementById("txtR").value = "";
+    rns3();
+}
+
+function runUserSearch() {
+    ActiveTopic = "";
+    renderTopicChips();
+    rns2();
+    searchTT();
+}
+
+function clearSearchHistoryConfirm() {
+    if (confirm("کیا آپ تلاش کئے گئے الفاظ ختم کرنا چاہتے ہیں؟ (Clear search history?)")) {
+        localStorage.removeItem("jtr_media_qa_searchT");
+        renderHistoryStrip([]);
+        if (document.getElementById("tab-history").classList.contains("active")) renderHistoryTab();
+        showToast("Search history cleared");
+    }
+}
+
+function clearWatchedConfirm() {
+    if (confirm("Clear recently watched list?")) {
+        Watched = [];
+        saveWatched();
+        renderHistoryTab();
+        showToast("Watched history cleared");
+    }
+}
+
+function reloadDatabaseConfirm() {
+    if (confirm("کیا آپ ڈیٹا دوبارہ ریلوڈ کرنا چاہتے ہیں؟ (Reload data.AM from source?)")) {
+        localStorage.removeItem("jtr_media_qa_db");
+        localforage.removeItem("Data").finally(function() {
+            fetchDataAM(true);
+            switchTab("search");
+        });
+    }
+}
+
+function toggleVoiceSearch() {
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+        showToast("Voice search is not supported in this browser");
+        return;
+    }
+    var btn = document.getElementById("voiceBtn");
+    if (VoiceRec) {
+        VoiceRec.stop();
+        VoiceRec = null;
+        btn.classList.remove("listening");
+        return;
+    }
+    VoiceRec = new SR();
+    VoiceRec.lang = document.getElementById("engsrch").checked ? "en-US" : "ur-PK";
+    VoiceRec.interimResults = false;
+    VoiceRec.maxAlternatives = 1;
+    btn.classList.add("listening");
+    showToast("Listening (" + VoiceRec.lang + ")...");
+    VoiceRec.onresult = function(event) {
+        var transcript = event.results[0][0].transcript;
+        document.getElementById("txt").value = transcript;
+        updateClearButtons();
+        runUserSearch();
+    };
+    VoiceRec.onerror = function() {
+        showToast("Could not recognize speech");
+    };
+    VoiceRec.onend = function() {
+        btn.classList.remove("listening");
+        VoiceRec = null;
+    };
+    VoiceRec.start();
+}
+
+function exportUserData() {
+    var payload = {
+        app: "JTRMediaQA",
+        exportedAt: new Date().toISOString(),
+        bookmarks: Bookmarks,
+        searchHistory: getSearchHistoryArray(),
+        watched: Watched
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = "JTRMediaQA_backup.json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast("Backup exported");
+}
+
+function importUserData(evt) {
+    var file = evt.target && evt.target.files && evt.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function(e) {
+        try {
+            var data = JSON.parse(e.target.result);
+            if (Array.isArray(data.bookmarks)) {
+                Bookmarks = data.bookmarks;
+                saveBookmarks();
+            }
+            if (Array.isArray(data.searchHistory)) {
+                localStorage.setItem("jtr_media_qa_searchT", data.searchHistory.join("|"));
+                renderHistoryStrip(data.searchHistory);
+            }
+            if (Array.isArray(data.watched)) {
+                Watched = data.watched;
+                saveWatched();
+            }
+            renderSavedTab();
+            showToast("Backup imported successfully");
+        } catch (err) {
+            showToast("Invalid backup JSON file");
+        }
+    };
+    reader.readAsText(file, "utf-8");
+}
+
+function dataC(elem) {
+    var all = document.querySelectorAll(".some");
+    for (var i = 0; i < all.length; i++) all[i].classList.remove("active");
+    elem.classList.add("active");
+    var loada = elem.getAttribute("data-load");
+    if (!localStorage.jtr_media_qa_loada) localStorage.jtr_media_qa_loada = "1";
+    if (localStorage.jtr_media_qa_loada.indexOf(loada) === -1) {
+        $.ajax({
+            url: loada,
+            dataType: "text",
+            success: function(res) {
+                localforage.setItem(loada, res).then(function() {
+                    localStorage.jtr_media_qa_loada += "|" + loada;
+                }).catch(function() {});
+                buildIndexFromRaw(res);
+                if (document.getElementById("txt").value.trim()) rns2();
+            },
+            error: function() {
+                showToast("Could not load " + loada);
+            }
+        });
+    } else {
+        localforage.getItem(loada).then(function(val) {
+            if (val) {
+                buildIndexFromRaw(val);
+                if (document.getElementById("txt").value.trim()) rns2();
+            }
+        }).catch(function() {});
+    }
+}
+
+function checka() {}
+
+function firstME() {
+    loadPrefs();
+    loadUserLists();
+    renderTopicChips();
+    renderGuideCards();
+
+    if (location.href.indexOf("Select") !== -1) {
+        document.getElementById("srch").classList.remove("hidden");
+        document.getElementById("optionsPanel").classList.remove("hidden");
+    }
+    if (/quran/i.test(location.href)) {
+        document.getElementById("dpsrch").checked = false;
+    } else if (/lughat/i.test(location.href)) {
+        document.getElementById("dpsrch").checked = false;
+        document.getElementById("engsrch").checked = true;
+    } else if (/hadith/i.test(location.href)) {
+        document.getElementById("dpsrch").checked = false;
+    }
+    syncOptionStyles();
+
+    var txtEl = document.getElementById("txt");
+    txtEl.addEventListener("input", function() {
+        updateClearButtons();
+        clearTimeout(SearchDebounceTimer);
+        var val = txtEl.value.trim();
+        if (!val) {
+            theRand();
+            return;
+        }
+        SearchDebounceTimer = setTimeout(function() {
+            rns2();
+        }, 280);
+    });
+    txtEl.addEventListener("keydown", function(e) {
+        if (e.key === "Enter") {
+            e.preventDefault();
+            clearTimeout(SearchDebounceTimer);
+            runUserSearch();
+        }
+    });
+
+    document.addEventListener("keydown", function(e) {
+        if (e.key === "Escape") {
+            closePlayerModal();
+        } else if (e.key === "/" && document.activeElement !== txtEl && document.activeElement !== document.getElementById("txtR") && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
+            e.preventDefault();
+            switchTab("search");
+            txtEl.focus();
+        }
+    });
+
+    if ("IntersectionObserver" in window) {
+        var obs = new IntersectionObserver(function(entries) {
+            if (entries[0] && entries[0].isIntersecting && RenderedCount < FilteredMatches.length) {
+                theFunc();
+            }
+        }, { rootMargin: "320px" });
+        var sentinel = document.getElementById("scrollSentinel");
+        if (sentinel) obs.observe(sentinel);
+    } else {
+        window.addEventListener("scroll", function() {
+            if ((window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 300)) {
+                if (RenderedCount < FilteredMatches.length) theFunc();
+            }
+        });
+    }
+
+    loadScript("eng_ur_db.js", function() { buildEngUrMap(); });
+    loadScript("fatawa.js", function() {});
+    initDatabase();
+}
 </script>
-    <script>
-        // Check if the user agent contains "Chrome"
-        if (!window.navigator.userAgent.includes("Chrome")) {
-            // If it doesn't contain "Chrome," hide the element with id "mymenu"
-            var myMenuElement = document.getElementById("mymenu");
-            if (myMenuElement) {
-                myMenuElement.style.display = "none";
-            }
-        }
-    </script>
+</body>
+</html>

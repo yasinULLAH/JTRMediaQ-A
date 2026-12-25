@@ -1,48 +1,279 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0B6E4F">
+<link rel="icon" type="image/png" href="icon.png">
+<title>Maktabatullah / JTR Media Q&amp;A — Search Help &amp; Regex Guide</title>
 <style>
-table {
-    border-radius: 14px;
-    word-spacing: 1px;
-    font-size: 2vw;
-    font-family: jameel noori nastaleeq;
-    border: 1px solid #ff0606;
+:root {
+    --bg: #f4f7f5;
+    --surface: #ffffff;
+    --surface-2: #edf4f0;
+    --border: #dce7e1;
+    --text: #13201a;
+    --muted: #4b6156;
+    --primary: #0b6e4f;
+    --primary-soft: #e6f4ee;
+    --code-bg: #11241c;
+    --code-text: #86efac;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+    line-height: 1.85;
+    padding-bottom: 40px;
+}
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+}
+.topbar-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.brand img {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+}
+.brand-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #fff;
+    text-decoration: none;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+.btn-outline {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+.container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 18px 16px;
+}
+.hero {
+    background: linear-gradient(135deg, #0b6e4f 0%, #084c37 100%);
+    color: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+.hero h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.5;
+}
+.hero p {
+    margin: 0 0 14px;
+    opacity: 0.92;
+    font-size: 17px;
+}
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(11, 110, 79, 0.05);
+}
+.card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+.symbol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 12px;
+    border-radius: 12px;
+    background: var(--code-bg);
+    color: var(--code-text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 20px;
+    font-weight: 700;
+}
+.meaning {
+    flex: 1;
+}
+.meaning-ur {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--text);
+}
+.meaning-en {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 12px;
+    color: var(--muted);
+    direction: ltr;
+    text-align: right;
+}
+.example {
+    background: var(--surface-2);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 17px;
+    color: var(--text);
+}
+@media (min-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 </style>
-<title>maktabatullah help</title>
+</head>
 <body>
-<table width="100%" border="1" align="center">
-  <tr>
-    <th width="69%" scope="col">مثال</th>
-    <th width="25%" scope="col">مطلب</th>
-    <th width="6%" class="headings" scope="col">لفظ</th>
-  </tr>
-  <tr>
-    <td height="37" colspan="3" align="center" valign="middle">
-    <a class='mblV' style='text-decoration:none;' target='_blank' href='https://www.youtube.com/playlist?list=PLo3sP1OMxs0gpMhm7PHuhZvWV38xV3XwH'>استعمال کرنے کا طریقہ اور مزید معلومات کیلئے کلک کریں</a></td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">فر۔ض مطلب &quot;فر&quot; اور &quot;ض&quot; کے درمیان کتنے ہی الفاظ کتنی ہی بار آئے ہو یا کوئی بھی لفظ نہ آیا ہو ہمیں مطلوب ہیں اب یہ تلاش کریگا فرض یا فریضہ یا فرائض یا مفروضں وغیرہ۔ مثال 2 شر۔ط تلاش کریگا شرائط یا مشروط یا شرط وغیرہ</td>
-    <td align="center" valign="middle">وئی بھی لفظ کتنی ہی بار یا کوئی بھی نہیں</td>
-    <th align="center" valign="middle" class="headings"><strong>۔</strong></th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">فر،ض مطلب &quot;فر&quot; اور &quot;ض&quot; کے درمیان کتنے ہی الفاظ کتنی ہی بار آئے ہو لیکن ایک سے کم نہ ہو ہمیں مطلوب ہیں اب یہ تلاش کریگا فریضہ یا فرائض یا مفروضں وغیرہ لیکن پہلے کی طرح فرض کو تلاش نہیں کریگا (ایک سے کم نہ ہو)۔ مثال 2 شر،ط تلاش کریگا شرائط یا مشروط وغیرہ لیکن یہ بھی پہلے کی طرح شرط کو تلاش نہیں کریگا (ایک سے کم نہ ہو)۔<br></td>
-    <td align="center" valign="middle">وئی بھی لفظ کتنی ہی بار مگر ایک سے کم نہیں</td>
-    <th align="center" valign="middle" class="headings">،</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">نماز وقت/اوقات&quot; مطلب نماز وقت 'یا' اوقات اب یہ تلاش کریگا نماز وقت یا نماز اوقات مثال 2 &quot;موبائل/فون/انٹرنیٹ دم&quot; مطلب موبائل یا فون یا انٹرنیٹ دم تلاش کریگا موبائل دم یا فون دم یا انٹرنیٹ دم</td>
-    <td align="center" valign="middle">دو یا زیادہ الفاظ کے درمیان یا کا کام کریگا</td>
-    <th align="center" valign="middle" class="headings">/ </th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">&quot;نماز فضیلت&amp;نماز فضائل&quot; مطلب نماز فضیلت 'یا' نماز فضائل مثال 2 'زکوہ سید&amp;زکوہ ہاشمی&amp;زکوہ ال رسول' تلاش کریگا زکوہ ال رسول 'یا' زکوہ سید 'یا زکوہ ہاشمی</td>
-    <td align="center" valign="middle">دو یا زیادہ جزیات کے درمیان یا کا کام کرتاہے</td>
-    <th align="center" valign="middle" class="headings">&amp;</th>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">&quot;انک'ر&quot; مطلب 'انک' اور 'ر' کے درمیان یا ایک لفظ ہوگا یہ نا ہوگا یہ تلاش کریگا انکار یا انکیر یا انکر وغیرہ مثال 2 &quot;نماز نک'ر&quot; تلاش کریگا نماز انکار یا منکر یا نکیر وغیرہ</td>
-    <td align="center" valign="middle">کوئی بھی ایک لفظ یا کوئی نہیں</td>
-    <th align="center" valign="middle" class="headings">' </th>
-  </tr>
-</table>
+<header class="topbar">
+    <div class="topbar-inner">
+        <div class="brand">
+            <img src="icon.png" alt="JTR Media Q&amp;A">
+            <span class="brand-title">تلاش کی رہنمائی (Search Guide)</span>
+        </div>
+        <a class="btn" href="index.html">Back to App</a>
+    </div>
+</header>
+<main class="container">
+    <section class="hero">
+        <h1>مکتبۃ اللہ / JTR Media Q&amp;A استعمال کرنے کا طریقہ</h1>
+        <p>اردو، رومن اردو اور انگریزی میں فتاویٰ و مسائل کی تیز ترین اور دقیق تلاش کے لیے درج ذیل علامات استعمال کریں۔</p>
+        <div class="hero-actions">
+            <a class="btn btn-outline" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLo3sP1OMxs0gpMhm7PHuhZvWV38xV3XwH">ویڈیو ٹیوٹوریل پلے لسٹ دیکھیں</a>
+        </div>
+    </section>
+
+    <div class="grid">
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">۔</span>
+                <div class="meaning">
+                    <div class="meaning-ur">کوئی بھی حرف کتنی ہی بار یا کوئی بھی نہیں (0 یا زیادہ)</div>
+                    <div class="meaning-en">Wildcard: 0 or more characters (.*)</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «فر۔ض» تلاش کرے گا: فرض، فریضہ، فرائض، مفروضہ۔ «شر۔ط» تلاش کرے گا: شرط، شرائط، مشروط۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">،</span>
+                <div class="meaning">
+                    <div class="meaning-ur">کوئی بھی حرف کتنی ہی بار مگر کم از کم ایک بار</div>
+                    <div class="meaning-en">Wildcard: 1 or more characters (.+)</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «فر،ض» تلاش کرے گا: فریضہ، فرائض، مفروضہ (لیکن «فرض» نہیں)۔ «شر،ط» تلاش کرے گا: شرائط، مشروط (لیکن «شرط» نہیں)۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">/</span>
+                <div class="meaning">
+                    <div class="meaning-ur">دو یا زیادہ الفاظ کے درمیان «یا» (OR) کا کام کرے گا</div>
+                    <div class="meaning-en">Word-level OR between alternatives</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «نماز وقت/اوقات» یعنی نماز وقت یا نماز اوقات۔ «موبائل/فون/انٹرنیٹ دم» یعنی ان میں سے کوئی بھی لفظ مع دم۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">&amp;</span>
+                <div class="meaning">
+                    <div class="meaning-ur">دو یا زیادہ مکمل جملوں/جزیات کے درمیان «یا» کا کام کرتا ہے</div>
+                    <div class="meaning-en">Clause-level OR across separate queries</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «نماز فضیلت&amp;نماز فضائل» یا «زکوہ سید&amp;زکوہ ہاشمی&amp;زکوہ ال رسول»۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">'</span>
+                <div class="meaning">
+                    <div class="meaning-ur">کوئی بھی ایک حرف یا کوئی بھی نہیں (0 یا 1)</div>
+                    <div class="meaning-en">Optional single character (.?)</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «انک'ر» تلاش کرے گا: انکار، انکیر، انکر۔ «نماز نک'ر» تلاش کرے گا: نماز انکار، منکر، نکیر۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">٪</span>
+                <div class="meaning">
+                    <div class="meaning-ur">مکمل اور الگ لفظ کی تلاش (Exact Word)</div>
+                    <div class="meaning-en">Exact whole-word boundary match</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «دم٪» صرف مکمل لفظ «دم» تلاش کرے گا، «قدم» یا «آدمی» نہیں۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">؟</span>
+                <div class="meaning">
+                    <div class="meaning-ur">صفر سے دو حروف تک (0 سے 2 حروف)</div>
+                    <div class="meaning-en">0 to 2 characters (.{0,2})</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «کت؟ب» تلاش کرے گا: کتب، کتاب، کتابی۔</div>
+        </article>
+
+        <article class="card">
+            <div class="card-head">
+                <span class="symbol" dir="ltr">!</span>
+                <div class="meaning">
+                    <div class="meaning-ur">براہِ راست انگریزی / رومن اردو تلاش</div>
+                    <div class="meaning-en">Quick switch to direct English/Roman-Urdu mode</div>
+                </div>
+            </div>
+            <div class="example"><strong>مثال:</strong> «!crypto zakat» یا «!talaq» براہِ راست انگریزی/رومن اردو میں تلاش کرے گا۔</div>
+        </article>
+    </div>
+</main>
 </body>
+</html>

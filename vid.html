@@ -1,22 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>JTR Media Q&amp;A</title>
+<meta name="theme-color" content="#0B1410">
+<link rel="icon" type="image/png" href="icon.png">
+<title>JTR Media Q&amp;A Player</title>
 <style>
+:root {
+    --bg: #0b110e;
+    --surface: #141d18;
+    --surface-2: #1d2922;
+    --border: rgba(255, 255, 255, 0.1);
+    --text: #f3f7f4;
+    --muted: #9db0a5;
+    --accent: #22c58b;
+    --accent-soft: rgba(34, 197, 139, 0.16);
+}
 * {
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
 }
 html, body {
     margin: 0;
     padding: 0;
     width: 100%;
     height: 100%;
-    background: #000;
-    color: #fff;
-    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Jameel Noori Nastaleeq", "Noto Nastaliq Urdu", sans-serif;
     overflow: hidden;
 }
 .player-wrap {
@@ -24,9 +37,77 @@ html, body {
     flex-direction: column;
     width: 100%;
     height: 100%;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+}
+.top-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+}
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    cursor: pointer;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+.meta {
+    min-width: 0;
+    flex: 1;
+}
+.title {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.sub-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 2px;
+    font-size: 11px;
+    color: var(--muted);
+}
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+}
+.stage {
+    flex: 1 1 auto;
+    position: relative;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
 }
 iframe, video {
-    flex: 1 1 auto;
     width: 100%;
     height: 100%;
     border: 0;
@@ -36,40 +117,94 @@ iframe, video {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding: 6px 12px;
-    background: #111;
-    font-size: 13px;
-}
-.title {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    color: #ddd;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    flex-shrink: 0;
 }
 .actions {
     display: flex;
     align-items: center;
-    gap: 10px;
-    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    justify-content: space-between;
 }
-.actions a, .actions button {
-    color: #9cc2ff;
-    background: transparent;
-    border: 1px solid #333;
-    border-radius: 4px;
-    padding: 4px 10px;
-    font-size: 12px;
+.action-group {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 500;
     text-decoration: none;
     cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease;
 }
-.actions a:hover, .actions button:hover {
-    background: #222;
+.btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+.btn-primary {
+    background: var(--accent);
+    color: #05261a;
+    border-color: transparent;
+    font-weight: 600;
+}
+.btn-primary:hover {
+    background: #2bd99b;
+}
+.empty-state {
+    text-align: center;
+    padding: 32px 20px;
+    max-width: 420px;
+}
+.empty-state h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+.empty-state p {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 72px;
+    transform: translateX(-50%) translateY(16px);
+    background: #1f2d25;
+    color: #fff;
+    border: 1px solid var(--border);
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 30;
+}
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
 }
 </style>
 </head>
 <body>
 <div class="player-wrap" id="wrap"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 function getParam(name) {
     var params = new URLSearchParams(window.location.search);
@@ -85,34 +220,150 @@ function extractYouTubeInfo(rawUrl) {
     };
 }
 
-function renderBar(title, youtubeUrl, videoEl) {
-    var bar = document.createElement("div");
-    bar.className = "bar";
+function formatTime(sec) {
+    var s = parseInt(sec, 10);
+    if (!s || s <= 0) return "";
+    var h = Math.floor(s / 3600);
+    var m = Math.floor((s % 3600) / 60);
+    var r = s % 60;
+    var pad = function(n) { return n < 10 ? "0" + n : String(n); };
+    return h > 0 ? h + ":" + pad(m) + ":" + pad(r) : m + ":" + pad(r);
+}
+
+var toastTimer = null;
+function showToast(msg) {
+    var el = document.getElementById("toast");
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function() { el.classList.remove("show"); }, 2200);
+}
+
+function svgIcon(pathD) {
+    return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + pathD + '</svg>';
+}
+
+function buildTopBar(title, startSec) {
+    var header = document.createElement("header");
+    header.className = "top-bar";
+
+    var back = document.createElement("button");
+    back.type = "button";
+    back.className = "back-btn";
+    back.setAttribute("aria-label", "Back");
+    back.innerHTML = svgIcon('<path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/>');
+    back.onclick = function() {
+        if (window.opener && !window.opener.closed) {
+            window.close();
+        } else if (window.history.length > 1) {
+            window.history.back();
+        } else {
+            location.href = "index.html";
+        }
+    };
+    header.appendChild(back);
+
+    var meta = document.createElement("div");
+    meta.className = "meta";
+
     var titleEl = document.createElement("span");
     titleEl.className = "title";
     titleEl.dir = "auto";
-    titleEl.textContent = title;
-    bar.appendChild(titleEl);
+    titleEl.textContent = title || "JTR Media Q&A";
+    meta.appendChild(titleEl);
+
+    var sub = document.createElement("div");
+    sub.className = "sub-meta";
+    var label = document.createElement("span");
+    label.textContent = "JTR Media Q&A";
+    sub.appendChild(label);
+    if (startSec) {
+        var badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = "Starts at " + formatTime(startSec);
+        sub.appendChild(badge);
+    }
+    meta.appendChild(sub);
+    header.appendChild(meta);
+    return header;
+}
+
+function renderBar(title, youtubeUrl, videoEl) {
+    var bar = document.createElement("footer");
+    bar.className = "bar";
     var actions = document.createElement("div");
     actions.className = "actions";
+
+    var leftGroup = document.createElement("div");
+    leftGroup.className = "action-group";
+
     if (videoEl) {
+        var speeds = [1, 1.25, 1.5, 1.8, 2];
+        var speedIdx = 0;
         var speedBtn = document.createElement("button");
         speedBtn.type = "button";
-        speedBtn.textContent = "1.8x Speed";
+        speedBtn.className = "btn";
+        speedBtn.textContent = "Speed: 1x";
         speedBtn.onclick = function() {
-            videoEl.playbackRate = videoEl.playbackRate === 1.8 ? 1 : 1.8;
-            speedBtn.textContent = videoEl.playbackRate === 1.8 ? "1x Speed" : "1.8x Speed";
+            speedIdx = (speedIdx + 1) % speeds.length;
+            videoEl.playbackRate = speeds[speedIdx];
+            speedBtn.textContent = "Speed: " + speeds[speedIdx] + "x";
+            showToast("Playback speed: " + speeds[speedIdx] + "x");
         };
-        actions.appendChild(speedBtn);
+        leftGroup.appendChild(speedBtn);
     }
+
+    if (youtubeUrl) {
+        var copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "btn";
+        copyBtn.innerHTML = svgIcon('<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>') + "<span>Copy Link</span>";
+        copyBtn.onclick = function() {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(youtubeUrl).then(function() {
+                    showToast("YouTube link copied");
+                }).catch(function() {
+                    showToast("Could not copy link");
+                });
+            } else {
+                var ta = document.createElement("textarea");
+                ta.value = youtubeUrl;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand("copy");
+                document.body.removeChild(ta);
+                showToast("YouTube link copied");
+            }
+        };
+        leftGroup.appendChild(copyBtn);
+
+        if (navigator.share) {
+            var shareBtn = document.createElement("button");
+            shareBtn.type = "button";
+            shareBtn.className = "btn";
+            shareBtn.innerHTML = svgIcon('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>') + "<span>Share</span>";
+            shareBtn.onclick = function() {
+                navigator.share({ title: title || "JTR Media Q&A", url: youtubeUrl }).catch(function() {});
+            };
+            leftGroup.appendChild(shareBtn);
+        }
+    }
+
+    var rightGroup = document.createElement("div");
+    rightGroup.className = "action-group";
     if (youtubeUrl) {
         var link = document.createElement("a");
+        link.className = "btn btn-primary";
         link.href = youtubeUrl;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
-        link.textContent = "Open on YouTube";
-        actions.appendChild(link);
+        link.innerHTML = svgIcon('<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>') + "<span>Open on YouTube</span>";
+        rightGroup.appendChild(link);
     }
+
+    actions.appendChild(leftGroup);
+    actions.appendChild(rightGroup);
     bar.appendChild(actions);
     return bar;
 }
@@ -120,19 +371,36 @@ function renderBar(title, youtubeUrl, videoEl) {
 var wrap = document.getElementById("wrap");
 var youtube = getParam("ytube");
 var rawTitle = getParam("video");
+var info = extractYouTubeInfo(youtube);
 if (rawTitle) {
     document.title = rawTitle;
 }
 
+function showEmpty() {
+    wrap.innerHTML = "";
+    wrap.appendChild(buildTopBar("JTR Media Q&A Player", ""));
+    var stage = document.createElement("main");
+    stage.className = "stage";
+    var box = document.createElement("div");
+    box.className = "empty-state";
+    box.innerHTML = '<h2>No video selected</h2><p>Open a Q&amp;A entry from JTR Media Q&amp;A Search to watch it here.</p><a class="btn btn-primary" href="index.html">Back to Search</a>';
+    stage.appendChild(box);
+    wrap.appendChild(stage);
+}
+
 function showEmbed() {
     wrap.innerHTML = "";
-    var info = extractYouTubeInfo(youtube);
     if (!info.id) {
         if (youtube) {
             location.href = youtube;
+            return;
         }
+        showEmpty();
         return;
     }
+    wrap.appendChild(buildTopBar(rawTitle, info.start));
+    var stage = document.createElement("main");
+    stage.className = "stage";
     var embedUrl = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(info.id) + "?autoplay=1&rel=0&playsinline=1";
     if (info.start) {
         embedUrl += "&start=" + encodeURIComponent(info.start);
@@ -143,31 +411,40 @@ function showEmbed() {
     iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     iframe.allowFullscreen = true;
     iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
-    wrap.appendChild(iframe);
+    stage.appendChild(iframe);
+    wrap.appendChild(stage);
     wrap.appendChild(renderBar(rawTitle, youtube, null));
 }
 
 function showLocalOrEmbed() {
+    if (!rawTitle && !youtube) {
+        showEmpty();
+        return;
+    }
+    wrap.innerHTML = "";
+    wrap.appendChild(buildTopBar(rawTitle, info.start));
+    var stage = document.createElement("main");
+    stage.className = "stage";
     var cleanName = rawTitle.replace(/\s{0,4}\?/, "?").replace(/(.*)\?.*/, "$1") + ".mp4";
     var localSrc = "file://D:/Short Clips Aap Kay Masail Live Transmission/" + cleanName;
     var video = document.createElement("video");
     video.controls = true;
     video.autoplay = true;
+    video.playsInline = true;
     var source = document.createElement("source");
     source.src = localSrc;
     source.type = "video/mp4";
     var fellBack = false;
     function fallback() {
-        if (fellBack) {
-            return;
-        }
+        if (fellBack) return;
         fellBack = true;
         showEmbed();
     }
     source.addEventListener("error", fallback);
     video.addEventListener("error", fallback);
     video.appendChild(source);
-    wrap.appendChild(video);
+    stage.appendChild(video);
+    wrap.appendChild(stage);
     wrap.appendChild(renderBar(rawTitle, youtube, video));
     setTimeout(function() {
         if (video.readyState < 2) {
