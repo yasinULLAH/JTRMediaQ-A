@@ -2230,7 +2230,7 @@ function handleManualDataFile(evt) {
         var text = e.target.result;
         if (!text) return;
         localforage.setItem("Data", text).then(function() {
-            localStorage.jtr_media_qa_db="11";
+            localStorage.jtr_media_qa_db="12";
         }).catch(function() {});
         buildIndexFromRaw(text);
         showToast("Loaded " + file.name + " (" + Entries.length.toLocaleString() + " entries)");
@@ -2262,7 +2262,7 @@ function fetchDataAM(isUpdate) {
                 return;
             }
             localforage.setItem("Data", data).then(function() {
-                localStorage.jtr_media_qa_db="11";
+                localStorage.jtr_media_qa_db="12";
             }).catch(function() {});
             buildIndexFromRaw(data);
         }
@@ -2272,7 +2272,7 @@ function fetchDataAM(isUpdate) {
 function initDatabase() {
     if (!localStorage.jtr_media_qa_db) {
         fetchDataAM(false);
-    } else if (localStorage.jtr_media_qa_db!="11") {
+    } else if (localStorage.jtr_media_qa_db!="12") {
         fetchDataAM(true);
     } else {
         showLoadingProgress(40, "محفوظ ڈیٹا لوڈ ہو رہا ہے...");
