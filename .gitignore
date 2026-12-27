@@ -3,3 +3,4 @@ scripts/__pycache__/
 __pycache__/
 gemini/*.json
 gemini/gemini_out/
+gemini/out_*/
