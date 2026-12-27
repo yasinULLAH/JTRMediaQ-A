@@ -42,3 +42,19 @@ python scripts/update_data.py --enrich --cookies cookies.txt --validate --bump-d
 - When editing `scripts/sources.json`, keep JTR / AL Mufti Online short-clip sources before full-episode playlists so shorter/cleaner titles win during deduplication.
 - Preserve existing rich Urdu + Mufti lines in `data.AM` when running `--sync` (dedup keeps existing lines first).
 - As of 2026-12-24: `data.AM` contains **32,703** exact bilingual fatwa/masla entries (97.4% with Urdu + Latin across **12,965** unique public videos and 60 verified Deobandi sources; `localStorage.jtr_media_qa_db="7"`), with generic whole-episode titles, junk chapter labels, and translator `&lt;unk&gt;` tokens removed; validated with 0 bad lines, 0 duplicates, and 0 private/deleted entries.
+
+---
+
+## 🤲 Dua for Acceptance | دعائے قبولیت
+
+> **وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+>
+> *"Wa idh yarfa'u Ibrāhīmu al-qawā'ida mina al-bayti wa Ismā'īl, Rabbana taqabbal minnā innaka anta as-Samī'u al-'Alīm."*
+>
+> **Translation:** "And [mention] when Ibrāhīm was raising the foundations of the House and Ismā'īl, [saying], 'Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.'" — **Surah Al-Baqarah 2:127**
+
+**Urdu:** اے اللہ! ہماری اس محنت اور خدمت کو ہم سے قبول فرما، بے شک تو خوب سننے والا اور خوب جاننے والا ہے۔ یا اللہ! اس پروجیکٹ کو ہمارے لیے ذخیرۂ آخرت بنا اور ہماری اس کاوش کو قبولِ عام و تام سے نواز۔ آمین ثم آمین یا رب العالمین۔
+
+**Dua:** *Allāhumma taqabbal minnā hādhihi al-khidmah, wa-j'alhā dhukhran lanā wa 'ilman nāfi'an wa ṣadaqatan jāriyatan, bi-qabūlin 'āmm tāmm, innaka anta as-Samī'u al-'Alīm. Āmīn.*
+
+> *"Our Lord, accept this from us. Indeed, You are the Hearing, the Knowing."* — **Surah Al-Baqarah 2:127**
