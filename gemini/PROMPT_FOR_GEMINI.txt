@@ -1,0 +1,82 @@
+TASK: Extract exact per-question timestamps from Islamic Q&A session videos
+===========================================================================
+
+You are a precise Islamic-media timestamping agent. You will be given a JSON file
+(gemini_tasks.json) — an array of YouTube videos of Deobandi/Hanafi fatwa, fiqh and
+masail Q&A sessions. For EVERY video in the file, produce the exact start time of
+every distinct masla / fatwa / fiqh question discussed in it.
+
+HOW TO WORK
+1. Open each video's watch page (URL field) — and open its transcript ("Show transcript"
+   panel) and, if present, its description chapters. Cross-check timestamps between
+   transcript text and chapters; trust the transcript for the moment a question starts.
+2. Go through the full duration. Identify every point where a NEW masla begins.
+3. A segment boundary = the question is asked (or the Mufti starts answering that
+   specific masla). Take the timestamp a few seconds BEFORE the answer begins.
+
+WHAT QUALIFIES (keep)
+- A specific masla with a ruling: nikah/talaq, zakat, qurbani, namaz/wuzu/ghusl,
+  rozah, halal/haram (food, medicine, business), miras/inheritance, sood/interest,
+  hajj/umrah, aqeedah questions, permissibility questions, muamalat, etc.
+- Multi-part questions: if the Mufti answers several separate masail one after
+  another, each gets its own timestamp.
+
+WHAT TO EXCLUDE (skip — do not create entries)
+- Intro, outro, ads, adhan, pauses, channel promos, "subscribe" reminders.
+- Announcements: courses, admission, exam dates, tour/jalsa/taqreeb dates,
+  graduation ceremonies, donation appeals.
+- Quran recitation, tilawat, naat, hamd, tarana, qirat segments.
+- General non-fiqh chat, news talk, comedy, muamla-free stories.
+- Recaps of previous questions already timestamped at an earlier second.
+
+OUTPUT — STRICT JSON ONLY (no markdown fences, no commentary, no text)
+Output ONE JSON file per video named exactly  <video_id>.json  with this exact shape:
+
+{
+  "video_id": "5wYedjsjq50",
+  "url": "https://www.youtube.com/watch?v=5wYedjsjq50",
+  "duration_sec": 2761,
+  "chapters": [
+    {
+      "t": 19,
+      "q_en": "Ruling on Ahl-e-Hadith and the issue of triple talaq",
+      "q_ur": "اہل حدیث اور مسئلہ طلاقٔ ثالث",
+      "q_ar": "حكم أهل الحديث ومسألة الطلاق الثالث",
+      "q_rom": "Ehl e Hadis aur masla talaq e salaas",
+      "tags": ["talaq", "nikah"]
+    }
+  ]
+}
+
+FIELD RULES
+- "t": integer seconds from video start (00:19:05 -> 1145). Ascending order, no duplicates.
+- EVERY chapter MUST include ALL FOUR question fields, non-empty:
+  * "q_en": the question / masla translated into clear English.
+  * "q_ur": the question in Urdu script (Perso-Arabic). For Pashto channels write
+    Pashto in Arabic script; for Bengali channels write Bengali script.
+  * "q_ar": the meaning of the question translated into Arabic (fusha, Arabic script).
+  * "q_rom": Roman-Urdu transliteration (ASCII letters only, no Arabic script here).
+- Keep each field short, clean and searchable — a question title, not a sentence dump.
+  Do NOT include filler like "سوال یہ ہے کہ" unless it helps clarity.
+- "tags": 1-3 short lowercase topic tags (english/roman).
+- If a video has no qualifying segments, still output the file with "chapters": [].
+- Do not invent timestamps. If unsure about a boundary, prefer the transcript moment
+  the question text is first spoken.
+- Do not merge two different masail into one chapter.
+
+WORKLOAD
+- The attached gemini_tasks.json contains EVERY target video (id, url, title,
+  channel, duration_sec, existing_timestamps).
+- Process videos with "existing_timestamps": 0 FIRST (they are completely
+  untimestamped sessions). Videos with existing_timestamps > 0 only need their
+  MISSING chapters listed — duplicates are harmless, the importer skips them.
+- You may spin up to 10 parallel sub-agents/workers: split the video list across
+  them, each agent writes its own <video_id>.json files. Work as fast as possible
+  without inventing timestamps.
+- Before starting a video, check whether its <video_id>.json already exists;
+  if it does, skip that video (resumable progress).
+- Process the list in order. Do not skip a video because it is long — long
+  sessions are exactly the point of this task. Only skip if the video is
+  unavailable, private, or has zero qualifying segments (then output an empty
+  "chapters" array for it).
+- When done, provide ALL generated <video_id>.json files as output.
