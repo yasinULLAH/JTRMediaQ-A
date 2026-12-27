@@ -1,0 +1,43 @@
+{
+  "video_id": "xnr82QBPF0Q",
+  "url": "https://www.youtube.com/watch?v=xnr82QBPF0Q",
+  "duration_sec": 757,
+  "chapters": [
+    {
+      "t": 120,
+      "q_en": "Ruling on collecting mosque donations during the Friday Khutbah",
+      "q_ur": "جمعہ کے خطبے کے دوران مسجد کا چندہ جمع کرنے کا شرعی حکم",
+      "q_ar": "حكم جمع التبرعات للمسجد أثناء خطبة الجمعة",
+      "q_rom": "Jumah ke khutbe ke dauran masjid ka chanda jama karne ka sharai hukm",
+      "tags": [
+        "jumuah",
+        "mosque",
+        "charity"
+      ]
+    },
+    {
+      "t": 330,
+      "q_en": "Ruling on collecting donations after Jumu'ah Fard before Sunnah prayers, delaying Sunnah by 10 to 15 minutes",
+      "q_ur": "جمعہ کے فرض کے بعد سنتوں سے پہلے چندہ جمع کرنے اور سنتوں میں دس پندرہ منٹ تاخیر کرنے کا حکم",
+      "q_ar": "حكم جمع التبرعات بعد فرض الجمعة قبل السنن وتأخير السنن عشر إلى خمس عشرة دقيقة",
+      "q_rom": "Jumah ke fard ke baad sunnaton se pehle chanda jama karne aur sunnaton mein takheer ka hukm",
+      "tags": [
+        "jumuah",
+        "salah",
+        "mosque"
+      ]
+    },
+    {
+      "t": 559,
+      "q_en": "Should the Khatib recite only Ta'awwudh or also Bismillah before 'Innallaha ya'muru bil-adl' in the second Khutbah?",
+      "q_ur": "دوسرے خطبے میں آیت ان اللہ یامر بالعدل سے پہلے خطیب صرف تعوذ پڑھے یا بسم اللہ بھی؟",
+      "q_ar": "هل يقرأ الخطيب التعوذ فقط أم البسملة أيضا قبل آية إن الله يأمر بالعدل في الخطبة الثانية؟",
+      "q_rom": "Doosre khutbe mein Innallaha yamuru bil-adl se pehle khatib sirf taawwudh parhe ya bismillah bhi?",
+      "tags": [
+        "jumuah",
+        "khutbah",
+        "salah"
+      ]
+    }
+  ]
+}

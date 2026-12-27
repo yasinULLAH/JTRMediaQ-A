@@ -1,0 +1,43 @@
+{
+  "video_id": "fGqX614u3C4",
+  "url": "https://www.youtube.com/watch?v=fGqX614u3C4",
+  "duration_sec": 761,
+  "chapters": [
+    {
+      "t": 5,
+      "q_en": "Is income earned from a vehicle purchased on an interest-based installment plan halal or haram?",
+      "q_ur": "سودی قسطوں پر خریدی گئی گاڑی سے حاصل ہونے والی کمائی حلال ہے یا حرام؟",
+      "q_ar": "هل الدخل المكتسب من سيارة مشتراة بالتقسيط الربوي حلال أم حرام؟",
+      "q_rom": "Soodi qiston par kharidi gayi gari se hasil hone wali kamai halal hai ya haram?",
+      "tags": [
+        "riba",
+        "halal_haram",
+        "income"
+      ]
+    },
+    {
+      "t": 56,
+      "q_en": "Ruling on praying four full rakats instead of two Qasr rakats while traveling",
+      "q_ur": "سفر میں دو رکعت قصر کے بجائے چار رکعت پوری نماز پڑھنے کا حکم",
+      "q_ar": "حكم إتمام الصلاة أربع ركعات بدلا من القصر في السفر",
+      "q_rom": "Safar mein do rakat qasr ke bajaye char rakat poori namaz parhne ka hukm",
+      "tags": [
+        "salah",
+        "travel",
+        "qasr"
+      ]
+    },
+    {
+      "t": 200,
+      "q_en": "Why did the Prophet (PBUH) not allow Hazrat Ali (RA) to marry Abu Jahl's daughter, and why did he not remarry during Hazrat Khadijah's (RA) lifetime?",
+      "q_ur": "نبی اکرم ﷺ نے حضرت علی کو ابو جہل کی بیٹی سے نکاح کی اجازت کیوں نہ دی اور حضرت خدیجہ کی زندگی میں دوسری شادی کیوں نہ کی؟",
+      "q_ar": "لماذا لم يأذن النبي ﷺ لعلي بالزواج من بنت أبي جهل ولماذا لم يتزوج على خديجة في حياتها؟",
+      "q_rom": "Nabi (SAW) ne Hazrat Ali ko Abu Jahl ki beti se nikah ki ijazat kyun na di aur Khadijah (RA) par doosri shadi kyun na ki?",
+      "tags": [
+        "seerah",
+        "nikah",
+        "sahaba"
+      ]
+    }
+  ]
+}

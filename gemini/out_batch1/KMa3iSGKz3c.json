@@ -1,0 +1,55 @@
+{
+  "video_id": "KMa3iSGKz3c",
+  "url": "https://www.youtube.com/watch?v=KMa3iSGKz3c",
+  "duration_sec": 11191,
+  "chapters": [
+    {
+      "t": 685,
+      "q_en": "Islamic answer to the Problem of Evil: why suffering, oppression, and moral opposites exist in the world",
+      "q_ur": "دنیا میں شر، تکلیف اور ظلم کے وجود کی اسلامی حکمت (مسئلہ شر کا جواب)",
+      "q_ar": "الجواب الإسلامي عن معضلة الشر وحكمة وجود الألم والظلم في الدنيا",
+      "q_rom": "Dunya mein shar, takleef aur zulm ke wajood ki Islami hikmat (masla-e-shar ka jawab)",
+      "tags": ["aqeedah", "problem-of-evil"]
+    },
+    {
+      "t": 2050,
+      "q_en": "Aqeedah explanation of Sahih al-Bukhari 4879 and Mutashabihat attributes of Allah (Sifat vs body parts)",
+      "q_ur": "صحیح بخاری کی حدیثِ حقو الرحمٰن اور اللہ کی متشابہ صفات کا صحیح عقیدہ",
+      "q_ar": "شرح حديث صحيح البخاري في حقو الرحمن وعقيدة أهل السنة في الصفات المتشابهة",
+      "q_rom": "Sahih Bukhari ki hadith-e-Haqw al-Rahman aur Allah ki mutashabih sifat ka sahih aqeedah",
+      "tags": ["aqeedah", "hadith", "sifat"]
+    },
+    {
+      "t": 7025,
+      "q_en": "Priority of Zakat recipients: giving Zakat to needy relatives vs institutions",
+      "q_ur": "زکوٰۃ کے مستحقین کی ترجیح: قریبی رشتہ داروں اور اداروں کو زکوٰۃ دینے کا حکم",
+      "q_ar": "الأولوية في مصارف الزكاة: إعطاء الأقارب الفقراء مقابل المؤسسات",
+      "q_rom": "Zakat ke mustahiqeen ki tarjeeh: qareebi rishtedaron aur idaron ko zakat dene ka hukm",
+      "tags": ["zakat", "fiqh"]
+    },
+    {
+      "t": 8160,
+      "q_en": "Islamic ruling on post-mortem (autopsy) and dissecting dead bodies for medical study",
+      "q_ur": "اسلام میں پوسٹ مارٹم اور طبی تعلیم کے لیے میت کی چیر پھاڑ کا شرعی حکم",
+      "q_ar": "الحكم الشرعي لتشريح الجثث للتحقيق الجنائي أو التعليم الطبي",
+      "q_rom": "Islam mein post-mortem aur tibbi taleem ke liye mayyat ki cheer phaar ka sharai hukm",
+      "tags": ["fiqh", "postmortem", "medical"]
+    },
+    {
+      "t": 9615,
+      "q_en": "Ruling on charging a fee or salary for teaching the Quran and true Tafsir of not selling Allah's verses",
+      "q_ur": "قرآن پڑھانے پر اجرت یا تنخواہ لینے کا شرعی حکم اور آیات کو کم قیمت پر نہ بیچنے کی تفسیر",
+      "q_ar": "حكم أخذ الأجرة على تعليم القرآن وتفسير آية ولا تشتروا بآياتي ثمناً قليلاً",
+      "q_rom": "Quran parhane par ujrat ya tankhwah lene ka sharai hukm aur ayat ki tafsir",
+      "tags": ["fiqh", "tafsir", "quran"]
+    },
+    {
+      "t": 10930,
+      "q_en": "Trusting astronomical predictions for eclipses and Islamic ruling on superstitions about women going out during an eclipse",
+      "q_ur": "چاند گرہن کی فلکیاتی پیش گوئی پر اعتماد اور گرہن کے وقت عورتوں کے باہر نکلنے کے توہمات کا حکم",
+      "q_ar": "الاعتماد على الحسابات الفلكية للخسوف وحكم الخرافات حول خروج النساء وقت الخسوف",
+      "q_rom": "Chand grahan ki falkiyati peshgoi par aitmad aur aurton ke bahar nikalne ke tawahumat ka hukm",
+      "tags": ["aqeedah", "eclipse", "superstition"]
+    }
+  ]
+}

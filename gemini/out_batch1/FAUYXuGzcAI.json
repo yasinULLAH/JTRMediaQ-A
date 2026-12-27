@@ -1,0 +1,79 @@
+{
+  "video_id": "FAUYXuGzcAI",
+  "url": "https://www.youtube.com/watch?v=FAUYXuGzcAI",
+  "duration_sec": 11440,
+  "chapters": [
+    {
+      "t": 700,
+      "q_en": "Meaning of Allah being everywhere by His Knowledge rather than physically",
+      "q_ur": "اللہ تعالیٰ کے ہر جگہ علم کے اعتبار سے موجود ہونے کا عقیدہ",
+      "q_ar": "معنى كون الله في كل مكان بعلمه لا بذاته",
+      "q_rom": "Allah Taala ke har jagah ilm ke aitibar se maujud hone ka aqeedah",
+      "tags": ["aqeedah", "tafsir"]
+    },
+    {
+      "t": 1425,
+      "q_en": "Has Islam been the religion since Prophet Adam (AS) and why do people go astray?",
+      "q_ur": "کیا اسلام حضرت آدم علیہ السلام سے دین ہے اور انسان گمراہ کیوں ہوتا ہے؟",
+      "q_ar": "هل الإسلام هو الدين منذ آدم عليه السلام ولماذا يضل الإنسان؟",
+      "q_rom": "Kya Islam Hazrat Adam AS se deen hai aur insan gumrah kyun hota hai?",
+      "tags": ["aqeedah", "shariah"]
+    },
+    {
+      "t": 2245,
+      "q_en": "Explanation of Sahih Muslim 2789 on the creation of the universe and Quranic Ayyam",
+      "q_ur": "صحیح مسلم کی حدیثِ تخلیقِ کائنات اور قرآن میں ایام کا مفہوم",
+      "q_ar": "شرح حديث صحيح مسلم في خلق الكون ومعنى الأيام في القرآن",
+      "q_rom": "Sahih Muslim ki hadith-e-takhleeq-e-kainat aur Quran mein Ayyam ka mafhoom",
+      "tags": ["hadith", "tafsir", "aqeedah"]
+    },
+    {
+      "t": 5275,
+      "q_en": "Believing in Quranic miracles (Isra, Mi'raj, Ashab al-Kahf) and rational proof of the Hereafter",
+      "q_ur": "قرآنی معجزات (معراج، اصحابِ کہف) پر ایمان اور آخرت کی عقلی دلیل",
+      "q_ar": "الإيمان بالمعجزات القرآنية كالإسراء والمعراج وأصحاب الكهف والدليل العقلي على الآخرة",
+      "q_rom": "Qurani mojizat (Miraj, Ashab-e-Kahf) par iman aur akhirat ki aqli daleel",
+      "tags": ["aqeedah", "miracles", "akhirat"]
+    },
+    {
+      "t": 6400,
+      "q_en": "Can remembering Allah mentally five times a day replace the physical postures of Salah?",
+      "q_ur": "کیا دن میں پانچ مرتبہ اللہ کو ذہنی طور پر یاد کرنا نماز کا متبادل بن سکتا ہے؟",
+      "q_ar": "هل يكفي ذكر الله ذهنياً خمس مرات يومياً بدلاً عن أركان الصلاة الحسية؟",
+      "q_rom": "Kya din mein paanch martaba Allah ko zehni taur par yaad karna namaz ka mutabadil ban sakta hai?",
+      "tags": ["namaz", "ibadat"]
+    },
+    {
+      "t": 6515,
+      "q_en": "Ruling on intentionally delaying daytime prayers to perform them together at night due to work",
+      "q_ur": "کام کی مصروفیت کی وجہ سے دن کی نمازیں جان بوجھ کر رات کو ایک ساتھ پڑھنے کا حکم",
+      "q_ar": "حكم تأخير صلوات النهار عمداً وجمعها ليلاً بسبب الانشغال بالعمل",
+      "q_rom": "Kaam ki masroofiyat ki wajah se din ki namazein jaan bujh kar raat ko ek saath parhne ka hukm",
+      "tags": ["namaz", "qada"]
+    },
+    {
+      "t": 6975,
+      "q_en": "Islamic and linguistic perspective on how different languages developed from Prophet Adam (AS)",
+      "q_ur": "حضرت آدم علیہ السلام سے مختلف زبانوں کے ارتقاء کی اسلامی اور لسانی توجیہ",
+      "q_ar": "التفسير الإسلامي واللغوي لنشأة وتنوع اللغات منذ آدم عليه السلام",
+      "q_rom": "Hazrat Adam AS se mukhtalif zabanon ke irtiqa ki Islami aur lisani taujeeh",
+      "tags": ["tafsir", "history"]
+    },
+    {
+      "t": 7450,
+      "q_en": "Islamic ruling on marriage age (Bulugh) and refuting the claim of marrying an unborn child",
+      "q_ur": "اسلام میں شادی کی عمر (بلوغت) کا حکم اور شکمِ مادر میں نکاح کی تردید",
+      "q_ar": "حكم سن الزواج والبلوغ في الإسلام والرد على دعوى تزويج الجنين في البطن",
+      "q_rom": "Islam mein shadi ki umar (bulughat) ka hukm aur shikam-e-madar mein nikah ki tardeed",
+      "tags": ["nikah", "seerah"]
+    },
+    {
+      "t": 8145,
+      "q_en": "Historical and legal context of early Islamic conquests of the Persian and Roman empires",
+      "q_ur": "ابتدائی اسلامی فتوحات (فارس و روم) کا تاریخی اور شرعی پس منظر",
+      "q_ar": "السياق التاريخي والشرعي للفتوحات الإسلامية الأولى لبلاد فارس والروم",
+      "q_rom": "Ibtidai Islami futoohat (Faris o Room) ka tareekhi aur sharai pas-e-manzar",
+      "tags": ["jihad", "history"]
+    }
+  ]
+}

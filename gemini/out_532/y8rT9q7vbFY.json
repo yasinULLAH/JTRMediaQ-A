@@ -1,0 +1,87 @@
+{
+  "video_id": "y8rT9q7vbFY",
+  "url": "https://www.youtube.com/watch?v=y8rT9q7vbFY",
+  "duration_sec": 6730,
+  "chapters": [
+    {
+      "t": 1210,
+      "q_en": "Core Shariah differences between Islamic banking and conventional interest-based banking",
+      "q_ur": "اسلامی بینکاری اور سودی بینکاری میں بنیادی شرعی فرق کیا ہے؟",
+      "q_ar": "ما الفروق الشرعية الجوهرية بين المصرفية الإسلامية والبنوك الربوية التقليدية؟",
+      "q_rom": "Islami banking aur soodi banking mein bunyadi sharai farq kya hai",
+      "tags": ["sood", "banking", "muamalat"]
+    },
+    {
+      "t": 1895,
+      "q_en": "Practical steps to purify one's business and savings from interest (Sood) and switch to halal alternatives",
+      "q_ur": "اپنے کاروبار اور بچت کو سود سے پاک کر کے حلال نظام کی طرف منتقل کرنے کا طریقہ",
+      "q_ar": "خطوات عملية لتطهير التجارة والمدخرات من الربا والانتقال إلى البدائل الشرعية",
+      "q_rom": "Apne karobar aur bachat ko sood se pak kar ke halal nizam mein lane ka tariqa",
+      "tags": ["sood", "halal-haram", "muamalat"]
+    },
+    {
+      "t": 3065,
+      "q_en": "True Islamic concept of Peer-Muridi (spiritual mentorship) vs false peers violating Shariah",
+      "q_ur": "اسلام میں پیری مریدی اور اصلاحِ باطن کی اصل حقیقت کیا ہے؟",
+      "q_ar": "حقيقة العلاقة بين الشيخ والمريد والتزكية في الإسلام مقابل الأدعياء المخالفين للشريعة",
+      "q_rom": "Islam mein peeri muridi aur islah e batin ki asal haqeeqat kya hai",
+      "tags": ["tasawwuf", "shariah", "aqeedah"]
+    },
+    {
+      "t": 4030,
+      "q_en": "Can a liver transplant patient with weak kidneys pay Fidyah instead of fasting in Ramadan?",
+      "q_ur": "لیور ٹرانسپلانٹ اور گردوں کی کمزوری کے مریض کے لیے روزے کے بجائے فدیہ دینے کا حکم",
+      "q_ar": "حكم إخراج الفدية بدلاً من الصيام لمريض زراعة الكبد وضعف الكلى في رمضان",
+      "q_rom": "Liver transplant aur gurdon ki kamzori ke mareez ke liye roze ka fidyah dene ka hukm",
+      "tags": ["rozah", "fidyah", "fiqh"]
+    },
+    {
+      "t": 4140,
+      "q_en": "If the muazzin gives Maghrib Adhan early by mistake and someone puts a date in their mouth and spits it out, does the fast break?",
+      "q_ur": "موذن نے غلطی سے وقت سے پہلے افطار کی اذان دے دی اور کھجور منہ میں رکھ کر نکال دی تو روزے کا حکم",
+      "q_ar": "حكم الصيام إذا أذّن المؤذن للمغرب خطأً قبل الوقت فوضع الصائم تمرة في فمه ثم أخرجها",
+      "q_rom": "Muazzin ne waqt se pehle iftar ki azan de di aur khajoor munh mein rakh kar nikal di to roze ka hukm",
+      "tags": ["rozah", "iftar", "fiqh"]
+    },
+    {
+      "t": 4310,
+      "q_en": "Can a severe diabetic patient who cannot bear hunger skip Ramadan fasts or break a fast?",
+      "q_ur": "شوگر کے شدید مریض کے لیے روزہ چھوڑنے یا ناقابلِ برداشت بھوک پر توڑنے کا حکم",
+      "q_ar": "حكم إفطار مريض السكري الشديد الذي لا يتحمل الجوع في رمضان",
+      "q_rom": "Sugar ke shadeed mareez ke liye roza chorne ya todne ka sharai hukm",
+      "tags": ["rozah", "health", "fiqh"]
+    },
+    {
+      "t": 4885,
+      "q_en": "Does taking an insulin injection or strength injection while fasting break the fast?",
+      "q_ur": "روزے کی حالت میں انسولین یا طاقت کا انجیکشن لگانے سے روزہ ٹوٹتا ہے یا نہیں؟",
+      "q_ar": "هل يفسد الصيام بأخذ إبرة الأنسولين أو حقن التقوية أثناء الصوم؟",
+      "q_rom": "Roze ki halat mein insulin ya taqat ka injection lagane se roza toot jata hai ya nahi",
+      "tags": ["rozah", "health", "fiqh"]
+    },
+    {
+      "t": 4955,
+      "q_en": "What is the Nisab of Zakat and is Zakat due on less than 7.5 tola gold combined with 2 tola silver?",
+      "q_ur": "زکوٰۃ کا نصاب کیا ہے اور اگر ساڑھے سات تولہ سے کم سونا اور دو تولہ چاندی ہو تو زکوٰۃ فرض ہے؟",
+      "q_ar": "ما نصاب الزكاة وهل تجب الزكاة على من يملك أقل من ٧.٥ تولة ذهب مع تولتين من الفضة؟",
+      "q_rom": "Zakat ka nisab kya hai aur kam sona aur do tola chandi mil kar zakat farz hogi ya nahi",
+      "tags": ["zakat", "nisab", "fiqh"]
+    },
+    {
+      "t": 5050,
+      "q_en": "Should Zakat on gold be calculated at purchase price or current selling price, and on which date?",
+      "q_ur": "سونے پر زکوٰۃ قیمتِ خرید پر واجب ہے یا موجودہ قیمتِ فروخت پر؟",
+      "q_ar": "هل تُحسب زكاة الذهب على سعر الشراء أم سعر البيع الحالي وفي أي يوم؟",
+      "q_rom": "Sone par zakat qeemat e khareed par deni hai ya qeemat e farokht par",
+      "tags": ["zakat", "gold", "fiqh"]
+    },
+    {
+      "t": 5145,
+      "q_en": "How to pay Zakat on money lent to someone that is being repaid gradually in installments",
+      "q_ur": "کسی کو قرض دی ہوئی رقم جو قسطوں میں واپس مل رہی ہو اس پر زکوٰۃ کیسے ادا کی جائے؟",
+      "q_ar": "كيفية إخراج الزكاة عن المال المقرض للغير والذي يُسترد على أقساط",
+      "q_rom": "Kisi ko qarz di hui raqam jo qiston mein wapas mil rahi ho us par zakat kaise ada karein",
+      "tags": ["zakat", "qarz", "fiqh"]
+    }
+  ]
+}

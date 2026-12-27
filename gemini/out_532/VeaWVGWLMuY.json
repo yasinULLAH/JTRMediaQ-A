@@ -1,0 +1,147 @@
+{
+  "video_id": "VeaWVGWLMuY",
+  "url": "https://www.youtube.com/watch?v=VeaWVGWLMuY",
+  "duration_sec": 1368,
+  "chapters": [
+    {
+      "t": 94,
+      "q_en": "Are COVID-19 positive patients advised by doctors to drink water regularly excused from fasting?",
+      "q_ur": "کیا کورونا پازیٹو مریض جنہیں ڈاکٹر پانی پینے کی تاکید کریں رمضان کا روزہ چھوڑ سکتے ہیں؟",
+      "q_ar": "هل يُرخص لمرضى كورونا المصابين بالإفطار في رمضان إذا نصحهم الأطباء بشرب الماء باستمرار؟",
+      "q_rom": "Kya corona positive mareez jinhen doctor pani peene ka kahen Ramadan ka roza chor sakte hain?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 264,
+      "q_en": "Can recovered COVID-19 patients skip or break their fast to donate plasma to save a life?",
+      "q_ur": "کیا کسی کی جان بچانے کے لیے پلازمہ عطیہ کرنے کی خاطر رمضان کا روزہ چھوڑا یا توڑا جا سکتا ہے؟",
+      "q_ar": "هل يجوز ترك الصيام أو الفطر للتبرع ببلازما الدم لإنقاذ حياة مريض؟",
+      "q_rom": "Kya kisi ki jaan bachane ke liye plasma donate karne ki khatir Ramadan ka roza chora ya tora ja sakta hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 484,
+      "q_en": "Does putting medicated ear drops in the ear for an earache break the fast?",
+      "q_ur": "کیا روزے کی حالت میں کان کے درد کے لیے کان میں دوا ڈالنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل وضع قطرة الدواء في الأذن أثناء الصيام يفسد الصوم؟",
+      "q_rom": "Kya roze ki halat mein kaan mein dawa dalne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 542,
+      "q_en": "Does inhaling Vicks steam vapor or using an asthma inhaler break the fast?",
+      "q_ur": "کیا روزے میں وکس کی بھاپ لینے یا دمے کا انہیلر استعمال کرنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل استنشاق البخار العلاجي أو استخدام بخاخ الربو يفطر الصائم؟",
+      "q_rom": "Kya roze mein Vicks ki bhap lene ya dame ka inhaler istemal karne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 712,
+      "q_en": "Is the Hadith authentic that the Prophet (PBUH) began fasting in Janabah and bathed after Fajr?",
+      "q_ur": "کیا یہ حدیث صحیح ہے کہ نبی کریمﷺ حالتِ جنابت میں روزہ شروع کرتے اور صبح صادق کے بعد غسل فرماتے تھے؟",
+      "q_ar": "هل يصح الحديث بأن النبي صلى الله عليه وسلم كان يصبح جنباً وهو صائم ثم يغتسل بعد الفجر؟",
+      "q_rom": "Kya yeh hadith sahi hai ke Nabi SAW halat-e-janabat mein roza shuru karte aur subh sadiq ke baad ghusl farmate?",
+      "tags": [
+        "roza",
+        "hadith"
+      ]
+    },
+    {
+      "t": 804,
+      "q_en": "Is brushing teeth with a toothbrush while fasting permissible or Makruh?",
+      "q_ur": "روزے کی حالت میں ٹوتھ برش اور ٹوتھ پیسٹ استعمال کرنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم استخدام فرشاة الأسنان والمعجون أثناء الصيام؟",
+      "q_rom": "Roze ki halat mein toothbrush aur toothpaste istemal karne ka kya hukm hai?",
+      "tags": [
+        "roza"
+      ]
+    },
+    {
+      "t": 844,
+      "q_en": "Is there any special method for sending reward (Isal-e-Sawab) during Ramadan?",
+      "q_ur": "کیا رمضان المبارک میں ایصالِ ثواب کرنے کا کوئی خاص طریقہ ہے؟",
+      "q_ar": "هل هناك طريقة خاصة لإيصال الثواب للأموات في شهر رمضان؟",
+      "q_rom": "Kya Ramadan mein isal-e-sawab karne ka koi khaas tariqa hai?",
+      "tags": [
+        "ramadan",
+        "dua"
+      ]
+    },
+    {
+      "t": 874,
+      "q_en": "Does putting medicated eye drops in the eyes break the fast?",
+      "q_ur": "کیا روزے کی حالت میں آنکھ میں دوا ڈالنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل وضع قطرة العين العلاجية أثناء الصيام يفطر الصائم؟",
+      "q_rom": "Kya roze ki halat mein ankh mein dawa dalne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 896,
+      "q_en": "Is there any sin if parents break the fast of young non-baligh children whose condition worsens?",
+      "q_ur": "اگر نابالغ بچوں کو روزہ رکھوایا ہو اور ان کی حالت بگڑنے پر روزہ تڑوا دیا جائے تو کیا گناہ ہوگا؟",
+      "q_ar": "هل يأثم الوالدان إذا أفطرا طفلهما غير البالغ بسبب اشتداد الجوع والعطش عليه؟",
+      "q_rom": "Agar nabaligh bachon ko roza rakhwaya ho aur halat bigarne par roza turwa diya jaye to kya gunah hoga?",
+      "tags": [
+        "roza",
+        "family"
+      ]
+    },
+    {
+      "t": 948,
+      "q_en": "If an Imam leading Fajr recites Surah Al-Fatihah silently by mistake and repeats it aloud, is Sajdah Sahw required?",
+      "q_ur": "اگر فجر کی امامت میں سورۃ الفاتحہ غلطی سے آہستہ پڑھ کر دوبارہ بلند آواز سے پڑھی جائے تو کیا سجدہ سہو واجب ہے؟",
+      "q_ar": "إذا أسرّ الإمام بقراءة الفاتحة في الفجر سهواً ثم أعادها جهراً فهل يجب سجود السهو؟",
+      "q_rom": "Agar Fajr ki imamat mein Surah Fatihah ahista parh kar dobara buland awaz se parhi jaye to kya sajdah sahw wajib hai?",
+      "tags": [
+        "namaz",
+        "sajdah-sahw"
+      ]
+    },
+    {
+      "t": 1024,
+      "q_en": "If an expat sends Zakat to India based on a trusted person's recommendation, is his Zakat valid?",
+      "q_ur": "اگر بیرونِ ملک مقیم شخص کسی معتبر فرد کے کہنے پر ہندوستان میں زکوٰۃ بھیج دے تو کیا زکوٰۃ ادا ہو جائے گی؟",
+      "q_ar": "إذا أرسل المغترب زكاته إلى بلده بناءً على توصية شخص موثوق دون معرفة كل التفاصيل فهل تجزئ؟",
+      "q_rom": "Agar bairoon-e-mulk muqeem shakhs kisi motabar ke kehne par Hindustan mein zakat bhej de to kya ada ho jayegi?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 1112,
+      "q_en": "Does involuntary vomiting of phlegm mixed with clotted blood due to coughing break the fast?",
+      "q_ur": "اگر کھانسی کے ساتھ بے اختیار بلغم اور جما ہوا خون نکل آئے تو کیا روزہ ٹوٹ جائے گا؟",
+      "q_ar": "هل يفسد الصوم بالقيء غير المتعمد المصحوب ببلغم ودم متخثر بسبب السعال؟",
+      "q_rom": "Agar khansi ke sath be-ikhtiyar balgham aur jama hua khoon nikal aaye to kya roza toot jayega?",
+      "tags": [
+        "roza"
+      ]
+    },
+    {
+      "t": 1144,
+      "q_en": "Is a fast valid if someone eats or drinks up to 5 minutes past the precautionary Suhoor end time on timetables?",
+      "q_ur": "اگر کوئی جنتری میں لکھے ہوئے ختمِ سحری کے احتیاطی وقت کے 5 منٹ بعد تک کھاتا رہے تو کیا روزہ ہوگا؟",
+      "q_ar": "هل يصح صوم من أكل أو شرب بعد وقت الإمساك الاحتياطي المكتوب في التقويم بخمس دقائق؟",
+      "q_rom": "Agar koi jantari ke khatm-e-sehri ke ehtiyati waqt ke 5 minute baad tak khata rahe to kya roza hoga?",
+      "tags": [
+        "roza",
+        "ramadan"
+      ]
+    }
+  ]
+}

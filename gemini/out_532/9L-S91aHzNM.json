@@ -1,0 +1,475 @@
+{
+  "video_id": "9L-S91aHzNM",
+  "url": "https://www.youtube.com/watch?v=9L-S91aHzNM",
+  "duration_sec": 1778,
+  "chapters": [
+    {
+      "t": 24,
+      "q_en": "Is the narration dividing Ramadan into three Ashras (mercy, forgiveness, freedom from Hell) authentic?",
+      "q_ur": "کیا رمضان کے تین عشروں (رحمت، مغفرت اور جہنم سے آزادی) والی روایت صحیح ہے؟",
+      "q_ar": "هل تصح الرواية التي تقسم رمضان إلى ثلاثة أعشار: رحمة ومغفرة وعتق من النار؟",
+      "q_rom": "Kya ramazan ke teen ashron (rehmat, maghfirat, jahannam se azadi) wali riwayat sahih hai?",
+      "tags": [
+        "ramadan",
+        "hadith",
+        "authenticity"
+      ]
+    },
+    {
+      "t": 114,
+      "q_en": "Is it authentic that saying SubhanAllah once in Ramadan equals 70 times and a Nafl equals a Fard?",
+      "q_ur": "کیا رمضان میں ایک بار سبحان اللہ کہنے پر ستر گنا ثواب اور نفل کا ثواب فرض کے برابر ملنے والی روایت صحیح ہے؟",
+      "q_ar": "هل يصح أن ثواب التسبيح في رمضان بسبعين ضعفاً وثواب النافلة كالفريضة؟",
+      "q_rom": "Kya ramazan mein SubhanAllah par 70 guna aur nafl ka sawab farz ke barabar milne wali riwayat sahih hai?",
+      "tags": [
+        "ramadan",
+        "hadith",
+        "authenticity"
+      ]
+    },
+    {
+      "t": 186,
+      "q_en": "Is it true that the Prophet's (PBUH) blessed shoes filled with blood during the incident of Ta'if?",
+      "q_ur": "کیا طائف کے واقعے میں نبی اکرم صلی اللہ علیہ وسلم کے جوتے مبارک خون سے بھر جانے کی بات صحیح ہے؟",
+      "q_ar": "هل صح في السيرة أن نعلي النبي صلى الله عليه وسلم امتلأتا دماً في حادثة الطائف؟",
+      "q_rom": "Kya Taif ke waqiye mein Nabi SAW ke joote mubarak khoon se bhar jane ki baat sahih hai?",
+      "tags": [
+        "seerah",
+        "taif",
+        "history"
+      ]
+    },
+    {
+      "t": 262,
+      "q_en": "Is the Hadith 'Religion is easy (Ad-Deenu Yusrun)' authentic and what is its proper meaning?",
+      "q_ur": "کیا 'الدین یسر' (دین آسان ہے) والی حدیث صحیح ہے اور اس کا درست مفہوم کیا ہے؟",
+      "q_ar": "هل حديث إن الدين يسر صحيح وما هو معناه الصحيح؟",
+      "q_rom": "Kya Ad-Deenu Yusrun (deen asan hai) wali hadith sahih hai aur iska sahi mafhoom kya hai?",
+      "tags": [
+        "hadith",
+        "explanation",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 398,
+      "q_en": "How much religious knowledge is obligatory for an ordinary Muslim to learn?",
+      "q_ur": "ایک عام مسلمان کے لیے کتنا علمِ دین سیکھنا فرض اور ضروری ہے؟",
+      "q_ar": "ما هو القدر الواجب تعلمه من العلم الشرعي على المسلم العامي؟",
+      "q_rom": "Ek aam Musalman ke liye kitna ilm-e-deen seekhna farz aur zaroori hai?",
+      "tags": [
+        "ilm",
+        "fard",
+        "basics"
+      ]
+    },
+    {
+      "t": 512,
+      "q_en": "What is the Islamic ruling on the custom of not allowing a new bride to cook for 8-10 days?",
+      "q_ur": "نئی دلہن کو آٹھ دس دن تک گھر کا کھانا نہ پکانے دینے کی رسم کی شرعی حیثیت کیا ہے؟",
+      "q_ar": "ما الحكم الشرعي لعادة منع العروس الجديدة من الطبخ لعدة أيام بعد الزواج؟",
+      "q_rom": "Nayi dulhan ko 8-10 din tak ghar ka khana na pakane dene ki rasm kaisi hai?",
+      "tags": [
+        "marriage",
+        "customs",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 550,
+      "q_en": "What should one do after seeing a bad dream, and is giving charity (Sadaqah) required?",
+      "q_ur": "برا خواب دیکھنے کے بعد کیا کرنا چاہیے اور کیا صدقہ دینا ضروری ہے؟",
+      "q_ar": "ماذا يفعل من رأى رؤيا سيئة وهل يجب التصدق بعدها؟",
+      "q_rom": "Bura khwab dekhne ke baad kya karna chahiye aur kya sadqah dena zaroori hai?",
+      "tags": [
+        "dreams",
+        "sunnah",
+        "sadaqah"
+      ]
+    },
+    {
+      "t": 580,
+      "q_en": "Does performing Umrah in Ramadan equal the reward of Hajj, and does it fulfill Fard Hajj?",
+      "q_ur": "کیا رمضان میں عمرہ کرنے سے حج کے برابر ثواب ملتا ہے اور کیا اس سے فرض حج ساقط ہو جاتا ہے؟",
+      "q_ar": "هل العمرة في رمضان تعدل حجة في الأجر وهل تسقط فريضة الحج؟",
+      "q_rom": "Kya ramazan mein umrah karne se hajj ke barabar sawab milta hai aur kya farz hajj ada ho jata hai?",
+      "tags": [
+        "umrah",
+        "ramadan",
+        "hajj"
+      ]
+    },
+    {
+      "t": 651,
+      "q_en": "Do angels of mercy refrain from entering a home that has small photos on oil bottles or table sheets?",
+      "q_ur": "اگر گھر میں تیل کی بوتل یا میز پوش پر چھوٹی تصویریں ہوں تو کیا رحمت کے فرشتے نہیں آتے؟",
+      "q_ar": "هل تمنع الصور الصغيرة المطبوعة على العلب أو المفارش دخول ملائكة الرحمة للبيت؟",
+      "q_rom": "Agar ghar mein tail ki bottle ya table paper par chhoti tasweeren hon to kya rehmat ke farishte nahi aate?",
+      "tags": [
+        "pictures",
+        "angels",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 700,
+      "q_en": "Should Bismillah be recited aloud at least once at the beginning of a Surah during Taraweeh?",
+      "q_ur": "کیا تراویح میں کم از کم ایک سورت کے شروع میں بسم اللہ بلند آواز سے پڑھنی چاہیے؟",
+      "q_ar": "هل ينبغي الجهر بالبسملة مرة واحدة على الأقل في صلاة التراويح؟",
+      "q_rom": "Kya taraweeh mein kam az kam ek surah ke shuru mein Bismillah awaz se parhni chahiye?",
+      "tags": [
+        "taraweeh",
+        "bismillah",
+        "hanafi"
+      ]
+    },
+    {
+      "t": 730,
+      "q_en": "Is praying Surah Taraweeh on the first night of Ramadan and starting the Juz/Parah from the second night permissible?",
+      "q_ur": "رمضان کی پہلی رات میں سورہ تراویح پڑھ کر اگلی رات سے پارہ شروع کرنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم صلاة التراويح بقصار السور في الليلة الأولى من رمضان والبدء بالختمة من الليلة الثانية؟",
+      "q_rom": "Ramazan ki pehli raat surah taraweeh parh kar agli raat se parah shuru karna kaisa hai?",
+      "tags": [
+        "taraweeh",
+        "ramadan",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 792,
+      "q_en": "Can people follow Taraweeh congregation in a third house when the middle house between them has no rows of worshippers?",
+      "q_ur": "اگر دو گھروں کے درمیان ایک خالی مکان حائل ہو تو کیا تیسرے گھر میں تراویح کی اقتدا درست ہوگی؟",
+      "q_ar": "هل يصح الاقتداء في التراويح من منزل ثالث إذا كان بينه وبين منزل الإمام منزل خالٍ من الصفوف؟",
+      "q_rom": "Agar do gharon ke darmiyan ek khali makan ho to kya teesre ghar mein taraweeh ki iqtida durust hogi?",
+      "tags": [
+        "taraweeh",
+        "jamaat",
+        "saff"
+      ]
+    },
+    {
+      "t": 850,
+      "q_en": "If an Imam forgets Dua Qunoot in Witr and goes into Ruku, what is the ruling on followers who did or did not perform Ruku?",
+      "q_ur": "وتر میں امام دعائے قنوت بھول کر رکوع میں چلا جائے تو جن مقتدیوں نے رکوع کیا یا نہیں کیا ان کی نماز کا کیا حکم ہے؟",
+      "q_ar": "إذا نسي الإمام دعاء القنوت في الوتر وركع فما حكم صلاة المقتدين الذين ركعوا والذين لم يركعوا؟",
+      "q_rom": "Witr mein imam dua-e-qunoot bhool kar ruku mein chala jaye to muqtadiyon ki namaz ka kya hukm hai?",
+      "tags": [
+        "witr",
+        "qunoot",
+        "namaz"
+      ]
+    },
+    {
+      "t": 910,
+      "q_en": "Can adults pray Taraweeh behind a 14-year-old boy?",
+      "q_ur": "کیا بالغ افراد چودہ سالہ لڑکے کے پیچھے نمازِ تراویح پڑھ سکتے ہیں؟",
+      "q_ar": "هل يجوز للبالغين صلاة التراويح خلف غلام عمره أربع عشرة سنة؟",
+      "q_rom": "Kya baligh afrad 14 saala larke ke peeche namaz-e-taraweeh parh sakte hain?",
+      "tags": [
+        "taraweeh",
+        "imamat",
+        "buloogh"
+      ]
+    },
+    {
+      "t": 942,
+      "q_en": "If someone accidentally recites Surah Al-Fatihah again after rising from Sajdah Tilawat in Taraweeh, is the prayer valid?",
+      "q_ur": "تراویح میں سجدۂ تلاوت سے اٹھ کر بھولے سے دوبارہ سورۂ فاتحہ پڑھنے سے نماز پر کیا اثر پڑے گا؟",
+      "q_ar": "ما حكم من قرأ الفاتحة مرة أخرى بعد القيام من سجود التلاوة في التراويح؟",
+      "q_rom": "Taraweeh mein sajdah tilawat se uth kar dobara Surah Fatihah parh di to namaz ka kya hukm hai?",
+      "tags": [
+        "taraweeh",
+        "sajdah-tilawat",
+        "namaz"
+      ]
+    },
+    {
+      "t": 972,
+      "q_en": "How should one make the intention (Niyyah) for 20-rakat Taraweeh when two or more Imams lead?",
+      "q_ur": "بیس رکعت تراویح میں اگر دو یا زیادہ امام نماز پڑھائیں تو مقتدی نیت کیسے کرے؟",
+      "q_ar": "كيف ينوي المقتدي في صلاة التراويح إذا تناوب على الإمامة إمامان أو أكثر؟",
+      "q_rom": "20 rakat taraweeh mein agar do ya zyada imam parhayen to muqtadi niyyat kaise kare?",
+      "tags": [
+        "taraweeh",
+        "niyyah",
+        "imam"
+      ]
+    },
+    {
+      "t": 1024,
+      "q_en": "Can someone follow the mosque's Taraweeh congregation from the roof of an adjacent house?",
+      "q_ur": "کیا مسجد کے ساتھ متصل مکان کی چھت پر کھڑے ہو کر مسجد کی تراویح کی اقتدا کی جا سکتی ہے؟",
+      "q_ar": "هل يجوز الاقتداء بإمام المسجد في التراويح من سطح منزل مجاور للمسجد؟",
+      "q_rom": "Kya masjid ke sath makan ki chhat par khare ho kar masjid ki taraweeh ki iqtida kar sakte hain?",
+      "tags": [
+        "taraweeh",
+        "jamaat",
+        "masjid"
+      ]
+    },
+    {
+      "t": 1050,
+      "q_en": "How much is the Fidyah for one missed fast, and can a madrasa use Fidyah money for teachers' salaries?",
+      "q_ur": "ایک روزے کا فدیہ کتنا ہے اور کیا مدرسہ فدیہ کی رقم اساتذہ کی تنخواہوں میں استعمال کر سکتا ہے؟",
+      "q_ar": "كم مقدار فدية اليوم الواحد من الصيام وهل يجوز للمدرسة صرفها في رواتب المعلمين؟",
+      "q_rom": "Ek roze ka fidyah kitna hai aur kya madrasa fidyah ki raqam asatiza ki tankhwah mein de sakta hai?",
+      "tags": [
+        "fidyah",
+        "roza",
+        "tamleek"
+      ]
+    },
+    {
+      "t": 1092,
+      "q_en": "If a dentist forbids spitting after tooth extraction while fasting, what should a fasting person do to avoid swallowing blood?",
+      "q_ur": "روزے کی حالت میں داڑھ نکلوانے کے بعد ڈاکٹر تھوکنے سے منع کرے تو خون حلق میں جانے سے کیسے بچیں؟",
+      "q_ar": "ماذا يفعل الصائم إذا خلع ضرسه ونهاه الطبيب عن البصق خشية استمرار النزيف؟",
+      "q_rom": "Roze mein daarh nikalwane ke baad doctor thookne se mana kare to khoon halq mein jane se kaise bachein?",
+      "tags": [
+        "roza",
+        "dental",
+        "blood"
+      ]
+    },
+    {
+      "t": 1142,
+      "q_en": "Does applying perfume (Itr) break the fast?",
+      "q_ur": "کیا روزے کی حالت میں عطر لگانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل وضع العطر يفطر الصائم؟",
+      "q_rom": "Kya roze ki halat mein itr lagane se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "perfume",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1150,
+      "q_en": "If water goes down a fasting person's throat during Ghusl because someone poured water on their face, does it break the fast?",
+      "q_ur": "روزے میں غسل کے دوران کسی کے منہ پر پانی ڈالنے سے پانی حلق میں چلا جائے تو کیا قضا ہوگی یا کفارہ؟",
+      "q_ar": "إذا دخل الماء جوف الصائم أثناء الغسل بسبب صب شخص الماء على وجهه فهل عليه القضاء أم الكفارة؟",
+      "q_rom": "Roze mein ghusl ke dauran kisi ke pani dalne se pani halq mein chala jaye to qaza hogi ya kaffarah?",
+      "tags": [
+        "roza",
+        "ghusl",
+        "qaza"
+      ]
+    },
+    {
+      "t": 1170,
+      "q_en": "Does dust or smoke unintentionally entering the nose or mouth while walking past sweeping break the fast?",
+      "q_ur": "راستے میں جھاڑو کی دھول یا دھواں غیر اختیاری طور پر ناک یا منہ میں جانے سے کیا روزہ ٹوٹتا ہے؟",
+      "q_ar": "هل يفسد الصوم بدخول الغبار أو الدخان إلى الحلق بغير قصد أثناء المشي؟",
+      "q_rom": "Raste mein jharu ki dhool ya dhuwan ghair ikhtiyari taur par munh mein jane se kya roza tootta hai?",
+      "tags": [
+        "roza",
+        "ramadan",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1200,
+      "q_en": "Does smelling the aroma of food break the fast?",
+      "q_ur": "کیا روزے کی حالت میں کھانے کی خوشبو سونگھنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل شم رائحة الطعام يفطر الصائم؟",
+      "q_rom": "Kya roze ki halat mein khane ki khushboo soonghne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "food",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1212,
+      "q_en": "Does stove smoke unintentionally entering the nose or mouth while cooking Iftar break the fast?",
+      "q_ur": "افطاری بناتے وقت چولہے کا دھواں ناک یا منہ میں جانے سے کیا روزے پر اثر پڑتا ہے؟",
+      "q_ar": "هل يؤثر دخول دخان المطبخ في الأنف أو الفم أثناء الطبخ على صحة الصيام؟",
+      "q_rom": "Iftari banate waqt chulhe ka dhuwan naak ya munh mein jane se kya roze par asar parta hai?",
+      "tags": [
+        "roza",
+        "cooking",
+        "women"
+      ]
+    },
+    {
+      "t": 1226,
+      "q_en": "Is eating Suhoor proven as a Sunnah of the Prophet (PBUH)?",
+      "q_ur": "کیا سحری کھانا نبی اکرم صلی اللہ علیہ وسلم سے سنت ثابت ہے؟",
+      "q_ar": "هل تناول السحور سنة ثابتة عن النبي صلى الله عليه وسلم؟",
+      "q_rom": "Kya sehri khana Nabi Akram SAW se sunnat sabit hai?",
+      "tags": [
+        "roza",
+        "suhoor",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 1248,
+      "q_en": "Does swallowing leftover moisture in the mouth after rinsing during Wudu break the fast?",
+      "q_ur": "روزے میں کلی کر کے تھوکنے کے بعد منہ میں باقی رہ جانے والی تری نگلنے سے کیا روزہ ٹوٹتا ہے؟",
+      "q_ar": "هل يفسد الصوم بابتلاع البلل المتبقي في الفم بعد المضمضة في الوضوء؟",
+      "q_rom": "Roze mein kulli kar ke thookne ke baad munh mein baqi tari nigalne se kya roza tootta hai?",
+      "tags": [
+        "roza",
+        "wuzu",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1270,
+      "q_en": "Does using nasal drops or medicine for a nasal condition break the fast?",
+      "q_ur": "کیا روزے کی حالت میں ناک کی بیماری کے لیے ناک میں دوائی ڈالنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل تفطر قطرة الأنف المستخدمة لعلاج مرض في الأنف أثناء الصيام؟",
+      "q_rom": "Kya roze ki halat mein naak ki bemari ke liye naak mein dawai dalne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medicine",
+        "nasal-drops"
+      ]
+    },
+    {
+      "t": 1306,
+      "q_en": "If savings grew from Rs. 35-40k last Ramadan to Rs. 200k this Ramadan, is Zakat due on the full Rs. 200k?",
+      "q_ur": "اگر گزشتہ رمضان میں 35-40 ہزار تھے اور اب بڑھ کر دو لاکھ ہو گئے تو زکوٰۃ کتنی رقم پر واجب ہوگی؟",
+      "q_ar": "إذا زاد المال المدخر خلال العام من أربعين ألفاً إلى مائتي ألف فهل تجب الزكاة على المبلغ كله؟",
+      "q_rom": "Agar pichle ramazan mein 35-40 hazar the aur ab 2 lakh ho gaye to zakat kitni raqam par wajib hogi?",
+      "tags": [
+        "zakat",
+        "hawl",
+        "savings"
+      ]
+    },
+    {
+      "t": 1346,
+      "q_en": "Can Zakat money be used to pay unpaid municipal property taxes on a mosque building?",
+      "q_ur": "کیا مسجد کی عمارت کا میونسپلٹی ٹیکس ادا کرنے کے لیے زکوٰۃ کی رقم استعمال کی جا سکتی ہے؟",
+      "q_ar": "هل يجوز دفع ضرائب البلدية المستحقة على مبنى المسجد من مال الزكاة؟",
+      "q_rom": "Kya masjid ki imarat ka municipality tax ada karne ke liye zakat ki raqam de sakte hain?",
+      "tags": [
+        "zakat",
+        "masjid",
+        "tax"
+      ]
+    },
+    {
+      "t": 1378,
+      "q_en": "Should Zakat be calculated on a single fixed date in Ramadan or across the whole month?",
+      "q_ur": "رمضان میں زکوٰۃ کا حساب کسی ایک متعین تاریخ کو لگایا جائے یا پورے مہینے کی آمدنی پر؟",
+      "q_ar": "هل تُحسب الزكاة في تاريخ محدد واحد من رمضان أم على دخل الشهر كله؟",
+      "q_rom": "Ramazan mein zakat ka hisab kisi ek tareekh ko lagaya jaye ya poore mahine ke paison ka?",
+      "tags": [
+        "zakat",
+        "calculation",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1410,
+      "q_en": "Is Zakat due on Hajj installments already deposited with the Hajj Committee?",
+      "q_ur": "کیا حج کمیٹی میں جمع کرائی گئی حج کی قسطوں پر زکوٰۃ فرض ہوتی ہے؟",
+      "q_ar": "هل تجب الزكاة في أقساط الحج المودعة لدى لجنة الحج؟",
+      "q_rom": "Kya Hajj committee mein jama karayi gayi qiston par zakat farz hoti hai?",
+      "tags": [
+        "zakat",
+        "hajj",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1438,
+      "q_en": "Is Zakat on income from selling mango orchards 10% (Ushr) or 2.5%?",
+      "q_ur": "آم کے باغات فروخت کرنے سے حاصل ہونے والی آمدنی پر دس فیصد عشر ہوگا یا ڈھائی فیصد زکوٰۃ؟",
+      "q_ar": "هل تجب في عوائد بيع ثمار بساتين المانجو العشر (10%) أم الزكاة (2.5%)؟",
+      "q_rom": "Aam ke baghaat farokht karne ki amdani par 10 feesad ushr hoga ya 2.5 feesad zakat?",
+      "tags": [
+        "zakat",
+        "ushr",
+        "agriculture"
+      ]
+    },
+    {
+      "t": 1470,
+      "q_en": "If someone rents out agricultural farmland, is Zakat due on the rental income or the produce?",
+      "q_ur": "اگر کوئی اپنے کھیت کرائے پر دے تو زکوٰۃ کرائے کی آمدنی پر نکالے گا یا پیداوار پر؟",
+      "q_ar": "إذا أجر شخص أرضه الزراعية فهل يزكي عائد الإيجار أم المحصول؟",
+      "q_rom": "Agar koi apne khet kiraye par de to zakat kiraye ki amdani par nikalega ya paidawar par?",
+      "tags": [
+        "zakat",
+        "agriculture",
+        "rent"
+      ]
+    },
+    {
+      "t": 1490,
+      "q_en": "What is the exact current Nisab of Zakat in grams for gold and silver?",
+      "q_ur": "موجودہ گرام کے حساب سے سونے اور چاندی کا نصابِ زکوٰۃ کتنا بنتا ہے؟",
+      "q_ar": "ما هو مقدار نصاب الزكاة للذهب والفضة بالغرامات؟",
+      "q_rom": "Maujooda gram ke hisab se sone aur chandi ka nisab-e-zakat kitna banta hai?",
+      "tags": [
+        "zakat",
+        "nisab",
+        "gold"
+      ]
+    },
+    {
+      "t": 1562,
+      "q_en": "Can a creditor give Zakat to a Zakat-eligible debtor and then ask the debtor to repay the debt?",
+      "q_ur": "کیا قرض خواہ مستحق مقروض کو زکوٰۃ دے کر پھر اس سے اپنا قرض وصول کر سکتا ہے؟",
+      "q_ar": "هل يجوز للدائن إعطاء الزكاة للمدين المستحق ثم مطالبته بسداد دينه منها؟",
+      "q_rom": "Kya qarz khwah mustahiq maqrooz ko zakat de kar phir us se apna qarz wasool kar sakta hai?",
+      "tags": [
+        "zakat",
+        "debt",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1588,
+      "q_en": "Can a mother donate her minor children's Eidi money to a madrasa?",
+      "q_ur": "کیا ماں اپنے نابالغ بچوں کو ملنے والی عیدی کی رقم مدرسے میں دے سکتی ہے؟",
+      "q_ar": "هل يجوز للأم التبرع بمال العيدية الخاص بأطفالها القصر لمدرسة دينية؟",
+      "q_rom": "Kya maa apne nabaligh bachon ko milne wali eidi ki raqam madrasa mein de sakti hai?",
+      "tags": [
+        "children",
+        "property",
+        "sadaqah"
+      ]
+    },
+    {
+      "t": 1620,
+      "q_en": "Is performing Umrah better or going out in Tablighi Jamaat better?",
+      "q_ur": "کیا عمرہ کرنا زیادہ بہتر ہے یا تبلیغی جماعت میں جانا؟",
+      "q_ar": "أيهما أفضل أداء العمرة أم الخروج في جماعة التبليغ؟",
+      "q_rom": "Kya umrah karna zyada behtar hai ya tablighi jamaat mein jana?",
+      "tags": [
+        "umrah",
+        "tabligh",
+        "ibadah"
+      ]
+    },
+    {
+      "t": 1636,
+      "q_en": "Is sitting in I'tikaf or going out in Tablighi Jamaat without parents' permission permissible?",
+      "q_ur": "کیا والدین کی اجازت کے بغیر اعتکاف میں بیٹھنا یا جماعت میں جانا درست ہے؟",
+      "q_ar": "هل يجوز الاعتكاف أو الخروج للدعوة بدون إذن الوالدين؟",
+      "q_rom": "Kya walidain ki ijazat ke baghair itikaf mein baithna ya jamaat mein jana durust hai?",
+      "tags": [
+        "itikaf",
+        "parents",
+        "tabligh"
+      ]
+    },
+    {
+      "t": 1710,
+      "q_en": "What is the current amount of Sadaqatul Fitr (Fitrana) and Fidyah?",
+      "q_ur": "صدقۂ فطر اور فدیہ کی موجودہ مقدار اور رقم کیا ہے؟",
+      "q_ar": "ما هو مقدار وقيمة زكاة الفطر والفدية الحالية؟",
+      "q_rom": "Sadaqatul fitr (fitrana) aur fidyah ki maujooda miqdar aur raqam kya hai?",
+      "tags": [
+        "fitrana",
+        "fidyah",
+        "ramadan"
+      ]
+    }
+  ]
+}

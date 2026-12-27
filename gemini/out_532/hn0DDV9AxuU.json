@@ -1,0 +1,127 @@
+{
+  "video_id": "hn0DDV9AxuU",
+  "url": "https://www.youtube.com/watch?v=hn0DDV9AxuU",
+  "duration_sec": 10854,
+  "chapters": [
+    {
+      "t": 1735,
+      "q_en": "Islamic ruling on abortion (pro-choice vs pro-life): when is abortion permissible or haram?",
+      "q_ur": "اسقاط حمل (ابارشن) کا شرعی حکم: کن حالات میں جائز اور کن میں حرام ہے؟",
+      "q_ar": "حكم الإجهاض في الإسلام: متى يكون جائزاً ومتى يكون محرماً؟",
+      "q_rom": "Isqat-e-hamal (abortion) ka sharai hukm: kin halat mein jaiz aur kin mein haram hai?",
+      "tags": [
+        "abortion",
+        "fiqh",
+        "family"
+      ]
+    },
+    {
+      "t": 2060,
+      "q_en": "Does a practicing Muslim who commits suicide remain in Hell forever?",
+      "q_ur": "کیا نیک اور نمازی مسلمان اگر خودکشی کر لے تو ہمیشہ جہنم میں رہے گا؟",
+      "q_ar": "هل يخلد المسلم الملتزم في النار إذا انتحر؟",
+      "q_rom": "Kya nek aur namazi musalman agar khudkushi kar le to hamesha jahannam mein rahega?",
+      "tags": [
+        "suicide",
+        "aqeedah",
+        "hadith"
+      ]
+    },
+    {
+      "t": 2660,
+      "q_en": "Can Allah's word be altered, and why were previous scriptures changed while the Quran is preserved?",
+      "q_ur": "کیا اللہ کا کلام بدلا جا سکتا ہے اور سابقہ کتب میں تحریف کے مقابلے میں قرآن کیسے محفوظ ہے؟",
+      "q_ar": "هل يمكن تبديل كلام الله، وكيف حُفظ القرآن بينما حُرّفت الكتب السابقة؟",
+      "q_rom": "Kya Allah ka kalam badla ja sakta hai aur sabiqa kutub ke muqable mein Quran kaise mehfooz hai?",
+      "tags": [
+        "quran",
+        "preservation",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 3190,
+      "q_en": "Tafsir of 'La tabdila li-kalimatillah' and Quranic verses on Tahrif (Surah Aal-e-Imran 3:78, Al-Ma'idah 5:13, Al-A'raf 7:162)",
+      "q_ur": "لا تبدیل لکلمات اللہ کی تفسیر اور قرآن میں تحریف کی آیات (آل عمران 78، المائدہ 13، الاعراف 162)",
+      "q_ar": "تفسير آية لا تبديل لكلمات الله وآيات التحريف في سورة آل عمران والمائدة والأعراف",
+      "q_rom": "La tabdila li-kalimatillah ki tafsir aur Quran mein tahrif ki ayat (3:78, 5:13, 7:162)",
+      "tags": [
+        "tafsir",
+        "quran",
+        "tahrif"
+      ]
+    },
+    {
+      "t": 4755,
+      "q_en": "Explanation of Sahih Bukhari 310/311 regarding a wife of the Prophet (PBUH) in I'tikaf during Istihadah with a basin",
+      "q_ur": "صحیح بخاری 310/311 کی وضاحت: حالت استحاضہ میں اعتکاف، نماز اور علاج کے لیے طشت کا استعمال",
+      "q_ar": "شرح حديث صحيح البخاري 310/311 حول اعتكاف المستحاضة واستعمال الطست للعلاج",
+      "q_rom": "Sahih Bukhari 310/311 ki wazahat: halat-e-istihadah mein itikaf, namaz aur tasht ka istemal",
+      "tags": [
+        "hadith",
+        "istihadah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 5450,
+      "q_en": "Does religion and religious morality hinder scientific advancement?",
+      "q_ur": "کیا مذہب اور دینی اخلاقیات سائنسی ترقی کی راہ میں رکاوٹ ہیں؟",
+      "q_ar": "هل يعيق الدين والأخلاق الدينية التقدم العلمي؟",
+      "q_rom": "Kya mazhab aur deeni akhlaqiyat scientific taraqqi ki rah mein rukawat hain?",
+      "tags": [
+        "science",
+        "morality",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 6895,
+      "q_en": "Explanation of Sahih Bukhari 312 (Kitab al-Hayd) on cleaning menstrual blood from a dedicated garment",
+      "q_ur": "صحیح بخاری 312 (کتاب الحیض) کی وضاحت: حیض کے مخصوص کپڑے سے خون کا دھبہ صاف کرنے کا طریقہ",
+      "q_ar": "شرح حديث صحيح البخاري 312 في كتاب الحيض حول تنظيف أثر دم الحيض من الثوب",
+      "q_rom": "Sahih Bukhari 312 (Kitab al-Hayd) ki wazahat: haiz ke makhsoos kapre se khoon ka dhabba saaf karne ka tariqa",
+      "tags": [
+        "hadith",
+        "taharah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 8015,
+      "q_en": "What is the purpose of creation in Islam, and is the human soul created or pre-eternal?",
+      "q_ur": "اسلام میں تخلیق کا مقصد کیا ہے اور کیا انسانی روح مخلوق ہے یا ازلی؟",
+      "q_ar": "ما الغاية من الخلق في الإسلام، وهل الروح الإنسانية مخلوقة أم أزلية؟",
+      "q_rom": "Islam mein takhleeq ka maqsad kya hai aur kya insani rooh makhlooq hai ya azali?",
+      "tags": [
+        "creation",
+        "soul",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 9130,
+      "q_en": "Logical refutation of polytheism (multiple gods) vs Islamic monotheism (Tawheed)",
+      "q_ur": "تعدد الہ (شرک) کا عقلی رد اور اسلامی توحید کے دلائل",
+      "q_ar": "الرد العقلي على تعدد الآلهة وإثبات التوحيد في الإسلام",
+      "q_rom": "Taaddud-e-ilah (multiple gods) ka aqli radd aur Islami tawheed ke dalail",
+      "tags": [
+        "tawheed",
+        "shirk",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 9875,
+      "q_en": "Evidence of textual alteration in the Gospels (John 3:16) and the Islamic belief about Prophet Isa (AS)",
+      "q_ur": "اناجیل میں تحریف کے شواہد (یوحنا 3:16) اور حضرت عیسیٰ علیہ السلام کے بارے میں اسلامی عقیدہ",
+      "q_ar": "أدلة التحريف في الأناجيل (يوحنا 3:16) والعقيدة الإسلامية في عيسى عليه السلام",
+      "q_rom": "Anajeel mein tahrif ke shawahid (John 3:16) aur Hazrat Isa AS ke bare mein Islami aqeedah",
+      "tags": [
+        "christianity",
+        "bible",
+        "aqeedah"
+      ]
+    }
+  ]
+}

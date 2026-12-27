@@ -1,0 +1,384 @@
+{
+  "video_id": "FRjCfvZfQA0",
+  "url": "https://www.youtube.com/watch?v=FRjCfvZfQA0",
+  "duration_sec": 1541,
+  "chapters": [
+    {
+      "t": 28,
+      "q_en": "Is the authentic dua before eating 'Bismillahi wa ala barakatillah' or 'Bismillahi wa barakatillah'?",
+      "q_ur": "کھانا کھانے سے پہلے کی مسنون دعا 'بسم اللہ وعلی برکۃ اللہ' ہے یا 'بسم اللہ وبرکۃ اللہ'؟",
+      "q_ar": "هل الدعاء الصحيح قبل الطعام بسم الله وعلى بركة الله أم بسم الله وبركة الله؟",
+      "q_rom": "Khana khane se pehle ki dua Bismillahi wa ala barakatillah hai ya wa barakatillah?",
+      "tags": [
+        "dua",
+        "hadith"
+      ]
+    },
+    {
+      "t": 114,
+      "q_en": "Is the narration that 4,000 angels say Ameen to the dua after completing the Quran authentic?",
+      "q_ur": "کیا ختمِ قرآن کے بعد دعا پر چار ہزار فرشتوں کے آمین کہنے والی روایت صحیح ہے؟",
+      "q_ar": "هل تصح الرواية أن أربعة آلاف ملك يؤمنون على الدعاء بعد ختم القرآن؟",
+      "q_rom": "Kya khatm-e-Quran ke baad dua par 4000 farishton ke Ameen kehne wali riwayat sahi hai?",
+      "tags": [
+        "hadith",
+        "quran"
+      ]
+    },
+    {
+      "t": 164,
+      "q_en": "Were all other Prophets besides Prophet Muhammad (PBUH) also unlettered (Ummi)?",
+      "q_ur": "کیا نبی کریمﷺ کے علاوہ دیگر تمام انبیا علیہم السلام بھی امی تھے؟",
+      "q_ar": "هل كان سائر الأنبياء عليهم السلام أميين مثل النبي محمد صلى الله عليه وسلم؟",
+      "q_rom": "Kya Nabi SAW ke ilawa deegar tamam anbiya AS bhi ummi the?",
+      "tags": [
+        "aqeedah",
+        "history"
+      ]
+    },
+    {
+      "t": 254,
+      "q_en": "Does prompting the Imam in Taraweeh by looking at the Quran on a mobile phone invalidate Salah?",
+      "q_ur": "تراویح میں نماز کی حالت میں موبائل سے قرآن دیکھ کر امام کو لقمہ دینے کا کیا حکم ہے؟",
+      "q_ar": "هل يبطل الصلاة فتح المصحف من الجوال أثناء التراويح لتصحيح قراءة الإمام؟",
+      "q_rom": "Taraweeh mein mobile se Quran dekh kar imam ko luqmah dene se kya namaz fasid ho jati hai?",
+      "tags": [
+        "namaz",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 311,
+      "q_en": "Can an Imam with a severe excuse lead Taraweeh prayer while seated?",
+      "q_ur": "کیا امام شدید عذر کی وجہ سے بیٹھ کر تراویح کی امامت کرا سکتا ہے؟",
+      "q_ar": "هل يجوز للإمام المعذور أن يؤم الناس في صلاة التراويح جالساً؟",
+      "q_rom": "Kya imam shadeed uzr ki wajah se baith kar taraweeh parha sakta hai?",
+      "tags": [
+        "namaz",
+        "imamat"
+      ]
+    },
+    {
+      "t": 354,
+      "q_en": "Is holding a second separate Taraweeh congregation on another floor of the same mosque permissible?",
+      "q_ur": "ایک ہی مسجد کی دوسری منزل پر الگ وقت میں دوسری تراویح کی جماعت قائم کرنا کیسا ہے؟",
+      "q_ar": "ما حكم إقامة جماعة ثانية لصلاة التراويح في طابق آخر من نفس المسجد؟",
+      "q_rom": "Aik hi masjid ki doosri manzil par alag taraweeh ki jamaat qaim karna kaisa hai?",
+      "tags": [
+        "namaz",
+        "masjid"
+      ]
+    },
+    {
+      "t": 390,
+      "q_en": "If one's Wudu breaks during Sajdah in Taraweeh after hearing the recitation, must they listen to it again?",
+      "q_ur": "اگر تراویح کے سجدے میں وضو ٹوٹ جائے تو کیا ان دو رکعتوں میں سنا ہوا قرآن دوبارہ سننا پڑے گا؟",
+      "q_ar": "إذا انتقض الوضوء في السجود أثناء التراويح فهل يلزم إعادة سماع القرآن المقروء فيهما؟",
+      "q_rom": "Agar taraweeh ke sajde mein wudu toot jaye to kya suna hua Quran dobara sunna parega?",
+      "tags": [
+        "namaz",
+        "wudu"
+      ]
+    },
+    {
+      "t": 444,
+      "q_en": "Outside Ramadan, is it better to pray Witr right after Isha or after Tahajjud at home?",
+      "q_ur": "غیر رمضان میں وتر عشاء کے فوراً بعد پڑھنا افضل ہے یا تہجد کے بعد گھر میں؟",
+      "q_ar": "هل الأفضل في غير رمضان صلاة الوتر بعد العشاء مباشرة أم بعد التهجد في البيت؟",
+      "q_rom": "Ghair Ramadan mein Witr Isha ke baad parhna afzal hai ya tahajjud ke baad ghar mein?",
+      "tags": [
+        "namaz",
+        "witr"
+      ]
+    },
+    {
+      "t": 492,
+      "q_en": "If a son leads his parents in Salah at home, how should the father and mother stand?",
+      "q_ur": "اگر بیٹا گھر میں والدین کو نماز پڑھائے تو والد اور والدہ کس ترتیب سے کھڑے ہوں؟",
+      "q_ar": "إذا أمّ الابن والديه في المنزل فكيف يقف الأب والأم خلفه؟",
+      "q_rom": "Agar beta ghar mein walidain ko namaz parhaye to walid aur walidah kaise khare hon?",
+      "tags": [
+        "namaz",
+        "imamat"
+      ]
+    },
+    {
+      "t": 524,
+      "q_en": "If an Imam sits after the 3rd rakat of a 4-rakat prayer by mistake and then finishes, is Sajdah Sahw required?",
+      "q_ur": "اگر امام چار رکعت نماز میں تیسری رکعت کے بعد بھول کر بیٹھ جائے اور پھر کھڑا ہو کر مکمل کرے تو کیا حکم ہے؟",
+      "q_ar": "إذا جلس الإمام سهواً بعد الركعة الثالثة في صلاة رباعية ثم قام وأكمل فهل يلزم سجود السهو؟",
+      "q_rom": "Agar imam char rakat namaz mein teesri rakat ke baad bhool kar baith jaye to kya sajdah sahw wajib hai?",
+      "tags": [
+        "namaz",
+        "sajdah-sahw"
+      ]
+    },
+    {
+      "t": 571,
+      "q_en": "Should hands be left at the sides or folded when reciting Qunoot-e-Nazilah after Ruku?",
+      "q_ur": "قنوتِ نازلہ دوسری رکعت میں رکوع کے بعد ہاتھ چھوڑ کر پڑھی جائے گی یا ہاتھ باندھ کر؟",
+      "q_ar": "هل تُرسل اليدان أم تُضمان عند قراءة قنوت النازلة بعد الركوع؟",
+      "q_rom": "Qunoot-e-Nazilah doosri rakat mein ruku ke baad hath chor kar parhi jayegi ya bandh kar?",
+      "tags": [
+        "namaz",
+        "dua"
+      ]
+    },
+    {
+      "t": 584,
+      "q_en": "Does misreciting 'la yarjuna hisaba' as 'la yarjuna illa hisaba' invalidate Salah?",
+      "q_ur": "نماز میں 'لا یرجون حسابا' کی جگہ 'لا یرجون الا حسابا' پڑھنے سے کیا نماز فاسد ہو جائے گی؟",
+      "q_ar": "هل تبطل الصلاة بقراءة 'لا يرجون إلا حساباً' بدلاً من 'لا يرجون حساباً'؟",
+      "q_rom": "Namaz mein la yarjuna hisaba ki jagah la yarjuna illa hisaba parhne se kya namaz fasid ho jayegi?",
+      "tags": [
+        "namaz",
+        "quran"
+      ]
+    },
+    {
+      "t": 608,
+      "q_en": "Is reciting the dua 'Marhaban bil-qa'ilina adla...' after Adhan proven from Hadith?",
+      "q_ur": "کیا اذان کے وقت 'مرحبا بالقائلین عدلا' والی دعا حدیث سے ثابت ہے؟",
+      "q_ar": "هل دعاء 'مرحباً بالقائلين عدلاً' عند الأذان ثابت في الحديث؟",
+      "q_rom": "Kya azan ke waqt Marhaban bil-qailina adla wali dua hadith se sabit hai?",
+      "tags": [
+        "hadith",
+        "dua"
+      ]
+    },
+    {
+      "t": 658,
+      "q_en": "Is reciting Surah Al-Kafirun and Surah Al-Ikhlas in Thursday Maghrib Fard proven as Sunnah?",
+      "q_ur": "کیا جمعرات کی مغرب میں سورۃ الکافرون اور سورۃ الاخلاص پڑھنا سنت سے ثابت ہے؟",
+      "q_ar": "هل قراءة سورتي الكافرون والإخلاص في مغرب يوم الخميس سنة ثابتة؟",
+      "q_rom": "Kya Jumerat ki Maghrib mein Surah Kafirun aur Surah Ikhlas parhna sunnah se sabit hai?",
+      "tags": [
+        "namaz",
+        "hadith"
+      ]
+    },
+    {
+      "t": 712,
+      "q_en": "Is praying behind a Barelvi Imam valid?",
+      "q_ur": "کیا بریلوی امام کے پیچھے نماز ہو جاتی ہے؟",
+      "q_ar": "هل تصح الصلاة خلف إمام من البريلوية؟",
+      "q_rom": "Kya Barelvi imam ke peeche namaz ho jati hai?",
+      "tags": [
+        "namaz",
+        "imamat"
+      ]
+    },
+    {
+      "t": 734,
+      "q_en": "If a resident books a ticket to travel two days later, does he become a traveler immediately or upon departing?",
+      "q_ur": "اگر مقیم شخص دو دن بعد سفر کا ٹکٹ بک کروا لے تو کیا وہ سفر شروع ہونے سے پہلے مسافر بن جاتا ہے؟",
+      "q_ar": "هل يصبح المقيم مسافراً بمجرد حجز تذكرة السفر قبل يومين أم عند بدء السفر؟",
+      "q_rom": "Agar muqeem shakhs do din baad safar ka ticket book karwa le to kya woh foran musafir ban jata hai?",
+      "tags": [
+        "namaz",
+        "travel"
+      ]
+    },
+    {
+      "t": 764,
+      "q_en": "Is donating chairs to a mosque for disabled worshippers appropriate?",
+      "q_ur": "کیا ثواب کی نیت سے مسجد میں معذورین کے لیے کرسیاں رکھوانا درست ہے؟",
+      "q_ar": "هل وضع كراسي في المسجد للمعذورين بنية الصدقة أمر مناسب شرعاً؟",
+      "q_rom": "Kya sawab ki niyyat se masjid mein mazooreen ke liye kursiyan rakhwana durust hai?",
+      "tags": [
+        "masjid",
+        "namaz"
+      ]
+    },
+    {
+      "t": 806,
+      "q_en": "If someone mistakenly puts drops in their nose while fasting and tastes it in the mouth, does the fast break?",
+      "q_ur": "اگر روزے میں غلطی سے ناک میں دوا ڈال لی اور اس کا ذائقہ حلق میں آیا تو کیا روزہ ٹوٹ جائے گا؟",
+      "q_ar": "إذا وضع الصائم قطرة أنف خطأً ووصل طعمها إلى الحلق فهل يفسد صومه؟",
+      "q_rom": "Agar roze mein ghalti se naak mein dawa dal li aur zaiqa munh mein aya to kya roza toot jayega?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 834,
+      "q_en": "Does donating blood while fasting break the fast?",
+      "q_ur": "کیا روزے کی حالت میں خون دینے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل التبرع بالدم أثناء الصيام يفسد الصوم؟",
+      "q_rom": "Kya roze ki halat mein khoon dene se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 844,
+      "q_en": "Does receiving an IV glucose drip or injection for typhoid fever while fasting break the fast?",
+      "q_ur": "ٹائیفائیڈ بخار میں روزے کی حالت میں گلوکوز کی ڈرپ یا انجیکشن لگوانے سے کیا روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفسد الصوم بأخذ محلول الجلوكوز أو الحقن لعلاج حمى التيفوئيد؟",
+      "q_rom": "Typhoid bukhar mein roze ki halat mein glucose drip ya injection lagwane se kya roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 880,
+      "q_en": "Should the silver Nisab of Zakat (52.5 tolas) be calculated as 613 grams or 525 grams?",
+      "q_ur": "زکوٰۃ کے لیے چاندی کا نصاب 613 گرام شمار ہوگا یا نئے تولے کے حساب سے 525 گرام؟",
+      "q_ar": "هل نصاب الفضة للزكاة 613 غراماً أم 525 غراماً حسب التولة الحديثة؟",
+      "q_rom": "Zakat ke liye chandi ka nisab 613 gram shumar hoga ya 525 gram?",
+      "tags": [
+        "zakat",
+        "nisab"
+      ]
+    },
+    {
+      "t": 958,
+      "q_en": "Must calculated Zakat money be separated from one's bank account before distributing it gradually?",
+      "q_ur": "کیا زکوٰۃ کی رقم اصل مال سے الگ کیے بغیر اکاؤنٹ سے تھوڑی تھوڑی ادا کی جا سکتی ہے؟",
+      "q_ar": "هل يشترط فصل مبلغ الزكاة عن بقية المال في الحساب البنكي قبل توزيعها تدريجياً؟",
+      "q_rom": "Kya zakat ki raqam asal maal se alag kiye baghair account se thori thori ada ki ja sakti hai?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 991,
+      "q_en": "How are unpaid employee salaries treated in Zakat calculation for both employer and employee?",
+      "q_ur": "ملازمین کی غیر ادا شدہ تنخواہ مالک اور ملازم کی زکوٰۃ کے حساب میں کس طرح شمار ہوگی؟",
+      "q_ar": "كيف تُعامل الرواتب غير المدفوعة في حساب الزكاة لكل من صاحب العمل والموظف؟",
+      "q_rom": "Mulazimeen ki ghair ada shuda tankhwah malik aur mulazim ki zakat mein kaise shumar hogi?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 1054,
+      "q_en": "Can future monthly or annual living expenses be deducted when calculating Zakat?",
+      "q_ur": "کیا زکوٰۃ کا حساب لگاتے وقت آئندہ مہینے یا سال کے اخراجات منہا کیے جا سکتے ہیں؟",
+      "q_ar": "هل تُخصم نفقات المعيشة المستقبلية الشهرية أو السنوية عند حساب الزكاة؟",
+      "q_rom": "Kya zakat ka hisab lagate waqt ainda mahine ya saal ke ikhrajat minha kiye ja sakte hain?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 1110,
+      "q_en": "Is Zakat obligatory on raw plastic granules in a factory in addition to finished goods?",
+      "q_ur": "فیکٹری میں تیار شدہ مال کے علاوہ خام مال (پلاسٹک کے دانے) پر بھی زکوٰۃ واجب ہوگی؟",
+      "q_ar": "هل تجب الزكاة على المواد الخام كحبيبات البلاستيك في المصنع بالإضافة إلى المنتجات الجاهزة؟",
+      "q_rom": "Factory mein tayyar shuda maal ke ilawa kham maal (plastic dane) par bhi zakat wajib hogi?",
+      "tags": [
+        "zakat",
+        "business"
+      ]
+    },
+    {
+      "t": 1142,
+      "q_en": "If land was bought to construct and sell a building, is Zakat due on the land or only the construction?",
+      "q_ur": "اگر زمین پر عمارت بنا کر بیچنے کی نیت ہو تو کیا زمین پر بھی زکوٰۃ واجب ہوگی یا صرف تعمیر پر؟",
+      "q_ar": "إذا اشتريت أرض لبناء مبنى وبيعه فهل تجب الزكاة على الأرض أم على البناء فقط؟",
+      "q_rom": "Agar zameen par imarat bana kar bechne ki niyyat ho to kya zameen par zakat wajib hogi?",
+      "tags": [
+        "zakat",
+        "business"
+      ]
+    },
+    {
+      "t": 1174,
+      "q_en": "Can Zakat be given to needy paternal or maternal cousins?",
+      "q_ur": "کیا ضرورت مند چچا زاد، خالہ زاد یا پھوپھی زاد بہن بھائیوں کو زکوٰۃ دی جا سکتی ہے؟",
+      "q_ar": "هل يجوز إعطاء الزكاة لأبناء العم والخال والعمة والخالة المحتاجين؟",
+      "q_rom": "Kya zarooratmand chacha zad, khala zad ya phoopi zad behan bhaiyon ko zakat di ja sakti hai?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 1194,
+      "q_en": "Is Qurbani obligatory if one's Nisab-level money is lent out and not returned during Eid days?",
+      "q_ur": "اگر نصاب کے برابر رقم ادھار دی ہوئی ہو اور ایامِ قربانی میں واپس نہ ملے تو کیا قربانی واجب ہے؟",
+      "q_ar": "هل تجب الأضحية إذا كان المال البالغ للنصاب مقرضاً للغير ولم يُسترد أيام العيد؟",
+      "q_rom": "Agar nisab ke barabar raqam udhar di hui ho aur ayyam-e-qurbani mein wapas na mile to kya qurbani wajib hai?",
+      "tags": [
+        "qurbani"
+      ]
+    },
+    {
+      "t": 1250,
+      "q_en": "What is the ruling for workers who enter Makkah from abroad without Ihram and later want to perform Umrah?",
+      "q_ur": "جو لوگ کام کے سلسلے میں بغیر احرام مکہ آجائیں ان کے لیے عمرے اور دم کا کیا حکم ہے؟",
+      "q_ar": "ما حكم العمال القادمين إلى مكة للعمل دون إحرام إذا أرادوا أداء العمرة لاحقاً؟",
+      "q_rom": "Jo log kaam ke silsile mein baghair ihram Makkah aa jayen un ke liye Umrah aur dam ka kya hukm hai?",
+      "tags": [
+        "umrah",
+        "hajj"
+      ]
+    },
+    {
+      "t": 1294,
+      "q_en": "If someone travels from Madinah to Makkah without Ihram at Dhul-Hulayfah and wears it at Masjid Aisha, is Dam due?",
+      "q_ur": "مدینہ سے بغیر احرام مکہ آ کر مسجد عائشہ سے احرام باندھ کر عمرہ کرنے والے پر کیا دم واجب ہے؟",
+      "q_ar": "من قدم من المدينة إلى مكة دون إحرام من ذي الحليفة وأحرم من مسجد عائشة فهل عليه دم؟",
+      "q_rom": "Madinah se baghair ihram Makkah aa kar Masjid Aisha se ihram bandh kar Umrah karne wale par kya dam wajib hai?",
+      "tags": [
+        "umrah",
+        "hajj"
+      ]
+    },
+    {
+      "t": 1360,
+      "q_en": "Can adult heirs mutually agree to donate their deceased father's pension money to a mosque?",
+      "q_ur": "کیا بالغ ورثا باہمی رضامندی سے مرحوم والد کی پینشن کی رقم مسجد میں دے سکتے ہیں؟",
+      "q_ar": "هل يجوز للورثة البالغين التبرع بمعاش والدهم المتوفى للمسجد برضاهم؟",
+      "q_rom": "Kya baligh waris bahami razamandi se marhoom walid ki pension ki raqam masjid mein de sakte hain?",
+      "tags": [
+        "miras",
+        "masjid"
+      ]
+    },
+    {
+      "t": 1391,
+      "q_en": "What should someone do with a gold ring found on the street five years ago without announcing it?",
+      "q_ur": "پانچ سال پہلے گلی میں ملی ہوئی سونے کی انگوٹھی کی تشہیر کیے بغیر کیا اسے صدقہ کیا جا سکتا ہے؟",
+      "q_ar": "ماذا يفعل من وجد خاتم ذهب في الشارع قبل خمس سنوات ولم يُعرّفه؟",
+      "q_rom": "Panch saal pehle gali mein mili hui sone ki angoothi ko tashheer kiye baghair sadqa kiya ja sakta hai?",
+      "tags": [
+        "muamalat",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 1432,
+      "q_en": "Can clothes bought with bank interest money be given to a poor household worker?",
+      "q_ur": "کیا بینک کے سود کے پیسوں سے کپڑے خرید کر گھر میں کام کرنے والے غریب ملازم کو دیے جا سکتے ہیں؟",
+      "q_ar": "هل يجوز شراء ملابس من فوائد البنك الربوية وإعطاؤها لعامل فقير في المنزل؟",
+      "q_rom": "Kya bank ke sood ke paison se kapre kharid kar ghar mein kaam karne wale ghareeb ko de sakte hain?",
+      "tags": [
+        "sood"
+      ]
+    },
+    {
+      "t": 1450,
+      "q_en": "How is inheritance distributed when a wife dies leaving behind her husband, 4 sons, and 2 daughters?",
+      "q_ur": "اگر بیوی فوت ہو اور ورثا میں شوہر، 4 بیٹے اور 2 بیٹیاں ہوں تو ترکہ کیسے تقسیم ہوگا؟",
+      "q_ar": "كيف تُقسم التركة إذا توفيت امرأة عن زوج وأربعة أبناء وبنتين؟",
+      "q_rom": "Agar biwi faut ho aur warison mein shohar, 4 bete aur 2 betiyan hon to tarka kaise taqseem hoga?",
+      "tags": [
+        "miras"
+      ]
+    },
+    {
+      "t": 1480,
+      "q_en": "Is it permissible for adult heirs to settle an inheritance by giving cash to sisters with mutual consent?",
+      "q_ur": "کیا بالغ ورثا کی باہمی رضامندی سے جائیداد بھائی لے کر بہنوں کو نقد رقم دے کر صلح کر سکتے ہیں؟",
+      "q_ar": "هل يجوز للورثة البالغين التصالح بالتراضي بأن يأخذ الإخوة العقار ويعطوا الأخوات نقوداً؟",
+      "q_rom": "Kya baligh warison ki razamandi se jaidad bhai le kar behnon ko naqad raqam de kar sulah kar sakte hain?",
+      "tags": [
+        "miras"
+      ]
+    }
+  ]
+}

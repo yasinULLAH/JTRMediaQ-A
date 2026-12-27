@@ -1,0 +1,142 @@
+{
+  "video_id": "egqLk0xLKYw",
+  "url": "https://www.youtube.com/watch?v=egqLk0xLKYw",
+  "duration_sec": 1819,
+  "chapters": [
+    {
+      "t": 299,
+      "q_en": "Is reciting a Surah after Al-Fatihah required in all four rakats of Zuhr Sunnah?",
+      "q_ur": "کیا ظہر کی چار سنتوں کی ہر رکعت میں سورہ فاتحہ کے بعد سورت ملانا واجب ہے؟",
+      "q_ar": "هل يجب قراءة سورة بعد الفاتحة في جميع ركعات سنة الظهر الأربع؟",
+      "q_rom": "Zuhr ki 4 sunnaton ki har rakat mein surah milane ka hukm",
+      "tags": [
+        "salah",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 315,
+      "q_en": "Ruling if a wife believes Hazrat Ali (RA) is superior in rank to Hazrat Abu Bakr (RA)",
+      "q_ur": "اگر بیوی کا یہ عقیدہ ہو کہ حضرت علی کی شان حضرت ابوبکر سے بلند ہے تو کیا حکم ہے؟",
+      "q_ar": "حكم اعتقاد تفضيل علي رضي الله عنه على أبي بكر رضي الله عنه",
+      "q_rom": "Biwi ka aqeeda ho ke Hazrat Ali ki shan Hazrat Abu Bakr se upar hai",
+      "tags": [
+        "aqeedah",
+        "sahaba",
+        "marriage"
+      ]
+    },
+    {
+      "t": 351,
+      "q_en": "Ruling on making a vow (Mannat) to recite one complete Quran",
+      "q_ur": "ایک قرآن پاک ختم کرنے کی منت ماننے کا شرعی حکم",
+      "q_ar": "حكم النذر بقراءة ختمة كاملة من القرآن الكريم",
+      "q_rom": "Ek Quran parhne ki mannat ka hukm",
+      "tags": [
+        "nazr",
+        "quran"
+      ]
+    },
+    {
+      "t": 452,
+      "q_en": "Is income halal if a tenant installs an RO water plant by boring on the landlord's property?",
+      "q_ur": "مالک مکان کی زمین پر بورنگ کرا کر آر او پلانٹ لگانے سے کمائی کا شرعی حکم",
+      "q_ar": "حكم الدخل من محطة تحلية مياه مقامة بحفر بئر في أرض مستأجرة",
+      "q_rom": "Malik makan ki zameen par boring kara kar RO plant ki kamai ka hukm",
+      "tags": [
+        "business",
+        "rent",
+        "halal_haram"
+      ]
+    },
+    {
+      "t": 660,
+      "q_en": "Who led the funeral prayer (Namaz-e-Janazah) of Prophet Muhammad (PBUH)?",
+      "q_ur": "نبی اکرم ﷺ کی نماز جنازہ کس نے اور کس طرح پڑھائی؟",
+      "q_ar": "كيف صُليت صلاة الجنازة على النبي ﷺ ومن أمّها؟",
+      "q_rom": "Nabi (SAW) ka janazah kis ne parhaya?",
+      "tags": [
+        "seerah",
+        "janazah"
+      ]
+    },
+    {
+      "t": 900,
+      "q_en": "Divorce ruling on ambiguous or specific words uttered by a husband",
+      "q_ur": "شوہر کے مخصوص الفاظ کہنے سے طلاق واقع ہونے کا شرعی حکم",
+      "q_ar": "حكم وقوع الطلاق بألفاظ معينة صدرت من الزوج",
+      "q_rom": "Aise alfaz se talaq ka hukm",
+      "tags": [
+        "talaq",
+        "marriage"
+      ]
+    },
+    {
+      "t": 1035,
+      "q_en": "Advice when a husband tells his bride on the wedding night 'You are my parents' choice'",
+      "q_ur": "اگر شوہر پہلی رات بیوی سے کہے کہ تم میرے والدین کی پسند ہو تو شرعی مشورہ",
+      "q_ar": "التوجيه الشرعي إذا قال الزوج لزوجته ليلة الزفاف إنك اختيار والدي",
+      "q_rom": "Shohar pehli raat kahe tum mere walidain ki pasand ho to mashwara",
+      "tags": [
+        "marriage",
+        "akhlaq"
+      ]
+    },
+    {
+      "t": 1116,
+      "q_en": "Advice when a bride expresses dislike for her husband on the wedding night",
+      "q_ur": "اگر بیوی پہلی رات شوہر کو ناپسندیدگی کا اظہار کرے تو شرعی مشورہ",
+      "q_ar": "التوجيه الشرعي إذا أظهرت الزوجة عدم الرغبة بالزوج ليلة الزفاف",
+      "q_rom": "Biwi pehli raat na-pasandeedgi ka izhar kare to mashwara",
+      "tags": [
+        "marriage",
+        "akhlaq"
+      ]
+    },
+    {
+      "t": 1458,
+      "q_en": "Sharia difference between mixed gatherings at weddings vs eating in public hotels/restaurants",
+      "q_ur": "شادیوں کے مخلوط ماحول اور ہوٹلوں کے ماحول میں شرعی فرق",
+      "q_ar": "الفرق الشرعي بين الاختلاط في حفلات الزفاف والمطاعم العامة",
+      "q_rom": "Shadiyon aur hotels ke makhloot mahol mein farq",
+      "tags": [
+        "hijab",
+        "marriage"
+      ]
+    },
+    {
+      "t": 1595,
+      "q_en": "Is adorning the Kaaba's Kiswah (cover) with gold and silver thread considered extravagance (Israf)?",
+      "q_ur": "خانہ کعبہ کے غلاف پر سونا چاندی لگانا کیا اسراف ہے؟",
+      "q_ar": "هل تطريز كسوة الكعبة بالذهب والفضة يعد إسرافا؟",
+      "q_rom": "Kaaba ke ghilaf par sona chandi lagana israf nahi?",
+      "tags": [
+        "kaaba",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1602,
+      "q_en": "Why is the cover (Kiswah) of the Kaaba black if white clothing is preferred in Islam?",
+      "q_ur": "جب سفید لباس پسندیدہ ہے تو خانہ کعبہ کا غلاف کالا کیوں ہوتا ہے؟",
+      "q_ar": "لماذا كسوة الكعبة سوداء مع استحباب اللون الأبيض في اللباس؟",
+      "q_rom": "Kaaba ka libas black kyun hai jabke white dress pasandeeda hai?",
+      "tags": [
+        "kaaba",
+        "history"
+      ]
+    },
+    {
+      "t": 1660,
+      "q_en": "Why did Hazrat Aisha (RA) teach religious rulings to men from behind a veil?",
+      "q_ur": "حضرت عائشہ رضی اللہ عنہا پردے کے پیچھے سے مردوں کو دینی مسائل کیوں بیان فرمایا کرتی تھیں؟",
+      "q_ar": "لماذا كانت السيدة عائشة رضي الله عنها تعلم الرجال المسائل من وراء حجاب؟",
+      "q_rom": "Hazrat Ayesha (RA) parde mein mardon ko masail kyun batati thein?",
+      "tags": [
+        "seerah",
+        "hijab",
+        "sahaba"
+      ]
+    }
+  ]
+}

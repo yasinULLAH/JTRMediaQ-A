@@ -1,0 +1,42 @@
+{
+  "video_id": "Mbn3NNehnGM",
+  "url": "https://www.youtube.com/watch?v=Mbn3NNehnGM",
+  "duration_sec": 2479,
+  "chapters": [
+    {
+      "t": 825,
+      "q_en": "To what limit is retaliation (Intiqam) permitted in Islam according to Surah Al-Hajj?",
+      "q_ur": "کسی کے انتقام کا بدلہ کس حد تک لے سکتے ہیں؟",
+      "q_ar": "الحد الشرعي المسموح به في القصاص والانتقام من المعتدي",
+      "q_rom": "Kisi ke inteqam ka badla kis had tak le sakte hain?",
+      "tags": [
+        "tafsir",
+        "justice",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1955,
+      "q_en": "Quranic response to polytheists' objection regarding Islamic animal slaughter",
+      "q_ur": "جانور ذبح کرنے کے بارے میں مشرکین کے اعتراض کا قرآنی جواب",
+      "q_ar": "الرد القرآني على اعتراض المشركين حول ذبح الأنعام",
+      "q_rom": "Janwar zabah karne par mushrikeen ke aitraz ka jawab",
+      "tags": [
+        "tafsir",
+        "zabiha"
+      ]
+    },
+    {
+      "t": 2172,
+      "q_en": "Islamic ruling on hunting animals with a firearm/bullet",
+      "q_ur": "بندوق اور گولی سے شکار کیے گئے جانور کے حلال ہونے کا شرعی حکم",
+      "q_ar": "حكم صيد الحيوانات بالبندقية والرصاص في الإسلام",
+      "q_rom": "Goli ke shikar ka sharai hukm",
+      "tags": [
+        "hunting",
+        "zabiha",
+        "halal_haram"
+      ]
+    }
+  ]
+}

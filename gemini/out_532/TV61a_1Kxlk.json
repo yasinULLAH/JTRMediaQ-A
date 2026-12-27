@@ -1,0 +1,353 @@
+{
+  "video_id": "TV61a_1Kxlk",
+  "url": "https://www.youtube.com/watch?v=TV61a_1Kxlk",
+  "duration_sec": 1911,
+  "chapters": [
+    {
+      "t": 72,
+      "q_en": "Is praying in congregation on the mosque roof permissible when the main hall below has ample space?",
+      "q_ur": "مسجد کا نچلا حصہ کشادہ ہونے کے باوجود مسجد کی چھت پر جماعت کروانا کیسا ہے؟",
+      "q_ar": "ما حكم إقامة صلاة الجماعة على سطح المسجد مع وجود سعة في الطابق السفلي؟",
+      "q_rom": "Masjid ka nichla hissa kushada hone ke bawajood masjid ki chhat par jamaat karwana kaisa hai?",
+      "tags": [
+        "masjid",
+        "jamaat",
+        "namaz"
+      ]
+    },
+    {
+      "t": 130,
+      "q_en": "Is Suhoor required for Nafl fasts, and can one break a Nafl or vowed (Mannat) fast due to an excuse?",
+      "q_ur": "کیا نفلی روزے میں سحری ضروری ہے اور کیا نفل یا منت کا روزہ عذر کی وجہ سے توڑ سکتے ہیں؟",
+      "q_ar": "هل يُشترط السحور لصيام النافلة وهل يجوز إفطار صيام النفل أو النذر لعذر؟",
+      "q_rom": "Kya nafli roze mein sehri zaroori hai aur kya nafl ya mannat ka roza uzr se tor sakte hain?",
+      "tags": [
+        "roza",
+        "nafl",
+        "mannat"
+      ]
+    },
+    {
+      "t": 250,
+      "q_en": "What is the Islamic status of engagement customs like giving sweets, rings, or bangles to confirm a marriage proposal?",
+      "q_ur": "رشتہ پکا کرنے کی رسومات جیسے مٹھائی، انگوٹھی یا چوڑیاں پہنانے کی شرعی حیثیت کیا ہے؟",
+      "q_ar": "ما الحكم الشرعي لرسوم الخطبة وتبادل الحلويات والخواتم لتثبيت الزواج؟",
+      "q_rom": "Rishta pakka karne ki rasoomat jaise mithai, angoothi ya chooriyan pehnane ki sharai haisiyat kya hai?",
+      "tags": [
+        "marriage",
+        "engagement",
+        "customs"
+      ]
+    },
+    {
+      "t": 322,
+      "q_en": "Is receiving medical treatment through employer-provided conventional health insurance permissible?",
+      "q_ur": "کمپنی کی طرف سے کروائی گئی ہیلتھ انشورنس کے ذریعے علاج کروانا شرعاً کیسا ہے؟",
+      "q_ar": "ما حكم العلاج الطبي عبر التأمين الصحي التجاري الذي توفره الشركة للموظفين؟",
+      "q_rom": "Company ki taraf se karwayi gayi health insurance ke zariye ilaj karwana sharan kaisa hai?",
+      "tags": [
+        "insurance",
+        "medical",
+        "halal"
+      ]
+    },
+    {
+      "t": 492,
+      "q_en": "Is taking an interest-free loan from an organization that asks borrowers to voluntarily donate extra for the poor permissible?",
+      "q_ur": "کیا ایسے ادارے سے قرض لینا درست ہے جو قرض کی واپسی پر غریبوں کی مدد کے لیے خوشی سے زائد رقم دینے کو کہے؟",
+      "q_ar": "هل يجوز الاقتراض من مؤسسة تقرض قرضاً حسناً وتطلب التبرع الطوعي بمبلغ إضافي للفقراء؟",
+      "q_rom": "Kya aise idare se qarz lena durust hai jo wapsi par ghareebon ke liye khushi se zaid raqam dene ko kahe?",
+      "tags": [
+        "qarz",
+        "sood",
+        "charity"
+      ]
+    },
+    {
+      "t": 582,
+      "q_en": "Is earning income from photo editing halal or haram?",
+      "q_ur": "تصاویر ایڈٹ (Photo editing) کر کے پیسے کمانا حلال ہے یا حرام؟",
+      "q_ar": "هل الكسب من تعديل الصور الفوتوغرافية حلال أم حرام؟",
+      "q_rom": "Tasaweer edit kar ke paise kamana halal hai ya haram?",
+      "tags": [
+        "photography",
+        "halal",
+        "income"
+      ]
+    },
+    {
+      "t": 620,
+      "q_en": "Should both feet be washed with the left hand during Wudu?",
+      "q_ur": "کیا وضو میں دونوں پاؤں بائیں ہاتھ سے دھونے چاہئیں؟",
+      "q_ar": "هل يُستحب غسل القدمين باليد اليسرى أثناء الوضوء؟",
+      "q_rom": "Kya wuzu mein dono paon ulte haath se dhone chahiye?",
+      "tags": [
+        "wuzu",
+        "sunnah",
+        "taharah"
+      ]
+    },
+    {
+      "t": 652,
+      "q_en": "If someone accidentally washes a limb four times during Wudu, must they repeat Wudu?",
+      "q_ur": "اگر وضو میں بھولے سے کوئی عضو چار مرتبہ دھو لیا جائے تو کیا وضو دوبارہ کرنا ہوگا؟",
+      "q_ar": "إذا غسل المتوضئ عضواً أربع مرات سهواً فهل يجب عليه إعادة الوضوء؟",
+      "q_rom": "Agar wuzu mein bhoole se koi uzw char martaba dho liya jaye to kya wuzu dobara karna hoga?",
+      "tags": [
+        "wuzu",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 672,
+      "q_en": "If someone intends Wudu while performing Ghusl, does Wudu happen automatically without repeating it?",
+      "q_ur": "اگر غسل کے دوران وضو کی نیت کر لی جائے تو کیا غسل کے ساتھ وضو خودبخود ہو جاتا ہے؟",
+      "q_ar": "إذا نوى المغتسل الوضوء أثناء الغسل فهل يكفيه ذلك عن الوضوء بعده؟",
+      "q_rom": "Agar ghusl ke dauran wuzu ki niyyat kar li jaye to kya wuzu khud ba khud ho jata hai?",
+      "tags": [
+        "ghusl",
+        "wuzu",
+        "taharah"
+      ]
+    },
+    {
+      "t": 712,
+      "q_en": "If someone makes a recitation error in Salah that changes the meaning of a verse, is the prayer valid?",
+      "q_ur": "اگر نماز کی قراءت میں ایسی غلطی ہو جائے جس سے آیت کا معنی بدل جائے تو کیا نماز ہو جائے گی؟",
+      "q_ar": "إذا أخطأ المصلي في القراءة خطأً يغير المعنى فهل تصح صلاته؟",
+      "q_rom": "Agar namaz ki qiraat mein aisi ghalti ho jaye jis se ayat ka matlab badal jaye to kya namaz hogi?",
+      "tags": [
+        "namaz",
+        "qiraat",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 762,
+      "q_en": "How long can a husband stay away from his wife and children while working abroad without sin?",
+      "q_ur": "روزگار کے سلسلے میں شوہر زیادہ سے زیادہ کتنے عرصے تک بیوی بچوں سے دور رہ سکتا ہے؟",
+      "q_ar": "ما هي المدة القصوى التي يجوز للزوج أن يغيب فيها عن زوجته للعمل في الخارج؟",
+      "q_rom": "Rozgar ke silsile mein shohar zyada se zyada kitne arse tak biwi bachon se door reh sakta hai?",
+      "tags": [
+        "marriage",
+        "rights",
+        "travel"
+      ]
+    },
+    {
+      "t": 832,
+      "q_en": "How should one deal with relatives who remain hostile despite apologies and efforts to maintain ties?",
+      "q_ur": "اگر رشتہ دار معافی مانگنے اور اچھے سلوک کے باوجود برا برتاؤ کریں تو ان کے ساتھ کیا رویہ اختیار کیا جائے؟",
+      "q_ar": "كيف يتعامل المسلم مع أقاربه الذين يقاطعونه ويسيئون إليه رغم اعتذاره وإحسانه؟",
+      "q_rom": "Agar rishtedar maafi mangne aur ache sulook ke bawajood bura bartao karein to kya karna chahiye?",
+      "tags": [
+        "silah-rahmi",
+        "relatives",
+        "adab"
+      ]
+    },
+    {
+      "t": 910,
+      "q_en": "How should a family treat a Muslim girl who leaves with a non-Muslim and renounces Islam?",
+      "q_ur": "اگر مسلمان لڑکی غیر مسلم کے ساتھ چلی جائے اور اسلام سے لاتعلقی کا اظہار کرے تو اس سے کیسا تعلق رکھا جائے؟",
+      "q_ar": "كيف يتعامل الأهل مع فتاة مسلمة ارتدت وذهبت مع غير مسلم وهل يجوز مساعدتها مالياً؟",
+      "q_rom": "Agar Musalman larki ghair muslim ke sath chali jaye aur mazhab chhor de to us se kaisa talluq rakhen?",
+      "tags": [
+        "apostasy",
+        "family",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1026,
+      "q_en": "Does a widow in Iddat have to observe extra Purdah beyond regular Mahram and non-Mahram rules?",
+      "q_ur": "کیا عدتِ وفات میں عورت کے لیے عام شرعی پردے کے علاوہ کوئی اضافی پردہ بھی لازم ہوتا ہے؟",
+      "q_ar": "هل يجب على المعتدة من وفاة حجاب إضافي غير أحكام المحارم المعتادة؟",
+      "q_rom": "Kya iddat-e-wafat mein aurat ke liye aam sharai parde ke ilawa koi izafi parda hota hai?",
+      "tags": [
+        "iddat",
+        "purdah",
+        "widow"
+      ]
+    },
+    {
+      "t": 1074,
+      "q_en": "Is men and women chatting in live YouTube lecture chatboxes permissible, and are the scholars responsible?",
+      "q_ur": "یوٹیوب کے لائیو بیان میں نامحرم مرد و عورت کا چیٹ باکس میں بات کرنا کیسا ہے اور کیا علماء اس کے ذمہ دار ہیں؟",
+      "q_ar": "ما حكم محادثة الرجال والنساء الأجانب في دردشة البث المباشر للدروس الدينية وهل يأثم المحاضر؟",
+      "q_rom": "YouTube live bayan ke chatbox mein namahram mard o aurat ki chat kaisi hai aur kya ulama zimmedar hain?",
+      "tags": [
+        "social-media",
+        "purdah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1152,
+      "q_en": "Is Hajj valid if performed using borrowed money (interest-free vs interest-based loan)?",
+      "q_ur": "قرض لے کر حج کرنے سے کیا حج کا فریضہ ادا ہو جائے گا؟",
+      "q_ar": "هل يصح الحج ويسقط الفرض إذا أُدي بمال مقترض؟",
+      "q_rom": "Qarz le kar hajj karne se kya hajj ka fariza ada ho jaye ga?",
+      "tags": [
+        "hajj",
+        "qarz",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1198,
+      "q_en": "What should someone do if they forgot to perform an obligatory Sajdah Sahw and already said Salam?",
+      "q_ur": "اگر نماز میں سجدۂ سہو واجب تھا لیکن بھول کر سلام پھیر دیا تو کیا کرنا چاہیے؟",
+      "q_ar": "ماذا يفعل من نسي سجود السهو الواجب وسلم من الصلاة؟",
+      "q_rom": "Agar namaz mein sajdah sahw wajib tha lekin bhool kar salam pher diya to kya karein?",
+      "tags": [
+        "namaz",
+        "sajdah-sahw",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1244,
+      "q_en": "What should someone recite in Witr prayer if they cannot memorize Dua Qunoot due to weak memory?",
+      "q_ur": "اگر کسی کو حافظہ کمزور ہونے کی وجہ سے دعائے قنوت یاد نہ ہو سکے تو وتر میں کیا پڑھے؟",
+      "q_ar": "ماذا يقرأ في صلاة الوتر من يعجز عن حفظ دعاء القنوت لضعف ذاكرته؟",
+      "q_rom": "Agar kisi ko hafiza kamzor hone ki wajah se dua-e-qunoot yaad na ho sake to witr mein kya parhe?",
+      "tags": [
+        "witr",
+        "qunoot",
+        "namaz"
+      ]
+    },
+    {
+      "t": 1290,
+      "q_en": "Does reciting the Quran on a mobile phone carry the same reward as reciting from a printed Mushaf?",
+      "q_ur": "کیا موبائل فون میں دیکھ کر قرآن پڑھنے سے مصحف کی طرح پورا ثواب ملتا ہے؟",
+      "q_ar": "هل قراءة القرآن من الهاتف المحمول لها نفس أجر القراءة من المصحف؟",
+      "q_rom": "Kya mobile phone mein dekh kar Quran parhne se mushaf ki tarah poora sawab milta hai?",
+      "tags": [
+        "quran",
+        "mobile",
+        "tilawat"
+      ]
+    },
+    {
+      "t": 1338,
+      "q_en": "Is the statement that we are the global Ummah of a global Prophet and must go out for Dawah/Tabligh accurate?",
+      "q_ur": "کیا یہ بات درست ہے کہ ہم عالمی نبی کی عالمی امت ہیں اس لیے ہمیں عالمی تبلیغ کے لیے نکلنا چاہیے؟",
+      "q_ar": "ما مدى صحة القول بأننا أمة عالمية لنبي عالمي وعلينا الخروج للدعوة والتبليغ؟",
+      "q_rom": "Kya ye baat durust hai ke hum aalami nabi ki aalami ummat hain aur humein tabligh ke liye nikalna chahiye?",
+      "tags": [
+        "dawah",
+        "tabligh",
+        "ummah"
+      ]
+    },
+    {
+      "t": 1412,
+      "q_en": "Is killing flies and insects using an electric bug zapper permissible?",
+      "q_ur": "الیکٹرک ٹیوب یا کرنٹ والے آلے سے مکھی مچھر مارنا شرعاً کیسا ہے؟",
+      "q_ar": "ما حكم قتل الذباب والحشرات باستخدام الصاعق الكهربائي؟",
+      "q_rom": "Electric tube ya zapper se makhi machhar marna sharan kaisa hai?",
+      "tags": [
+        "insects",
+        "fiqh",
+        "halal"
+      ]
+    },
+    {
+      "t": 1440,
+      "q_en": "What should a shopkeeper do with leftover change or forgotten items left by a customer who never returns?",
+      "q_ur": "اگر کوئی گاہک دکان پر بقایا پیسے یا کوئی سامان بھول جائے اور مہینوں واپس نہ آئے تو دکاندار کیا کرے؟",
+      "q_ar": "ماذا يفعل البائع إذا نسي الزبون بقية نقوده أو غرضاً في المحل ولم يرجع؟",
+      "q_rom": "Agar koi gahak dukan par baqaya paise ya saman bhool jaye aur wapas na aaye to dukandar kya kare?",
+      "tags": [
+        "luqatah",
+        "business",
+        "amanah"
+      ]
+    },
+    {
+      "t": 1510,
+      "q_en": "If someone dies in debt despite intending to repay and their heirs do not pay it off, what is the ruling?",
+      "q_ur": "اگر کوئی مقروض قرض ادا کرنے کی نیت رکھتے ہوئے فوت ہو جائے اور اولاد قرض ادا نہ کرے تو کیا حکم ہے؟",
+      "q_ar": "ما حكم من مات وعليه دين وكان ينوي سدادَه ولم يسدده ورثته؟",
+      "q_rom": "Agar koi maqrooz qarz ada karne ki niyyat rakhte hue faut ho jaye aur aulad ada na kare to kya hukm hai?",
+      "tags": [
+        "qarz",
+        "miras",
+        "death"
+      ]
+    },
+    {
+      "t": 1600,
+      "q_en": "Can the same person pray Janazah prayer twice for the same deceased person?",
+      "q_ur": "کیا ایک ہی شخص ایک میت کی نمازِ جنازہ دو مرتبہ پڑھ سکتا ہے؟",
+      "q_ar": "هل يجوز للشخص الواحد أن يصلي صلاة الجنازة على الميت نفسه مرتين؟",
+      "q_rom": "Kya ek hi shakhs ek mayyit ki namaz-e-janazah do martaba parh sakta hai?",
+      "tags": [
+        "janazah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1634,
+      "q_en": "Is praying Janazah prayer while wearing shoes permissible?",
+      "q_ur": "کیا جوتے پہن کر نمازِ جنازہ ادا کرنا جائز ہے؟",
+      "q_ar": "هل تجوز صلاة الجنازة مع لبس الحذاء؟",
+      "q_rom": "Kya joote pehan kar namaz-e-janazah ada karna jaiz hai?",
+      "tags": [
+        "janazah",
+        "shoes",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1654,
+      "q_en": "During mosque lockdowns, can one pray Zuhr immediately at Zuhr time on Friday, and what about praying Jumu'ah secretly?",
+      "q_ur": "لاک ڈاؤن میں مساجد بند ہونے پر جمعہ کے دن ظہر کا وقت شروع ہوتے ہی ظہر پڑھنا اور چوری چھپے جمعہ پڑھنا کیسا ہے؟",
+      "q_ar": "هل تجوز صلاة الظهر في أول وقتها يوم الجمعة عند إغلاق المساجد وما حكم إقامة الجمعة سراً؟",
+      "q_rom": "Lockdown mein masajid band hone par jumuah ke din foran zuhr parhna aur chup kar jumuah parhna kaisa hai?",
+      "tags": [
+        "jumuah",
+        "lockdown",
+        "namaz"
+      ]
+    },
+    {
+      "t": 1724,
+      "q_en": "Is pacing inside the mosque while doing Dhikr between Fajr and Ishraq permissible?",
+      "q_ur": "فجر کے بعد اشراق کے انتظار میں مسجد کے اندر ذکر کرتے ہوئے چہل قدمی کرنا کیسا ہے؟",
+      "q_ar": "ما حكم المشي داخل المسجد مع الذكر بين صلاة الفجر والإشراق؟",
+      "q_rom": "Fajr ke baad ishraq ke intezar mein masjid ke andar zikr karte hue chehal qadmi karna kaisa hai?",
+      "tags": [
+        "masjid",
+        "ishraq",
+        "adab"
+      ]
+    },
+    {
+      "t": 1774,
+      "q_en": "Where should the second Jumu'ah Adhan be given (facing the Imam near the pulpit or anywhere in the mosque)?",
+      "q_ur": "جمعہ کی دوسری اذان منبر کے سامنے کھڑے ہو کر دینا ضروری ہے یا مسجد میں کہیں سے بھی دی جا سکتی ہے؟",
+      "q_ar": "هل يُشترط أن يكون الأذان الثاني للجمعة أمام المنبر أم يصح من أي مكان في المسجد؟",
+      "q_rom": "Jumuah ki dusri azan mimbar ke samne khare ho kar dena zaroori hai ya kahin se bhi de sakte hain?",
+      "tags": [
+        "jumuah",
+        "azan",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 1814,
+      "q_en": "How is an estate of Rs. 7.5 million divided among a widow, four sons, and two daughters?",
+      "q_ur": "75 لاکھ روپے کے ترکے کی تقسیم بیوہ، چار بیٹوں اور دو بیٹیوں کے درمیان کیسے ہوگی؟",
+      "q_ar": "كيف تُقسم تركة قيمتها سبعة ملايين ونصف بين أرملة وأربعة أبناء وبنتين؟",
+      "q_rom": "75 lakh rupay ke tarke ki taqseem bewa, char beton aur do betiyon mein kaise hogi?",
+      "tags": [
+        "miras",
+        "inheritance",
+        "calculation"
+      ]
+    }
+  ]
+}

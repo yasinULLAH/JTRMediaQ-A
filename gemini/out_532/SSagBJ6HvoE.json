@@ -1,0 +1,502 @@
+{
+  "video_id": "SSagBJ6HvoE",
+  "url": "https://www.youtube.com/watch?v=SSagBJ6HvoE",
+  "duration_sec": 5013,
+  "chapters": [
+    {
+      "t": 10,
+      "q_en": "Is eating raw egg or raw meat halal or haram?",
+      "q_ur": "کچا انڈا یا کچا گوشت کھانا حلال ہے یا حرام؟",
+      "q_ar": "هل أكل البيض النيء أو اللحم النيء حلال أم حرام؟",
+      "q_rom": "Kacha anda ya kacha gosht khana halal hai ya haram?",
+      "tags": [
+        "halal-haram",
+        "food"
+      ]
+    },
+    {
+      "t": 50,
+      "q_en": "Is mosquito blood pure (pak)?",
+      "q_ur": "کیا مچھر کا خون پاک ہے؟",
+      "q_ar": "هل دم البعوض طاهر؟",
+      "q_rom": "Kya machar ka khoon pak hai?",
+      "tags": [
+        "taharah",
+        "blood"
+      ]
+    },
+    {
+      "t": 102,
+      "q_en": "If two scholars within the same madhhab disagree, whom should we follow?",
+      "q_ur": "ایک ہی مسلک کے دو علماء میں اختلاف ہو تو کسے فالو کریں؟",
+      "q_ar": "إذا اختلف عالمان من نفس المذهب فمن نتبع؟",
+      "q_rom": "Ek hi maslak ke do ulama mein ikhtilaf ho to kise follow karein?",
+      "tags": [
+        "taqleed",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 692,
+      "q_en": "Does saying Qubool hai three times on the phone without witnesses validate Nikah?",
+      "q_ur": "کیا فون پر بغیر گواہوں کے تین بار قبول کہنے سے نکاح ہو جاتا ہے؟",
+      "q_ar": "هل يصح النكاح بقول قبلت ثلاث مرات عبر الهاتف دون شهود؟",
+      "q_rom": "Kya phone par baghair gawahon ke teen bar qubool kehne se nikah ho jata hai?",
+      "tags": [
+        "nikah",
+        "marriage"
+      ]
+    },
+    {
+      "t": 778,
+      "q_en": "Ruling on looking at a non-mahram woman out of necessity like a job interview",
+      "q_ur": "مجبوری یا جاب انٹرویو میں نامحرم خاتون کی طرف دیکھنے کا حکم",
+      "q_ar": "حكم النظر إلى المرأة الأجنبية للضرورة كمقابلة عمل",
+      "q_rom": "Majboori ya job interview mein na-mahram khatoon ki taraf dekhne ka hukm",
+      "tags": [
+        "purdah",
+        "gaze"
+      ]
+    },
+    {
+      "t": 845,
+      "q_en": "Is carrying the funeral bier of a non-mahram woman prohibited?",
+      "q_ur": "کیا نامحرم عورت کے جنازے کو کندھا دینا منع ہے؟",
+      "q_ar": "هل يمنع حمل جنازة المرأة الأجنبية؟",
+      "q_rom": "Kya na-mahram aurat ke janaze ko kandha dena mana hai?",
+      "tags": [
+        "janazah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 888,
+      "q_en": "Ruling on putting a deceased father's photo as a WhatsApp profile picture",
+      "q_ur": "مرحوم والد کی تصویر واٹس ایپ پروفائل پر لگانے کا حکم",
+      "q_ar": "حكم وضع صورة الأب المتوفى كصورة شخصية على واتساب",
+      "q_rom": "Marhoom walid ki tasveer WhatsApp profile par lagane ka hukm",
+      "tags": [
+        "pictures",
+        "janazah"
+      ]
+    },
+    {
+      "t": 956,
+      "q_en": "Finding human bones during house excavation: building a grave and lighting candles",
+      "q_ur": "کھدائی میں انسانی ہڈی ملنے پر قبر بنانا اور چراغاں کرنا",
+      "q_ar": "العثور على عظام بشرية أثناء حفر بيت وبناء قبر وإشعال الشموع عليها",
+      "q_rom": "Khudai mein insani haddi milne par qabar banana aur mombatti jalana",
+      "tags": [
+        "graveyard",
+        "bidah"
+      ]
+    },
+    {
+      "t": 1005,
+      "q_en": "Is it permissible for a man to wear more than one ring at a time?",
+      "q_ur": "کیا مرد کے لیے ایک وقت میں ایک سے زیادہ انگوٹھیاں پہننا جائز ہے؟",
+      "q_ar": "هل يجوز للرجل لبس أكثر من خاتم في وقت واحد؟",
+      "q_rom": "Kya mard ke liye ek waqt mein ek se zyada anguthiyan pehanna jaiz hai?",
+      "tags": [
+        "clothing",
+        "jewelry"
+      ]
+    },
+    {
+      "t": 1055,
+      "q_en": "Virtue of fasting the six days of Shawwal",
+      "q_ur": "شوال کے چھ روزوں کی کیا فضیلت ہے؟",
+      "q_ar": "ما فضل صيام ستة أيام من شوال؟",
+      "q_rom": "Shawwal ke che rozon ki kya fazeelat hai?",
+      "tags": [
+        "fasting",
+        "shawwal"
+      ]
+    },
+    {
+      "t": 1100,
+      "q_en": "Ruling on boys and girls preaching Islam to each other in social media groups",
+      "q_ur": "سوشل میڈیا گروپس میں نامحرم لڑکے لڑکیوں کا ایک دوسرے کو تبلیغ کرنا",
+      "q_ar": "حكم تواصل الشباب والفتيات للدعوة في مجموعات التواصل الاجتماعي",
+      "q_rom": "Social media groups mein na-mahram larke larkiyon ka tabligh karna",
+      "tags": [
+        "purdah",
+        "social-media"
+      ]
+    },
+    {
+      "t": 1170,
+      "q_en": "Purdah (veiling) rules and allowances in a joint family system",
+      "q_ur": "مشترکہ خاندان (کمبائن فیملی) میں شرعی پردے کا حکم اور گنجائش",
+      "q_ar": "أحكام الحجاب والضوابط الشرعية في العائلة المشتركة",
+      "q_rom": "Joint family mein shari parde ka hukm aur gunjaish",
+      "tags": [
+        "purdah",
+        "family"
+      ]
+    },
+    {
+      "t": 1400,
+      "q_en": "Can the Quran and Hadith contradict each other?",
+      "q_ur": "کیا قرآن اور حدیث یا احادیث کا آپس میں تضاد ہو سکتا ہے؟",
+      "q_ar": "هل يمكن أن يتعارض القرآن والحديث أو تتعارض الأحاديث؟",
+      "q_rom": "Kya Quran aur Hadith mein tazad ho sakta hai?",
+      "tags": [
+        "quran",
+        "hadith"
+      ]
+    },
+    {
+      "t": 1528,
+      "q_en": "How long to stand in 3rd and 4th rak'at of Fard Salah if not reciting Surah Fatiha?",
+      "q_ur": "فرض کی تیسری اور چوتھی رکعت میں سورہ فاتحہ نہ پڑھنی ہو تو کتنی دیر قیام کریں؟",
+      "q_ar": "كم مدة القيام في الركعة الثالثة والرابعة من الفرض لمن لم يقرأ الفاتحة؟",
+      "q_rom": "Farz ki teesri chauthi rakat mein kitni der qiyam karein?",
+      "tags": [
+        "salah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1555,
+      "q_en": "Ruling on Salah if a few hairs remain outside the dupatta on the forehead",
+      "q_ur": "نماز میں دو تین بال دوپٹے سے باہر رہ جائیں تو نماز کا حکم",
+      "q_ar": "حكم الصلاة إذا بقيت بعض الشعيرات خارج الحجاب على الجبهة",
+      "q_rom": "Namaz mein kuch baal dupatte se bahar reh jayein to namaz ka hukm",
+      "tags": [
+        "salah",
+        "satr"
+      ]
+    },
+    {
+      "t": 1580,
+      "q_en": "Best method of giving Dawah to teachers and colleagues in Europe",
+      "q_ur": "یورپ میں غیر مسلموں کو اسلام کی دعوت دینے کا بہترین طریقہ",
+      "q_ar": "أفضل طريقة للدعوة إلى الإسلام في أوروبا",
+      "q_rom": "Europe mein Islam ki dawah dene ka behtareen tareeqa",
+      "tags": [
+        "dawah",
+        "non-muslims"
+      ]
+    },
+    {
+      "t": 1628,
+      "q_en": "Islamic ruling on Baraat and the Sunnah method of Rukhsati",
+      "q_ur": "شریعت میں بارات کا حکم اور رخصتی کا مسنون طریقہ",
+      "q_ar": "حكم موكب العريس (البرات) والطريقة المسنونة لزفاف العروس",
+      "q_rom": "Shariat mein baraat ka hukm aur rukhsati ka masnoon tareeqa",
+      "tags": [
+        "nikah",
+        "wedding"
+      ]
+    },
+    {
+      "t": 1868,
+      "q_en": "Ruling on dyeing a white beard completely black",
+      "q_ur": "سفید داڑھی کو مکمل کالا رنگ کرنے کا شرعی حکم",
+      "q_ar": "حكم صبغ اللحية البيضاء باللون الأسود الكامل",
+      "q_rom": "Safed darhi ko mukammal kala rang karne ka shari hukm",
+      "tags": [
+        "beard",
+        "dyeing"
+      ]
+    },
+    {
+      "t": 1930,
+      "q_en": "Stopping childbirth due to limited financial resources vs Tawakkul",
+      "q_ur": "وسائل کم ہونے کی وجہ سے اولاد روکنے (فیملی پلاننگ) کا حکم",
+      "q_ar": "حكم تحديد النسل بسبب قلة الموارد المالية مقابل التوكل",
+      "q_rom": "Wasail kam hone ki wajah se aulad rokne ka hukm",
+      "tags": [
+        "family-planning",
+        "rizq"
+      ]
+    },
+    {
+      "t": 2225,
+      "q_en": "Is Iddat obligatory after divorce from an impotent husband?",
+      "q_ur": "نامرد شوہر سے طلاق کے بعد عدت کا حکم",
+      "q_ar": "هل تجب العدة بعد الطلاق من زوج عنّين؟",
+      "q_rom": "Namard shohar se talaq ke baad iddat ka hukm",
+      "tags": [
+        "iddat",
+        "talaq"
+      ]
+    },
+    {
+      "t": 2265,
+      "q_en": "Can the six fasts of Shawwal be kept separately (non-consecutively)?",
+      "q_ur": "کیا شوال کے چھ روزے الگ الگ رکھے جا سکتے ہیں؟",
+      "q_ar": "هل يجوز صيام الست من شوال متفرقة؟",
+      "q_rom": "Kya Shawwal ke che roze alag alag rakhe ja sakte hain?",
+      "tags": [
+        "fasting",
+        "shawwal"
+      ]
+    },
+    {
+      "t": 2285,
+      "q_en": "Breaking a voluntary Shawwal fast due to a dinner invitation and Qaza ruling",
+      "q_ur": "دعوت کی وجہ سے شوال کا نفلی روزہ توڑنے اور قضا کا حکم",
+      "q_ar": "حكم إفطار صوم التطوع في شوال بسبب دعوة وهل يجب قضاؤه؟",
+      "q_rom": "Dawat ki wajah se shawwal ka nafli roza torne aur qaza ka hukm",
+      "tags": [
+        "fasting",
+        "qaza"
+      ]
+    },
+    {
+      "t": 2318,
+      "q_en": "Virtue of fasting the White Days (Ayyam-e-Beed)",
+      "q_ur": "ایامِ بیض کے روزوں کی کیا فضیلت ہے؟",
+      "q_ar": "ما فضل صيام الأيام البيض؟",
+      "q_rom": "Ayyam-e-beed ke rozon ki kya fazeelat hai?",
+      "tags": [
+        "fasting",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 2350,
+      "q_en": "Can a girl marry without her father's permission?",
+      "q_ur": "کیا لڑکی باپ کی اجازت کے بغیر شادی کر سکتی ہے؟",
+      "q_ar": "هل يجوز للفتاة الزواج بدون إذن أبيها؟",
+      "q_rom": "Kya larki baap ki ijazat ke baghair shadi kar sakti hai?",
+      "tags": [
+        "nikah",
+        "wali"
+      ]
+    },
+    {
+      "t": 2452,
+      "q_en": "Is casting evil glances (bad-nazri) a minor sin?",
+      "q_ur": "کیا بد نظری چھوٹا گناہ ہے؟",
+      "q_ar": "هل إطلاق البصر والنظر المحرم من الصغائر؟",
+      "q_rom": "Kya bad-nazri chota gunah hai?",
+      "tags": [
+        "sin",
+        "gaze"
+      ]
+    },
+    {
+      "t": 2588,
+      "q_en": "Do hardships caused by sins go away after sincere Taubah?",
+      "q_ur": "کیا سچی توبہ سے گناہوں کی وجہ سے آنے والی مشکلات ختم ہو جاتی ہیں؟",
+      "q_ar": "هل تزول المصائب الناتجة عن الذنوب بالتوبة الصادقة؟",
+      "q_rom": "Kya sachi taubah se gunahon ki mushkilat khatam ho jati hain?",
+      "tags": [
+        "taubah",
+        "sin"
+      ]
+    },
+    {
+      "t": 2608,
+      "q_en": "How much Mahr should be set in marriage (minimum, maximum, and Sunnah)?",
+      "q_ur": "شادی میں کم سے کم اور زیادہ سے زیادہ مہر کتنا رکھنا چاہیے؟",
+      "q_ar": "كم مقدار المهر المسنون وأقله وأكثره في الزواج؟",
+      "q_rom": "Shadi mein mahr kitna rakhna chahiye?",
+      "tags": [
+        "mahr",
+        "nikah"
+      ]
+    },
+    {
+      "t": 2912,
+      "q_en": "Does the person who installs home Wi-Fi get sin if family members misuse it?",
+      "q_ur": "گھر میں وائی فائی لگوانے والے کو کیا دوسروں کے غلط استعمال کا گناہ ہوگا؟",
+      "q_ar": "هل يأثم من ركّب الإنترنت في البيت إذا أساء أهله استخدامه؟",
+      "q_rom": "Ghar mein wifi lagwane wale ko doosron ke ghalat istemal ka gunah hoga?",
+      "tags": [
+        "internet",
+        "sin"
+      ]
+    },
+    {
+      "t": 2968,
+      "q_en": "Can Nikah and Walimah be held on the same day?",
+      "q_ur": "کیا نکاح اور ولیمہ ایک ہی دن کرنا جائز ہے؟",
+      "q_ar": "هل يجوز إقامة النكاح والوليمة في يوم واحد؟",
+      "q_rom": "Kya nikah aur walimah ek hi din karna jaiz hai?",
+      "tags": [
+        "nikah",
+        "walimah"
+      ]
+    },
+    {
+      "t": 3235,
+      "q_en": "Ruling on attending and eating at a wedding where music is played",
+      "q_ur": "جس شادی میں میوزک اور گانے چل رہے ہوں وہاں شرکت اور کھانے کا حکم",
+      "q_ar": "حكم حضور حفل زفاف فيه موسيقى والأكل منه",
+      "q_rom": "Jis shadi mein music ho wahan shirkat aur khane ka hukm",
+      "tags": [
+        "wedding",
+        "music"
+      ]
+    },
+    {
+      "t": 3516,
+      "q_en": "Is a father's Hajj sufficient for his children, or must they go without his permission?",
+      "q_ur": "کیا باپ کا حج اولاد کے لیے کافی ہے اور کیا والد کی اجازت کے بغیر فرض حج کیا جا سکتا ہے؟",
+      "q_ar": "هل يكفي حج الأب عن أولاده وهل يحج الابن دون إذن والده؟",
+      "q_rom": "Kya baap ka hajj aulad ke liye kafi hai aur walid ki ijazat ke baghair hajj?",
+      "tags": [
+        "hajj",
+        "parents"
+      ]
+    },
+    {
+      "t": 3606,
+      "q_en": "Must women wear white clothes and scarf for Umrah?",
+      "q_ur": "کیا عمرہ میں خواتین کے لیے سفید لباس اور اسکارف پہننا ضروری ہے؟",
+      "q_ar": "هل يجب على النساء لبس اللون الأبيض في العمرة؟",
+      "q_rom": "Kya umrah mein khawateen ke liye safed libas zaroori hai?",
+      "tags": [
+        "umrah",
+        "women"
+      ]
+    },
+    {
+      "t": 3658,
+      "q_en": "Is verbal intention (Niyyah) necessary for Salah or is heart intention sufficient?",
+      "q_ur": "کیا نماز کی نیت زبان سے کرنا ضروری ہے یا دل میں کافی ہے؟",
+      "q_ar": "هل التلفظ بالنية في الصلاة واجب أم تكفي نية القلب؟",
+      "q_rom": "Kya namaz ki niyat zuban se zaroori hai ya dil mein kafi hai?",
+      "tags": [
+        "salah",
+        "niyyah"
+      ]
+    },
+    {
+      "t": 3724,
+      "q_en": "What to recite in Witr if Dua-e-Qunoot is not memorized?",
+      "q_ur": "اگر وتر میں دعائے قنوت یاد نہ ہو تو کیا پڑھیں؟",
+      "q_ar": "ماذا يقرأ في الوتر من لا يحفظ دعاء القنوت؟",
+      "q_rom": "Agar witr mein dua-e-qunoot yaad na ho to kya parhein?",
+      "tags": [
+        "witr",
+        "salah"
+      ]
+    },
+    {
+      "t": 3788,
+      "q_en": "Ruling on debit card shopping discounts from interest-based vs Islamic banks",
+      "q_ur": "سودی اور اسلامی بینک کے ڈیبٹ کارڈ سے خریداری پر ڈسکاؤنٹ کا حکم",
+      "q_ar": "حكم الخصم عند الشراء ببطاقة الخصم من بنك ربوي مقابل بنك إسلامي",
+      "q_rom": "Debit card se kharidari par discount ka hukm",
+      "tags": [
+        "riba",
+        "banking"
+      ]
+    },
+    {
+      "t": 3832,
+      "q_en": "Was the religion of all previous prophets Islam?",
+      "q_ur": "کیا نبی کریم صلی اللہ علیہ وسلم سے پہلے تمام انبیاء کا مذہب اسلام تھا؟",
+      "q_ar": "هل كان دين جميع الأنبياء السابقين هو الإسلام؟",
+      "q_rom": "Kya tamam anbiya ka mazhab Islam tha?",
+      "tags": [
+        "aqeedah",
+        "prophets"
+      ]
+    },
+    {
+      "t": 4002,
+      "q_en": "Can a husband borrow wife's Mahr without consent and who owns Mahr after divorce?",
+      "q_ur": "کیا شوہر بیوی کی مرضی کے بغیر مہر لے سکتا ہے اور طلاق کے بعد مہر کس کا ہوگا؟",
+      "q_ar": "هل يجوز للزوج أخذ مهر زوجته دون رضاها ولمن يكون المهر بعد الطلاق؟",
+      "q_rom": "Kya shohar biwi ki marzi ke baghair mahr le sakta hai aur talaq ke baad mahr kiska?",
+      "tags": [
+        "mahr",
+        "talaq"
+      ]
+    },
+    {
+      "t": 4114,
+      "q_en": "Is erasing Hadith written with chalk on a madrasa blackboard sinful?",
+      "q_ur": "مدرسے کے بلیک بورڈ پر حدیث لکھ کر مٹانا کیا گناہ ہے؟",
+      "q_ar": "هل مسح الحديث المكتوب بالطباشير على السبورة إثم؟",
+      "q_rom": "Blackboard par hadith likh kar mitana kya gunah hai?",
+      "tags": [
+        "hadith",
+        "etiquette"
+      ]
+    },
+    {
+      "t": 4176,
+      "q_en": "Why are Muslims currently in decline while non-Muslims dominate the world?",
+      "q_ur": "مسلمان دین حق پر ہونے کے باوجود آج زوال کا شکار کیوں ہیں؟",
+      "q_ar": "لماذا يعيش المسلمون في تراجع رغم كونهم على الحق؟",
+      "q_rom": "Musalman aaj zawal ka shikar kyun hain?",
+      "tags": [
+        "ummah",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 4506,
+      "q_en": "Limits of marital intimacy during menstruation (Hayd)",
+      "q_ur": "ایامِ حیض میں بیوی کے قریب جانے کی شرعی حد کیا ہے؟",
+      "q_ar": "ما حدود الاستمتاع بالزوجة أثناء الحيض؟",
+      "q_rom": "Ayyam-e-haiz mein biwi ke qareeb jane ki shari had kya hai?",
+      "tags": [
+        "hayd",
+        "marriage"
+      ]
+    },
+    {
+      "t": 4542,
+      "q_en": "Ruling on women wearing colorful or decorative burqas",
+      "q_ur": "خواتین کا رنگین اور بھڑکیلے برقعے پہننے کا حکم",
+      "q_ar": "حكم لبس النساء للعباءات والبراقع الملونة والمزينة",
+      "q_rom": "Khawateen ka rangeen burqa pehanne ka hukm",
+      "tags": [
+        "purdah",
+        "women"
+      ]
+    },
+    {
+      "t": 4666,
+      "q_en": "Can women pray Salah according to calendar timetable without waiting for Adhan?",
+      "q_ur": "کیا خواتین اذان کا انتظار کیے بغیر نقشے کے مطابق وقت داخل ہونے پر نماز پڑھ سکتی ہیں؟",
+      "q_ar": "هل يجوز للنساء الصلاة بمجرد دخول الوقت دون انتظار الأذان؟",
+      "q_rom": "Kya khawateen azan se pehle waqt dakhil hone par namaz parh sakti hain?",
+      "tags": [
+        "salah",
+        "women"
+      ]
+    },
+    {
+      "t": 4726,
+      "q_en": "Ruling on distributing dates and tasbihs after Hajj or Umrah",
+      "q_ur": "حج یا عمرے کے بعد کھجور اور تسبیح بانٹنے کی رسم کا حکم",
+      "q_ar": "حكم توزيع التمر والسبح بعد العودة من الحج والعمرة",
+      "q_rom": "Hajj umrah ke baad khajoor aur tasbih bantne ka hukm",
+      "tags": [
+        "hajj",
+        "umrah"
+      ]
+    },
+    {
+      "t": 4812,
+      "q_en": "Ruling on praying Salah on a chair",
+      "q_ur": "کرسی پر بیٹھ کر نماز پڑھنے کا شرعی حکم",
+      "q_ar": "حكم الصلاة على الكرسي في الإسلام",
+      "q_rom": "Kursi par namaz parhne ka shari hukm",
+      "tags": [
+        "salah",
+        "mazur"
+      ]
+    },
+    {
+      "t": 4980,
+      "q_en": "Is running a filtered/refined water business permissible in Islam?",
+      "q_ur": "کیا پانی کو ریفائن کر کے بیچنے کا کاروبار جائز ہے؟",
+      "q_ar": "هل يجوز بيع الماء المصفى والمكرر والتجارة فيه؟",
+      "q_rom": "Kya pani ko refine kar ke bechne ka karobar jaiz hai?",
+      "tags": [
+        "trade",
+        "business"
+      ]
+    }
+  ]
+}

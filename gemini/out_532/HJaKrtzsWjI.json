@@ -1,0 +1,634 @@
+{
+  "video_id": "HJaKrtzsWjI",
+  "url": "https://www.youtube.com/watch?v=HJaKrtzsWjI",
+  "duration_sec": 4849,
+  "chapters": [
+    {
+      "t": 10,
+      "q_en": "Does a maternal granddaughter inherit from her maternal grandfather's house?",
+      "q_ur": "کیا نانا کی وراثت میں نواسی کا حصہ ہوتا ہے؟",
+      "q_ar": "هل ترث الحفيدة من بنت في ميراث جدها لأمها؟",
+      "q_rom": "Kya nana ki wirasat mein nawasi ka hissa hota hai?",
+      "tags": [
+        "inheritance",
+        "miras"
+      ]
+    },
+    {
+      "t": 88,
+      "q_en": "Is a deceased grandfather's government pension permissible for his widowed daughter?",
+      "q_ur": "کیا مرحوم نانا کی سرکاری پینشن بیوہ خالہ کے لیے جائز ہے؟",
+      "q_ar": "هل يجوز للابنة الأرملة أخذ معاش والدها التقاعدي بعد وفاته؟",
+      "q_rom": "Kya marhoom nana ki pension bewa khala ke liye jaiz hai?",
+      "tags": [
+        "pension",
+        "inheritance"
+      ]
+    },
+    {
+      "t": 138,
+      "q_en": "How to deal with wealthy neighbors who constantly borrow and break household items?",
+      "q_ur": "اگر صاحبِ حیثیت ہمسائے بار بار چیزیں مانگ کر تنگ کریں تو کیا کریں؟",
+      "q_ar": "كيف التعامل مع الجيران الأثرياء الذين يستعيرون الأغراض باستمرار ويتلفونها؟",
+      "q_rom": "Agar hamsaye bar bar cheezein mang kar tang karein to kya karein?",
+      "tags": [
+        "neighbors",
+        "ethics"
+      ]
+    },
+    {
+      "t": 196,
+      "q_en": "Should we accept a marriage proposal from someone working in an interest-based bank?",
+      "q_ur": "سودی بینک میں ملازمت کرنے والے کا رشتہ قبول کرنے کا حکم",
+      "q_ar": "حكم قبول خطبة من يعمل في بنك ربوي",
+      "q_rom": "Soodi bank mein job karne wale ka rishta qabool karne ka hukm",
+      "tags": [
+        "riba",
+        "nikah"
+      ]
+    },
+    {
+      "t": 244,
+      "q_en": "Is eating at a house where haram/interest income comes in permissible?",
+      "q_ur": "جس گھر میں حرام یا سودی آمدن آتی ہو وہاں کھانا پینا جائز ہے؟",
+      "q_ar": "هل يجوز الأكل في بيت يدخله مال حرام أو ربوي؟",
+      "q_rom": "Jis ghar mein haram ya soodi amdan aati ho wahan khana peena jaiz hai?",
+      "tags": [
+        "halal-haram",
+        "food"
+      ]
+    },
+    {
+      "t": 288,
+      "q_en": "Is calling the beard ugly considered Kufr?",
+      "q_ur": "کیا داڑھی کو برا کہنا کفر ہے؟",
+      "q_ar": "هل القول بأن اللحية تجعل الإنسان قبيحاً يُعد كفراً؟",
+      "q_rom": "Kya darhi ko bura kehna kufr hai?",
+      "tags": [
+        "beard",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 328,
+      "q_en": "Is lying permissible to protect someone's feelings (Tawriyah vs lying)?",
+      "q_ur": "کیا کسی کا دل رکھنے کے لیے جھوٹ بولنا جائز ہے؟",
+      "q_ar": "هل يجوز الكذب لمراعاة مشاعر الآخرين أم التورية؟",
+      "q_rom": "Kya kisi ka dil rakhne ke liye jhoot bolna jaiz hai?",
+      "tags": [
+        "lying",
+        "ethics"
+      ]
+    },
+    {
+      "t": 378,
+      "q_en": "What if Adhan was not given in a newborn's ear and the child is now 8 years old?",
+      "q_ur": "پیدائش پر بچے کے کان میں اذان نہ دی گئی ہو اور بچہ 8 سال کا ہو گیا ہو تو کیا کریں؟",
+      "q_ar": "ماذا يُفعل إذا لم يُؤذّن في أذن المولود وأصبح عمره ثماني سنوات؟",
+      "q_rom": "Bache ke kaan mein azan na di gayi ho aur bacha 8 saal ka ho jaye?",
+      "tags": [
+        "adhan",
+        "newborn"
+      ]
+    },
+    {
+      "t": 398,
+      "q_en": "Is listening to Quran recitation online on a mobile phone rewarding?",
+      "q_ur": "کیا موبائل پر آن لائن قرآن کی تلاوت سننے سے ثواب ملتا ہے؟",
+      "q_ar": "هل الاستماع لتلاوة القرآن عبر الهاتف المحمول مأجور؟",
+      "q_rom": "Kya mobile par online quran ki tilawat sunne se sawab milta hai?",
+      "tags": [
+        "quran",
+        "virtue"
+      ]
+    },
+    {
+      "t": 412,
+      "q_en": "Can voluntary (Nafl) prayers be offered before Fajr prayer after dawn?",
+      "q_ur": "کیا فجر کی نماز سے پہلے صبح صادق کے بعد نوافل پڑھ سکتے ہیں؟",
+      "q_ar": "هل يجوز صلاة النوافل بعد طلوع الفجر وقبل صلاة الفجر؟",
+      "q_rom": "Kya fajr ki namaz se pehle nawafil parh sakte hain?",
+      "tags": [
+        "salah",
+        "fajr"
+      ]
+    },
+    {
+      "t": 470,
+      "q_en": "Ruling on doing morning and evening adhkar while walking or doing chores",
+      "q_ur": "چلتے پھرتے یا کام کاج کے دوران صبح و شام کے اذکار کرنے کا حکم",
+      "q_ar": "حكم قراءة أذكار الصباح والمساء أثناء المشي أو أعمال المنزل",
+      "q_rom": "Chalte phirte subah o sham ke azkar karne ka hukm",
+      "tags": [
+        "dhikr",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 688,
+      "q_en": "Is praying in a room where dolls and teddy bears are locked in a cupboard valid?",
+      "q_ur": "جس کمرے میں گڑیا اور بھالو لاکر میں بند ہوں وہاں نماز پڑھنے کا حکم",
+      "q_ar": "حكم الصلاة في غرفة فيها دمى محبوسة داخل خزانة",
+      "q_rom": "Jis kamre mein guriya aur bhalu locker mein band hon wahan namaz ka hukm",
+      "tags": [
+        "salah",
+        "toys"
+      ]
+    },
+    {
+      "t": 718,
+      "q_en": "Sunnah of staying at the grave to make Dua after burial",
+      "q_ur": "میت کو دفنانے کے بعد قبر پر کچھ دیر ٹھہر کر دعا مانگنے کا شرعی حکم",
+      "q_ar": "حكم المكوث عند القبر بعد الدفن للدعاء للميت",
+      "q_rom": "Mayyit ko dafnane ke baad qabar par kuch der thehar kar dua karne ka hukm",
+      "tags": [
+        "janazah",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 772,
+      "q_en": "Can we eat at the invitation of someone who started a business with an interest loan?",
+      "q_ur": "سودی قرض لے کر کاروبار کرنے والے کی دعوت کھانے کا حکم",
+      "q_ar": "هل يجوز الأكل من دعوة من بدأ تجارته بقرض ربوي؟",
+      "q_rom": "Soodi qarz le kar karobar karne wale ki dawat khane ka hukm",
+      "tags": [
+        "riba",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 812,
+      "q_en": "What is a halal vs haram legal stratagem (Heelah) in Islam?",
+      "q_ur": "کون سا حیلہ جائز ہے اور کون سا حیلہ حرام ہے؟",
+      "q_ar": "ما الفرق بين الحيلة الشرعية الجائزة والحيلة المحرمة؟",
+      "q_rom": "Kaun sa heelah jaiz hai aur kaun sa haram hai?",
+      "tags": [
+        "fiqh",
+        "heelah"
+      ]
+    },
+    {
+      "t": 1024,
+      "q_en": "Is a math teacher sinful for teaching interest (riba) word problems to students?",
+      "q_ur": "ریاضی کے استاد کا بچوں کو سود کے سوالات پڑھانے کا حکم",
+      "q_ar": "هل يأثم معلم الرياضيات بتدريس مسائل الفوائد الربوية للطلاب؟",
+      "q_rom": "Math teacher ka bachon ko sood ke sawalat parhane ka hukm",
+      "tags": [
+        "riba",
+        "education"
+      ]
+    },
+    {
+      "t": 1098,
+      "q_en": "Foster relationship (Rada'at) ruling: marrying one's foster maternal aunt",
+      "q_ur": "رضاعی رشتے: کیا رضاعی خالہ سے نکاح جائز ہے؟",
+      "q_ar": "أحكام الرضاعة: هل يجوز الزواج من الخالة من الرضاعة؟",
+      "q_rom": "Razai rishte kya razai khala se nikah jaiz hai?",
+      "tags": [
+        "radaat",
+        "nikah"
+      ]
+    },
+    {
+      "t": 1230,
+      "q_en": "Ruling on reciting poetry that contains an oath by other than Allah",
+      "q_ur": "اشعار میں غیر اللہ کی قسم والے الفاظ پڑھنے کا حکم",
+      "q_ar": "حكم قراءة أبيات شعرية تحتوي على الحلف بغير الله",
+      "q_rom": "Ashaar mein ghairullah ki qasam wale alfaz parhne ka hukm",
+      "tags": [
+        "oath",
+        "poetry"
+      ]
+    },
+    {
+      "t": 1286,
+      "q_en": "How to deal with ill-mannered housemates or relatives who refuse to change?",
+      "q_ur": "ساتھ رہنے والوں کی بد اخلاقی سے تنگ ہوں تو کیا کریں؟",
+      "q_ar": "كيف التعامل مع سوء أخلاق من يسكن معك إذا لم يتغيروا؟",
+      "q_rom": "Sath rehne walon ki bad-akhlaqi se tang hon to kya karein?",
+      "tags": [
+        "ethics",
+        "family"
+      ]
+    },
+    {
+      "t": 1306,
+      "q_en": "Can a non-Muslim serve as a witness in a Muslim Nikah?",
+      "q_ur": "کیا مسلمان کے نکاح میں غیر مسلم کو گواہ بنایا جا سکتا ہے؟",
+      "q_ar": "هل يجوز جعل غير المسلم شاهداً في عقد النكاح؟",
+      "q_rom": "Kya musalman ke nikah mein ghair muslim ko gawah banaya ja sakta hai?",
+      "tags": [
+        "nikah",
+        "witness"
+      ]
+    },
+    {
+      "t": 1350,
+      "q_en": "Is intimacy with one's wife considered zina if Mahr has not been paid?",
+      "q_ur": "بیوی کو حق مہر نہ دیا ہو تو کیا ہمبستری زنا کے حکم میں ہے؟",
+      "q_ar": "هل معاشرة الزوجة قبل دفع المهر تُعد في حكم الزنا؟",
+      "q_rom": "Biwi ko mahr na diya ho to kya hambistari zina ke hukm mein hai?",
+      "tags": [
+        "mahr",
+        "nikah"
+      ]
+    },
+    {
+      "t": 1408,
+      "q_en": "Must prayers offered while clean-shaven be repeated after growing a beard?",
+      "q_ur": "کیا بغیر داڑھی کے پڑھی گئی نمازیں داڑھی رکھ کر لوٹانا واجب ہے؟",
+      "q_ar": "هل يجب إعادة الصلوات التي صلاها الرجل وهو حليق اللحية؟",
+      "q_rom": "Kya baghair darhi ke parhi gayi namazein dobara parhna wajib hai?",
+      "tags": [
+        "salah",
+        "beard"
+      ]
+    },
+    {
+      "t": 1446,
+      "q_en": "How to strengthen a weak heart and overcome anxiety in crowds?",
+      "q_ur": "کمزور دل کو مضبوط کرنے اور مجمعے میں گھبراہٹ دور کرنے کا طریقہ",
+      "q_ar": "كيف يقوي المسلم قلبه ويتغلب على القلق في الأماكن المزدحمة؟",
+      "q_rom": "Kamzor dil ko mazboot karne aur ghabrahat door karne ka tareeqa",
+      "tags": [
+        "health",
+        "advice"
+      ]
+    },
+    {
+      "t": 1522,
+      "q_en": "Is a vow (Mannat) to name a newborn son Muhammad binding?",
+      "q_ur": "بیٹے کا نام محمد رکھنے کی نذر (منت) ماننے کا حکم",
+      "q_ar": "هل ينعقد نذر تسمية المولود باسم محمد؟",
+      "q_rom": "Bete ka naam Muhammad rakhne ki mannat manne ka hukm",
+      "tags": [
+        "nadhr",
+        "naming"
+      ]
+    },
+    {
+      "t": 1564,
+      "q_en": "Can Mu'awwidhat be recited for protection from magic in a state of impurity?",
+      "q_ur": "کیا جادو سے حفاظت کے لیے ناپاکی کی حالت میں معوذتین پڑھ سکتے ہیں؟",
+      "q_ar": "هل تجوز قراءة المعوذات للرقية من السحر على غير طهارة؟",
+      "q_rom": "Kya jadoo se hifazat ke liye napaki ki halat mein muawizat parh sakte hain?",
+      "tags": [
+        "ruqyah",
+        "taharah"
+      ]
+    },
+    {
+      "t": 1636,
+      "q_en": "Ruling on wife and children eating from a husband's mostly haram income",
+      "q_ur": "شوہر کی کمائی حرام ہو تو بیوی بچوں کے کھانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم أكل الزوجة والأولاد من كسب الزوج الحرام؟",
+      "q_rom": "Shohar ki kamai haram ho to biwi bachon ke khane ka kya hukm hai?",
+      "tags": [
+        "halal-haram",
+        "family"
+      ]
+    },
+    {
+      "t": 1670,
+      "q_en": "Which women can visit a woman in Iddat and what are the rules of Iddat?",
+      "q_ur": "عدت کے دوران کن خواتین کا سامنے آنا منع ہے اور عدت کی پابندیاں",
+      "q_ar": "ما هي ضوابط العدة وهل يمنع دخول النساء على المعتدة؟",
+      "q_rom": "Iddat ke dauran kin aurton ka samne aana mana hai aur iddat ki pabandiyan",
+      "tags": [
+        "iddat",
+        "women"
+      ]
+    },
+    {
+      "t": 1712,
+      "q_en": "Is business income halal if started with purely haram money?",
+      "q_ur": "حرام پیسوں سے کاروبار شروع کیا جائے تو کیا آمدنی حلال ہوگی؟",
+      "q_ar": "هل أرباح التجارة التي بدأت بمال حرام خالص حلال أم حرام؟",
+      "q_rom": "Haram paison se karobar shuru kiya jaye to kya amdan halal hogi?",
+      "tags": [
+        "halal-income",
+        "business"
+      ]
+    },
+    {
+      "t": 1760,
+      "q_en": "Does saying 'I do not want to keep her' during a fight cause divorce?",
+      "q_ur": "لڑائی میں 'میں بیوی کو نہیں رکھنا چاہتا' کہنے سے کیا طلاق ہو جائے گی؟",
+      "q_ar": "هل يقع الطلاق بقول الزوج لا أريد إبقاءها أثناء الشجار؟",
+      "q_rom": "Larai mein main biwi ko nahi rakhna chahta kehne se kya talaq ho jayegi?",
+      "tags": [
+        "talaq",
+        "divorce"
+      ]
+    },
+    {
+      "t": 1784,
+      "q_en": "Is leasing agricultural land for a share of the crop (Muzara'ah) permissible in Hanafi fiqh?",
+      "q_ur": "کیا کھیتی کے لیے زمین آدھی پیداوار (مزارعت) پر دینا جائز ہے؟",
+      "q_ar": "هل تجوز المزارعة وإيجار الأرض الزراعية بنسبة من المحصول في الفقه الحنفي؟",
+      "q_rom": "Kya kheti par zameen aadhi paidawar par dena jaiz hai?",
+      "tags": [
+        "agriculture",
+        "muamalat"
+      ]
+    },
+    {
+      "t": 1876,
+      "q_en": "Can a married woman pray in Tahajjud to marry her former love before Rukhsati?",
+      "q_ur": "نکاح کے بعد رخصتی سے پہلے پرانی محبت سے شادی کی دعا مانگنے کا حکم",
+      "q_ar": "حكم دعاء المعقود عليها قبل الدخول بالزواج من حبيبها السابق",
+      "q_rom": "Nikah ke baad purani mohabbat ke liye dua mangne ka hukm",
+      "tags": [
+        "nikah",
+        "dua"
+      ]
+    },
+    {
+      "t": 1936,
+      "q_en": "How to send Salam upon Prophet Muhammad (PBUH)?",
+      "q_ur": "رسول اللہ صلی اللہ علیہ وسلم پر سلام بھیجنے کا مسنون طریقہ کیا ہے؟",
+      "q_ar": "ما هي الصيغة المسنونة للسلام على النبي صلى الله عليه وسلم؟",
+      "q_rom": "Huzoor SAW par salam bhejne ka masnoon tareeqa kya hai?",
+      "tags": [
+        "durood",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 2008,
+      "q_en": "Is Nikah valid if bride appoints groom as her Wakeel over the phone before two witnesses?",
+      "q_ur": "فون پر لڑکی کا لڑکے کو اپنا وکیل بنا کر دو گواہوں کے سامنے نکاح کرنے کا حکم",
+      "q_ar": "هل يصح النكاح إذا وكلت الفتاة الخاطب عبر الهاتف بحضور شاهدين؟",
+      "q_rom": "Phone par larke ko wakeel bana kar nikah karne ka hukm",
+      "tags": [
+        "nikah",
+        "wali"
+      ]
+    },
+    {
+      "t": 2060,
+      "q_en": "Is gender reassignment / sex change permissible in Islam?",
+      "q_ur": "کیا اسلام میں جنس تبدیل کرانا (جینڈر چینج) جائز ہے؟",
+      "q_ar": "هل يجوز تغيير الجنس في الإسلام؟",
+      "q_rom": "Kya Islam mein jins tabdeel karana jaiz hai?",
+      "tags": [
+        "halal-haram",
+        "medical"
+      ]
+    },
+    {
+      "t": 2126,
+      "q_en": "Is visiting shrines (mazars) and getting taweez during hardships permissible?",
+      "q_ur": "پریشانی کے وقت مزاروں پر جانا اور تعویذ لینا کیسا ہے؟",
+      "q_ar": "حكم الذهاب إلى الأضرحة وأخذ التمائم عند الشدائد",
+      "q_rom": "Pareshani ke waqt mazaron par jana aur taweez lena kaisa hai?",
+      "tags": [
+        "aqeedah",
+        "taweez"
+      ]
+    },
+    {
+      "t": 2202,
+      "q_en": "Islamic ruling on a Muslim woman marrying a Hindu or non-Muslim man",
+      "q_ur": "مسلمان خاتون کا ہندو یا غیر مسلم مرد سے نکاح کرنے کا شرعی حکم",
+      "q_ar": "حكم زواج المرأة المسلمة من رجل هندوسي أو غير مسلم",
+      "q_rom": "Muslim khatoon ka hindu ya ghair muslim mard se nikah ka hukm",
+      "tags": [
+        "nikah",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 2788,
+      "q_en": "Conditions for a Muslim man marrying a woman from the People of the Book",
+      "q_ur": "مسلمان مرد کا اہلِ کتاب (عیسائی یا یہودی) عورت سے شادی کی شرائط",
+      "q_ar": "شروط زواج الرجل المسلم من امرأة كتابية",
+      "q_rom": "Musalman mard ki ahle kitab aurat se shadi ki sharait",
+      "tags": [
+        "nikah",
+        "non-muslims"
+      ]
+    },
+    {
+      "t": 3038,
+      "q_en": "Is Wudu and Ghusl valid with artificial/fake nails?",
+      "q_ur": "کیا نقلی ناخنوں کے ساتھ وضو اور غسل ہو جاتا ہے؟",
+      "q_ar": "هل يصح الوضوء والغسل مع الأظافر الاصطناعية؟",
+      "q_rom": "Kya naqli nakhun par wuzu aur ghusl ho jata hai?",
+      "tags": [
+        "wudu",
+        "ghusl"
+      ]
+    },
+    {
+      "t": 3080,
+      "q_en": "How much Mahr should be fixed in marriage?",
+      "q_ur": "شادی میں حق مہر کتنا رکھنا چاہیے؟",
+      "q_ar": "كم ينبغي أن يكون مقدار المهر في الزواج؟",
+      "q_rom": "Shadi mein kitna mahr rakhna chahiye?",
+      "tags": [
+        "mahr",
+        "nikah"
+      ]
+    },
+    {
+      "t": 3166,
+      "q_en": "Is treating an illness by applying pigeon blood permissible?",
+      "q_ur": "بیماری میں کبوتر کے خون سے علاج کرنے کا شرعی حکم",
+      "q_ar": "هل يجوز التداوي بوضع دم الحمام على موضع المرض؟",
+      "q_rom": "Bimari mein kabootar ke khoon se ilaj karne ka hukm",
+      "tags": [
+        "medical",
+        "taharah"
+      ]
+    },
+    {
+      "t": 3218,
+      "q_en": "Is making Dua to the deceased at a grave Shirk?",
+      "q_ur": "قبر والے سے دعا مانگنا کیا شرک ہے؟",
+      "q_ar": "هل الدعاء من صاحب القبر شرك أم حرام؟",
+      "q_rom": "Qabar wale se dua mangna kya shirk hai?",
+      "tags": [
+        "aqeedah",
+        "shirk"
+      ]
+    },
+    {
+      "t": 3530,
+      "q_en": "Can a woman resume plucking eyebrows if they look strange after stopping?",
+      "q_ur": "آئی برو بنانا چھوڑنے کے بعد چہرہ عجیب لگے تو کیا دوبارہ بنا سکتے ہیں؟",
+      "q_ar": "هل يجوز للمرأة العودة لنتف الحواجب إذا بدا شكلها غريباً بعد التوقف؟",
+      "q_rom": "Eyebrow banana chorne ke baad chehra ajeeb lage to kya karein?",
+      "tags": [
+        "women",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 3590,
+      "q_en": "Must prayers offered in a state of obligatory Ghusl out of ignorance be repeated?",
+      "q_ur": "فرض غسل کا علم نہ ہونے کی وجہ سے صرف وضو سے پڑھی گئی نمازوں کا حکم",
+      "q_ar": "هل يجب قضاء الصلوات التي صُليت بوضوء فقط جهلاً بوجوب الغسل؟",
+      "q_rom": "Farz ghusl ka ilm na hone ki wajah se parhi gayi namazon ka hukm",
+      "tags": [
+        "ghusl",
+        "qaza"
+      ]
+    },
+    {
+      "t": 3636,
+      "q_en": "Can a person perform Tayammum after fever out of fear that Wudu will bring it back?",
+      "q_ur": "بخار دوبارہ چڑھنے کے خوف سے وضو کے بجائے تیمم کرنے کا حکم",
+      "q_ar": "هل يجوز التيمم بعد زوال الحمى خوفاً من عودتها بالوضوء؟",
+      "q_rom": "Bukhar ke khauf se wuzu ke bajaye tayammum karne ka hukm",
+      "tags": [
+        "tayammum",
+        "wudu"
+      ]
+    },
+    {
+      "t": 3704,
+      "q_en": "Proper Islamic method of purifying impure clothes with detergent and running tap water",
+      "q_ur": "سرف اور نلکے کے بہتے پانی سے ناپاک کپڑے پاک کرنے کا شرعی طریقہ",
+      "q_ar": "الطريقة الشرعية لتطهير الثياب المتنجسة بالمنظفات والماء الجاري",
+      "q_rom": "Surf aur nalke ke pani se napak kapre pak karne ka shari tareeqa",
+      "tags": [
+        "taharah",
+        "najasa"
+      ]
+    },
+    {
+      "t": 3816,
+      "q_en": "Is backbiting an oppressive ruler or a non-Muslim permissible?",
+      "q_ur": "کیا ظالم حکمران یا غیر مسلم کی غیبت کرنا جائز ہے؟",
+      "q_ar": "هل تجوز غيبة الحاكم الظالم أو غير المسلم؟",
+      "q_rom": "Kya zalim hukmaran ya ghair muslim ki gheebat jaiz hai?",
+      "tags": [
+        "backbiting",
+        "ethics"
+      ]
+    },
+    {
+      "t": 3890,
+      "q_en": "Ghusl and Wudu rulings for pierced ears with earrings and hair clips/ponytails",
+      "q_ur": "کانوں میں بالیاں اور بالوں میں کلپ یا پونی لگی ہو تو وضو اور غسل کا حکم",
+      "q_ar": "حكم الوضوء والغسل مع الأقراط في الأذنين ومشابك الشعر",
+      "q_rom": "Kanon mein baliyan aur balon mein clip lagi ho to wuzu aur ghusl ka hukm",
+      "tags": [
+        "wudu",
+        "ghusl"
+      ]
+    },
+    {
+      "t": 3960,
+      "q_en": "Husband died 3 days after giving 1 revocable divorce: is she still his wife?",
+      "q_ur": "ایک طلاقِ رجعی کے تین دن بعد شوہر کا انتقال ہو گیا تو کیا نکاح باقی تھا؟",
+      "q_ar": "توفي الزوج بعد ثلاثة أيام من طلقة رجعية فهل بقيت زوجته؟",
+      "q_rom": "Ek talaq ke teen din baad shohar ka inteqal ho gaya to kya hukm?",
+      "tags": [
+        "talaq",
+        "iddat"
+      ]
+    },
+    {
+      "t": 4044,
+      "q_en": "Advice for a wife whose husband has homosexual tendencies and no interest in women",
+      "q_ur": "اگر شوہر کو عورتوں میں دلچسپی نہ ہو اور ہم جنس پرستی میں مبتلا ہو تو بیوی کیا کرے؟",
+      "q_ar": "نصيحة للزوجة التي يميل زوجها للمثلية ولا يرغب في النساء",
+      "q_rom": "Agar shohar ko aurton mein dilchaspi na ho to biwi kya kare?",
+      "tags": [
+        "marriage",
+        "divorce"
+      ]
+    },
+    {
+      "t": 4270,
+      "q_en": "Validity of triple divorce given over the phone without written documentation",
+      "q_ur": "فون پر دی گئی تین طلاقوں کا حکم جب تحریری کاغذات نہ ہوں",
+      "q_ar": "حكم الطلاق الثلاث عبر الهاتف بدون توثيق كتابي",
+      "q_rom": "Phone par di gayi teen talaqon ka hukm jab tehreeri kaghzat na hon",
+      "tags": [
+        "talaq",
+        "divorce"
+      ]
+    },
+    {
+      "t": 4302,
+      "q_en": "Can a father stipulate the right of divorce (Tafweed-e-Talaq) for his daughter in Nikah?",
+      "q_ur": "کیا نکاح میں بیٹی کے لیے طلاق کا اختیار (تفویضِ طلاق) کی شرط لگائی جا سکتی ہے؟",
+      "q_ar": "هل يجوز اشتراط حق تفويض الطلاق للابنة في عقد النكاح؟",
+      "q_rom": "Kya nikah mein beti ke liye talaq ka ikhtiyar ki shart lagayi ja sakti hai?",
+      "tags": [
+        "nikah",
+        "talaq"
+      ]
+    },
+    {
+      "t": 4400,
+      "q_en": "Does the incomplete phrase 'Maine tumhein talaq' during a fight cause divorce?",
+      "q_ur": "نامکمل جملہ 'میں نے تمہیں طلاق' کہنے سے کیا طلاق واقع ہو جاتی ہے؟",
+      "q_ar": "هل يقع الطلاق بالعبارة الناقصة 'أنا طلقتك' دون إتمام الجملة؟",
+      "q_rom": "Namukammal jumla maine tumhein talaq kehne se kya talaq hogi?",
+      "tags": [
+        "talaq",
+        "divorce"
+      ]
+    },
+    {
+      "t": 4486,
+      "q_en": "Adopted child's obligations and inheritance rights between biological father and adoptive uncle",
+      "q_ur": "لے پالک اولاد کے لیے حقیقی باپ اور پالنے والے چچا کے حقوق اور وراثت کا حکم",
+      "q_ar": "حقوق وميراث الطفل المتبنى بين أبيه الحقيقي وعمه الذي رباه",
+      "q_rom": "Le-palak aulad ke liye haqeeqi baap aur palne wale chacha ke huqooq aur wirasat",
+      "tags": [
+        "inheritance",
+        "adoption"
+      ]
+    },
+    {
+      "t": 4598,
+      "q_en": "Do children suffer the consequences of their father's sins and injustice?",
+      "q_ur": "کیا باپ کی برائیوں اور ناانصافی کا وبال بچوں کو بھگتنا پڑتا ہے؟",
+      "q_ar": "هل يتحمل الأبناء عواقب ذنوب أبيهم وظلمه؟",
+      "q_rom": "Kya baap ki buraiyon ka wabal bachon ko bhugatna parta hai?",
+      "tags": [
+        "aqeedah",
+        "family"
+      ]
+    },
+    {
+      "t": 4702,
+      "q_en": "Authenticity of reciting specific Surahs (Yasin, Rahman, Waqi'ah, Mulk) after daily prayers",
+      "q_ur": "ہر نماز کے بعد مخصوص سورتیں (یاسین، رحمٰن، واقعہ، ملک) پڑھنے کی احادیث کی تحقیق",
+      "q_ar": "صحة أحاديث قراءة سور معينة بعد كل صلاة (يس، الرحمن، الواقعة، الملك)",
+      "q_rom": "Har namaz ke baad makhsoos suratein parhne ki ahadees ki tehqeeq",
+      "tags": [
+        "quran",
+        "hadith"
+      ]
+    },
+    {
+      "t": 4768,
+      "q_en": "Can Surah Al-Baqarah be recited over 10 days to gain its blessings?",
+      "q_ur": "کیا سورہ بقرہ کی برکت حاصل کرنے کے لیے اسے دس دن میں تقسیم کر کے پڑھ سکتے ہیں؟",
+      "q_ar": "هل يمكن قراءة سورة البقرة على مدار عشرة أيام لنيل بركتها؟",
+      "q_rom": "Kya Surah Baqarah ko 10 din mein taqseem kar ke parh sakte hain?",
+      "tags": [
+        "quran",
+        "virtue"
+      ]
+    },
+    {
+      "t": 4802,
+      "q_en": "Breaking a voluntary fast when invited to a meal to hide one's deed or please the host",
+      "q_ur": "دعوت کی وجہ سے نفلی روزہ توڑنے اور قضا کرنے کا حکم",
+      "q_ar": "حكم إفطار صيام التطوع عند الدعوة للطعام إكراماً للضيف أو إخفاءً للعمل",
+      "q_rom": "Dawat ki wajah se nafli roza torne aur qaza karne ka hukm",
+      "tags": [
+        "fasting",
+        "qaza"
+      ]
+    }
+  ]
+}

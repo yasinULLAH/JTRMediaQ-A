@@ -1,0 +1,331 @@
+{
+  "video_id": "rvXNE3nM9S4",
+  "url": "https://www.youtube.com/watch?v=rvXNE3nM9S4",
+  "duration_sec": 1895,
+  "chapters": [
+    {
+      "t": 384,
+      "q_en": "Can Taraweeh be split between after Isha and Tahajjud due to work, and is Taraweeh a mosque Sunnah or home prayer?",
+      "q_ur": "کیا ڈیوٹی کی وجہ سے تراویح کی کچھ رکعتیں عشاء کے ساتھ اور کچھ تہجد میں پڑھ سکتے ہیں، اور کیا تراویح مسجد کی سنت ہے؟",
+      "q_ar": "هل يجوز تقسيم صلاة التراويح بين بعد العشاء ووقت التهجد وهل التراويح سنة في المسجد أم في البيت؟",
+      "q_rom": "Kya duty ki wajah se taraweeh ki kuch rakaten isha aur kuch tahajjud mein parh sakte hain?",
+      "tags": [
+        "taraweeh",
+        "ramadan",
+        "namaz"
+      ]
+    },
+    {
+      "t": 518,
+      "q_en": "Is raising hands for individual dua after every Fard prayer permissible?",
+      "q_ur": "کیا ہر فرض نماز کے بعد ہاتھ اٹھا کر انفرادی دعا مانگنا درست ہے؟",
+      "q_ar": "هل يجوز رفع اليدين للدعاء الفردي بعد كل صلاة مفروضة؟",
+      "q_rom": "Kya har farz namaz ke baad haath utha kar infiradi dua mangna durust hai?",
+      "tags": [
+        "dua",
+        "namaz",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 574,
+      "q_en": "Is praying Salatul Tasbih in congregation permissible for women at home?",
+      "q_ur": "کیا خواتین کے لیے گھر میں صلاۃ التسبیح کی جماعت کروانا جائز ہے؟",
+      "q_ar": "هل تجوز صلاة التسابيح جماعة للنساء في البيت؟",
+      "q_rom": "Kya khawateen ke liye ghar mein salatul tasbih ki jamaat karwana jaiz hai?",
+      "tags": [
+        "salatul-tasbih",
+        "women",
+        "jamaat"
+      ]
+    },
+    {
+      "t": 636,
+      "q_en": "Does water entering the ears, nose, or eyes during Ghusl break the fast?",
+      "q_ur": "کیا روزے کی حالت میں غسل کرتے ہوئے کان، ناک یا آنکھ میں پانی جانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفسد الصوم بدخول الماء في الأذن أو الأنف أو العين أثناء الغسل؟",
+      "q_rom": "Kya roze ki halat mein ghusl karte hue kaan, naak ya aankh mein pani jane se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "ghusl",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 700,
+      "q_en": "Does applying medicated throat gel or paste during a fast break the fast?",
+      "q_ur": "کیا روزے کی حالت میں گلے کے اندر دوا یا جیل لگانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفسد الصوم بوضع دواء أو جل طبي داخل الحلق؟",
+      "q_rom": "Kya roze ki halat mein gale ke andar dawa ya gel lagane se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medicine",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 744,
+      "q_en": "Is using toothpaste for sudden toothache during Ramadan permissible?",
+      "q_ur": "کیا روزے میں اچانک دانت کے درد کی صورت میں ٹوتھ پیسٹ استعمال کرنا جائز ہے؟",
+      "q_ar": "هل يجوز استخدام معجون الأسنان أثناء الصيام عند ألم الأسنان المفاجئ؟",
+      "q_rom": "Kya roze mein achanak dant ke dard ki surat mein toothpaste istemal karna jaiz hai?",
+      "tags": [
+        "roza",
+        "toothpaste",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 788,
+      "q_en": "Does bleeding gums while using Miswak during a fast break the fast?",
+      "q_ur": "کیا روزے میں مسواک کرتے ہوئے دانتوں سے خون نکلنے پر روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفطر الصائم إذا خرج الدم من اللثة أثناء السواك؟",
+      "q_rom": "Kya roze mein miswak karte hue danton se khoon nikalne par roza toot jata hai?",
+      "tags": [
+        "roza",
+        "miswak",
+        "blood"
+      ]
+    },
+    {
+      "t": 826,
+      "q_en": "If a tired follower says 'Allahu Akbar' to signal the Imam to go into Ruku during Taraweeh, does it affect the Salah?",
+      "q_ur": "تراویح میں تھکاوٹ پر مقتدی کا امام کو رکوع کا اشارہ دینے کے لیے 'اللہ اکبر' کہنا نماز پر کیا اثر ڈالتا ہے؟",
+      "q_ar": "ما أثر قول المقتدي الله أكبر في التراويح لتنبيه الإمام على التعب والركوع؟",
+      "q_rom": "Taraweeh mein thakawat par muqtadi ka imam ko ruku ka ishara dene ke liye Allahu Akbar kehna kaisa hai?",
+      "tags": [
+        "taraweeh",
+        "namaz",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 946,
+      "q_en": "What is the ruling on mosque I'tikaf during COVID-19 lockdown restrictions?",
+      "q_ur": "کورونا لاک ڈاؤن کے حالات میں مسجد میں اعتکاف بیٹھنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم الاعتكاف في المسجد في ظل قيود وباء كورونا؟",
+      "q_rom": "Corona lockdown ke halat mein masjid mein itikaf baithne ka kya hukm hai?",
+      "tags": [
+        "itikaf",
+        "ramadan",
+        "lockdown"
+      ]
+    },
+    {
+      "t": 994,
+      "q_en": "Is doing Dhikr with Naswar (snuff) in the mouth permissible?",
+      "q_ur": "منہ میں نسوار رکھ کر ذکر و اذکار کرنا کیسا ہے؟",
+      "q_ar": "ما حكم الذكر مع وجود النسوار في الفم؟",
+      "q_rom": "Munh mein naswar rakh kar zikr o azkar karna kaisa hai?",
+      "tags": [
+        "dhikr",
+        "naswar",
+        "adab"
+      ]
+    },
+    {
+      "t": 1034,
+      "q_en": "Is clipping nails during a fast permissible?",
+      "q_ur": "کیا روزے کی حالت میں ناخن کاٹنا جائز ہے؟",
+      "q_ar": "هل يجوز قص الأظافر أثناء الصيام؟",
+      "q_rom": "Kya roze ki halat mein nakhun katna jaiz hai?",
+      "tags": [
+        "roza",
+        "nails",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1050,
+      "q_en": "Can Zakat be given to one's daughter, siblings, or relatives?",
+      "q_ur": "کیا بیٹی یا بہن بھائیوں کو زکوٰۃ دی جا سکتی ہے؟",
+      "q_ar": "هل يجوز إعطاء الزكاة للابنة أو الإخوة والأخوات؟",
+      "q_rom": "Kya beti ya behan bhaiyon ko zakat di ja sakti hai?",
+      "tags": [
+        "zakat",
+        "relatives",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1068,
+      "q_en": "Does using an inhaler or steam medicine during a fast break the fast?",
+      "q_ur": "کیا روزے کی حالت میں انہیلر یا سانس کی دوا استعمال کرنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفسد الصوم باستخدام بخاخ الربو أثناء النهار؟",
+      "q_rom": "Kya roze ki halat mein inhaler istemal karne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "inhaler",
+        "medical"
+      ]
+    },
+    {
+      "t": 1124,
+      "q_en": "Is giving Zakat to one's son-in-law (Damad) permissible?",
+      "q_ur": "کیا سسر کا اپنے مستحق داماد کو زکوٰۃ دینا جائز ہے؟",
+      "q_ar": "هل يجوز إعطاء الزكاة للصهْر (زوج الابنة) المستحق؟",
+      "q_rom": "Kya susar ka apne mustahiq damad ko zakat dena jaiz hai?",
+      "tags": [
+        "zakat",
+        "damad",
+        "relatives"
+      ]
+    },
+    {
+      "t": 1202,
+      "q_en": "Can Zakat be given to a struggling family that holds Rs. 50,000 in savings (above silver Nisab)?",
+      "q_ur": "اگر کسی غریب کے پاس پچاس ہزار روپے محفوظ ہوں تو کیا اسے زکوٰۃ دی جا سکتی ہے؟",
+      "q_ar": "هل يجوز إعطاء الزكاة لعائلة فقيرة تملك مبلغاً مدخراً يبلغ نصاب الفضة؟",
+      "q_rom": "Agar kisi ghareeb ke paas 50 hazar rupay mahfooz hon to kya use zakat di ja sakti hai?",
+      "tags": [
+        "zakat",
+        "nisab",
+        "eligibility"
+      ]
+    },
+    {
+      "t": 1286,
+      "q_en": "Is Zakat due on cows or buffaloes kept at home for milk?",
+      "q_ur": "کیا گھر میں دودھ کے لیے رکھی گئی گائے یا بھینسوں پر زکوٰۃ واجب ہوتی ہے؟",
+      "q_ar": "هل تجب الزكاة في الأبقار أو الجواميس المرباة في البيت للحليب؟",
+      "q_rom": "Kya ghar mein doodh ke liye rakhi gayi gaye ya bhainson par zakat wajib hoti hai?",
+      "tags": [
+        "zakat",
+        "livestock",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1296,
+      "q_en": "How are monthly bank loan installments deducted when calculating annual Zakat?",
+      "q_ur": "بینک قرض کی ماہانہ قسطیں زکوٰۃ کے حساب میں کیسے منہا کی جائیں گی؟",
+      "q_ar": "كيف تُخصم الأقساط الشهرية لقرض بنكي عند حساب الزكاة السنوية؟",
+      "q_rom": "Bank qarz ki mahana qisten zakat ke hisab mein kaise minha ki jayengi?",
+      "tags": [
+        "zakat",
+        "debt",
+        "installments"
+      ]
+    },
+    {
+      "t": 1336,
+      "q_en": "Can one combine the intention of Sunnah/Nafl and Qaza prayers together?",
+      "q_ur": "کیا سنت یا نفل نماز کے ساتھ قضا نماز کی نیت جمع کی جا سکتی ہے؟",
+      "q_ar": "هل يجوز الجمع بين نية صلاة السنة أو النافلة وصلاة القضاء؟",
+      "q_rom": "Kya sunnat ya nafl namaz ke sath qaza namaz ki niyyat jama ki ja sakti hai?",
+      "tags": [
+        "namaz",
+        "qaza",
+        "niyyah"
+      ]
+    },
+    {
+      "t": 1356,
+      "q_en": "How should one make the intention (Niyyah) for missed (Qaza) Fard prayers?",
+      "q_ur": "قضا فرض نماز کی نیت کیسے کرنی چاہیے؟",
+      "q_ar": "كيف تكون النية عند قضاء الصلوات المفروضة الفائتة؟",
+      "q_rom": "Qaza farz namaz ki niyyat kaise karni chahiye?",
+      "tags": [
+        "qaza",
+        "namaz",
+        "niyyah"
+      ]
+    },
+    {
+      "t": 1382,
+      "q_en": "Is reciting the exact same Surah in every Fard prayer daily permissible or Makruh?",
+      "q_ur": "کیا ہر فرض نماز میں روزانہ ایک ہی سورت پڑھنا معمول بنانا درست ہے یا مکروہ؟",
+      "q_ar": "ما حكم المداومة على قراءة سورة واحدة بعينها في كل صلاة مفروضة؟",
+      "q_rom": "Kya har farz namaz mein rozana ek hi surah parhna mamool banana makruh hai?",
+      "tags": [
+        "namaz",
+        "qiraat",
+        "makruh"
+      ]
+    },
+    {
+      "t": 1396,
+      "q_en": "Is calling Iqamah from the left side of the Imam permissible?",
+      "q_ur": "کیا امام کی بائیں جانب کھڑے ہو کر اقامت کہنا درست ہے؟",
+      "q_ar": "هل يجوز إقامة الصلاة بالوقوف على يسار الإمام؟",
+      "q_rom": "Kya imam ki bayein janib khare ho kar iqamat kehna durust hai?",
+      "tags": [
+        "iqamah",
+        "namaz",
+        "jamaat"
+      ]
+    },
+    {
+      "t": 1436,
+      "q_en": "Can one recite aloud in voluntary (Nafl) prayers during the day vs at night?",
+      "q_ur": "کیا دن اور رات کی نفل نمازوں میں بلند آواز سے قراءت کی جا سکتی ہے؟",
+      "q_ar": "هل يجوز الجهر بالقراءة في صلاة النافلة نهاراً أو ليلاً؟",
+      "q_rom": "Kya din aur raat ki nafl namazon mein buland awaz se qiraat ki ja sakti hai?",
+      "tags": [
+        "nafl",
+        "qiraat",
+        "namaz"
+      ]
+    },
+    {
+      "t": 1462,
+      "q_en": "How to calculate Zakat when holding $10,000 saved for a house while owing $9,000 in multi-year car finance installments?",
+      "q_ur": "گھر خریدنے کے لیے جمع دس ہزار ڈالر پر زکوٰۃ اور گاڑی کی کثیر سالہ قسطوں کو منہا کرنے کا کیا حکم ہے؟",
+      "q_ar": "كيف تُحسب الزكاة على مبلغ مدخر لشراء منزل مع وجود أقساط سيارة لعدة سنوات؟",
+      "q_rom": "Ghar kharidne ke liye jama 10 hazar dollar par zakat aur gari ki multi-year qiston ka kya hukm hai?",
+      "tags": [
+        "zakat",
+        "installments",
+        "savings"
+      ]
+    },
+    {
+      "t": 1564,
+      "q_en": "Is buying a house through Islamic banking permissible?",
+      "q_ur": "کیا اسلامک بینکنگ کے ذریعے گھر خریدنا جائز ہے؟",
+      "q_ar": "هل يجوز شراء منزل عن طريق البنوك الإسلامية؟",
+      "q_rom": "Kya Islamic banking ke zariye ghar kharidna jaiz hai?",
+      "tags": [
+        "islamic-banking",
+        "house",
+        "halal"
+      ]
+    },
+    {
+      "t": 1570,
+      "q_en": "Are free offers on Easypaisa accounts considered interest (Sood)?",
+      "q_ur": "کیا ایزی پیسہ اکاؤنٹ پر ملنے والی مفت آفرز سود کے زمرے میں آتی ہیں؟",
+      "q_ar": "هل العروض المجانية في حسابات الدفع الإلكتروني مثل إيزي بيسا تُعد من الربا؟",
+      "q_rom": "Kya Easypaisa account par milne wali muft offers sood ke zumre mein aati hain?",
+      "tags": [
+        "sood",
+        "easypaisa",
+        "halal"
+      ]
+    },
+    {
+      "t": 1634,
+      "q_en": "What is the ruling on taking government relief funds when one is not eligible?",
+      "q_ur": "غیر مستحق شخص کا حکومتی امدادی اسکیم سے رقم وصول کرنا کیسا ہے اور اس کی تلافی کیسے ہو؟",
+      "q_ar": "ما حكم أخذ المساعدات الحكومية للفقراء من قِبل غير المستحق وكيف تُرد؟",
+      "q_rom": "Ghair mustahiq shakhs ka hukoomati imdadi scheme se raqam lena kaisa hai aur wapsi kaise ho?",
+      "tags": [
+        "fraud",
+        "haram",
+        "taubah"
+      ]
+    },
+    {
+      "t": 1720,
+      "q_en": "Is drinking water directly from a bottle with one's mouth permissible or sinful?",
+      "q_ur": "کیا بوتل سے منہ لگا کر پانی پینا گناہ ہے یا جائز ہے؟",
+      "q_ar": "هل الشرب مباشرة من فم الزجاجة أو القارورة جائز أم مكروه؟",
+      "q_rom": "Kya bottle se munh laga kar pani peena gunah hai ya jaiz hai?",
+      "tags": [
+        "adab",
+        "drinking",
+        "sunnah"
+      ]
+    }
+  ]
+}

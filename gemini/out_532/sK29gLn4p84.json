@@ -1,0 +1,43 @@
+{
+  "video_id": "sK29gLn4p84",
+  "url": "https://www.youtube.com/watch?v=sK29gLn4p84",
+  "duration_sec": 1219,
+  "chapters": [
+    {
+      "t": 12,
+      "q_en": "What is the Hanafi ruling and hadith evidence on combining two prayers during travel?",
+      "q_ur": "سفر میں دو نمازیں اکٹھی پڑھنے کے بارے میں احناف اور احادیث کے دلائل کیا ہیں؟",
+      "q_ar": "ما أدلة الحنفية والأحاديث في حكم الجمع بين الصلاتين في السفر؟",
+      "q_rom": "Safar mein do namazein ikathi parhne ke bare mein Hanafi ulama aur ahadeeth ke dalail kya hain?",
+      "tags": [
+        "namaz",
+        "travel",
+        "hadith"
+      ]
+    },
+    {
+      "t": 876,
+      "q_en": "What is the scholarly consensus on combining prayers at Arafat and Muzdalifah during Hajj?",
+      "q_ur": "حج میں عرفات اور مزدلفہ میں دو نمازیں جمع کرنے پر اجماع کا کیا حکم ہے؟",
+      "q_ar": "ما الإجماع حول الجمع بين الصلاتين في عرفة ومزدلفة أثناء الحج؟",
+      "q_rom": "Hajj mein Arafat aur Muzdalifah mein do namazein ikathi parhne par ijma kya hai?",
+      "tags": [
+        "hajj",
+        "namaz",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1115,
+      "q_en": "Why did Islam shorten four-rakat prayers to two (Qasr) during travel and what are its rules?",
+      "q_ur": "اسلام نے سفر میں چار رکعت کو دو (قصر) کیوں کیا اور قصر نماز کے احکام کیا ہیں؟",
+      "q_ar": "لماذا شرع الإسلام قصر الصلاة الرباعية في السفر وما أحكام القصر؟",
+      "q_rom": "Islam ne safar mein char rakat ko do (qasr) kyun kiya aur qasr ke ahkam kya hain?",
+      "tags": [
+        "namaz",
+        "qasr",
+        "travel"
+      ]
+    }
+  ]
+}

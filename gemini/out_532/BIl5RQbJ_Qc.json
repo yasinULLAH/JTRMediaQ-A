@@ -1,0 +1,191 @@
+{
+  "video_id": "BIl5RQbJ_Qc",
+  "url": "https://www.youtube.com/watch?v=BIl5RQbJ_Qc",
+  "duration_sec": 959,
+  "chapters": [
+    {
+      "t": 268,
+      "q_en": "Praying seated on a train when able to stand: must the prayer be repeated later?",
+      "q_ur": "ٹرین میں کھڑے ہو کر نماز پڑھنے پر قادر ہوتے ہوئے بیٹھ کر نماز پڑھنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم صلاة الفريضة قاعدا في القطار مع القدرة على القيام وهل تجب إعادتها؟",
+      "q_rom": "Train mein khare ho kar namaz parhne par qadir hote hue baith kar namaz parhne ka kya hukm hai?",
+      "tags": [
+        "salah",
+        "travel"
+      ]
+    },
+    {
+      "t": 305,
+      "q_en": "After eye surgery when water on the face is forbidden, should one perform Tayammum or Wudu with Masah?",
+      "q_ur": "آنکھ کے آپریشن کے بعد چہرے پر پانی لگانے کی ممانعت ہو تو تیمم کریں یا وضو اور مسح؟",
+      "q_ar": "هل يتيمم من أجرى عملية في عينه ومنعه الطبيب من غسل وجهه أم يتوضأ ويمسح؟",
+      "q_rom": "Aankh ke operation ke baad chehre par pani lagane ki mumaniat ho to tayammum karein ya wudu aur masah?",
+      "tags": [
+        "wudu",
+        "tayammum",
+        "medical"
+      ]
+    },
+    {
+      "t": 332,
+      "q_en": "Is praying in colorful or striped clothes Makruh for women?",
+      "q_ur": "کیا خواتین کے لیے رنگین یا دھاری دار کپڑوں میں نماز پڑھنا منع یا مکروہ ہے؟",
+      "q_ar": "هل يكره للمرأة الصلاة في ثياب ملونة أو مخططة؟",
+      "q_rom": "Kya khawateen ke liye rangeen ya dhari-dar kapron mein namaz parhna mana ya makruh hai?",
+      "tags": [
+        "salah",
+        "women",
+        "clothing"
+      ]
+    },
+    {
+      "t": 370,
+      "q_en": "Allowing a madrasa student to deliver the Jumu'ah Khutbah and lead Jumu'ah prayer for practice",
+      "q_ur": "کیا مدرسے کے طالب علم سے مشق کے لیے جمعہ کا خطبہ اور نماز پڑھوائی جا سکتی ہے؟",
+      "q_ar": "هل يجوز تقديم طالب علم لإلقاء خطبة الجمعة وإمامة الصلاة؟",
+      "q_rom": "Kya madrase ke talib-e-ilm se mashq ke liye jumuah ka khutbah aur namaz parhwayi ja sakti hai?",
+      "tags": [
+        "jumuah",
+        "imamat"
+      ]
+    },
+    {
+      "t": 417,
+      "q_en": "When the regular Imam is away, who should lead Salah: a blind Hafiz or a sighted non-Hafiz?",
+      "q_ur": "مقررہ امام کی غیر موجودگی میں نابینہ حافظ امامت کروائیں یا بینا غیر حافظ؟",
+      "q_ar": "أيهما أولى بالإمامة عند غياب الإمام الراتب: الحافظ الأعمى أم البصير غير الحافظ؟",
+      "q_rom": "Muqarrarah imam ki ghair maujoodgi mein nabina hafiz imamat karwayein ya beena ghair hafiz?",
+      "tags": [
+        "imamat",
+        "salah"
+      ]
+    },
+    {
+      "t": 468,
+      "q_en": "Ruling on holding two Jumu'ah congregations in the same mosque in crowded cities",
+      "q_ur": "بڑے شہروں کی مساجد میں دو مرتبہ جمعہ کی جماعت قائم کرنے کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما حكم إقامة جماعتين لصلاة الجمعة في مسجد واحد في المدن المزدحمة؟",
+      "q_rom": "Bare shehron ki masajid mein do martaba jumuah ki jamaat qaim karne ka shari hukm kya hai?",
+      "tags": [
+        "jumuah",
+        "masjid"
+      ]
+    },
+    {
+      "t": 534,
+      "q_en": "Is taking wages for acting as a listener (Sami') in Taraweeh permissible?",
+      "q_ur": "تراویح میں سامع کے لیے قرآن سننے پر اجرت لینا کیسا ہے؟",
+      "q_ar": "ما حكم أخذ السامع أجرة على الاستماع للقرآن في صلاة التراويح؟",
+      "q_rom": "Taraweeh mein sami ke liye Quran sunne par ujrat lena kaisa hai?",
+      "tags": [
+        "taraweeh",
+        "salary",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 562,
+      "q_en": "Should a mother-in-law and daughter-in-law calculate Zakat together or separately?",
+      "q_ur": "ساس اور بہو دونوں صاحبِ نصاب ہوں تو کیا دونوں کے مال کی زکوٰۃ الگ الگ نکالی جائے گی؟",
+      "q_ar": "هل تخرج الحماة وزوجة الابن زكاة مالهما مجتمعتين أم كل منهما على حدة؟",
+      "q_rom": "Saas aur bahu dono sahib-e-nisab hon to kya dono ke maal ki zakat alag alag nikali jayegi?",
+      "tags": [
+        "zakat",
+        "family"
+      ]
+    },
+    {
+      "t": 584,
+      "q_en": "Is Zakat obligatory on the wealth of a minor or a mentally incapacitated adult?",
+      "q_ur": "نابالغ بچی یا مجنونہ (ناسمجھ بالغہ) کے مال پر کیا زکوٰۃ واجب ہوتی ہے؟",
+      "q_ar": "هل تجب الزكاة في مال الصبي غير البالغ أو البالغ فاقد العقل؟",
+      "q_rom": "Nabaligh bachi ya majnoonah (nasamajh balighah) ke maal par kya zakat wajib hoti hai?",
+      "tags": [
+        "zakat",
+        "children"
+      ]
+    },
+    {
+      "t": 616,
+      "q_en": "Using cash voluntarily donated to a mosque during weddings for mosque needs",
+      "q_ur": "شادی کے موقع پر خوشی سے مسجد میں دیے جانے والے پیسے مسجد کی ضروریات میں استعمال کرنا کیسا ہے؟",
+      "q_ar": "ما حكم صرف الأموال المتبرع بها طوعا للمسجد في مناسبات الزواج في مصالح المسجد؟",
+      "q_rom": "Shadi ke mauqe par khushi se masjid mein diye jane wale paise masjid ki zarooriyat mein istemal karna kaisa hai?",
+      "tags": [
+        "masjid",
+        "donation"
+      ]
+    },
+    {
+      "t": 643,
+      "q_en": "Ruling on making and using clothing mannequins (dummies) in garment shops",
+      "q_ur": "دکانوں پر ریڈی میڈ کپڑے لٹکانے کے لیے ڈمی (مجسمہ) بنانے اور لگانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم صنع واستخدام المجسمات (المانيكان) لعرض الملابس في المحلات؟",
+      "q_rom": "Dukanon par readymade kapre latkane ke liye dummy (mujassamah) banane aur lagane ka kya hukm hai?",
+      "tags": [
+        "business",
+        "statues",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 667,
+      "q_en": "Ruling on purchasing items via a Bajaj Finserv card",
+      "q_ur": "بجاج کارڈ کے ذریعے خریداری کرنے کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما حكم الشراء بالتقسيط عبر بطاقة التمويل (باجاج كارد)؟",
+      "q_rom": "Bajaj card ke zariye kharidari karne ka shari hukm kya hai?",
+      "tags": [
+        "finance",
+        "sood",
+        "installments"
+      ]
+    },
+    {
+      "t": 690,
+      "q_en": "Islamic ruling on NFTs (Non-Fungible Tokens) and income earned from them",
+      "q_ur": "این ایف ٹی (NFT) اور اس سے حاصل ہونے والی آمدنی کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما الحكم الشرعي في الرموز غير القابلة للاستبدال (NFT) والكسب منها؟",
+      "q_rom": "NFT aur us se hasil hone wali amdani ka shari hukm kya hai?",
+      "tags": [
+        "cryptocurrency",
+        "finance",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 741,
+      "q_en": "Third party paying cash for a shopkeeper's goods to collect a higher deferred amount: Riba vs Murabaha",
+      "q_ur": "تیسرے شخص کا دکاندار کے لیے نقد رقم دے کر بعد میں زیادہ قیمت لینا سود ہے یا جائز، اور صحیح صورت کیا ہے؟",
+      "q_ar": "ما حكم دفع طرف ثالث ثمنا نقدا نيابة عن تاجر ليأخذه منه مؤجلا بزيادة وما البديل الشرعي؟",
+      "q_rom": "Teesre shakhs ka dukandar ke liye naqd raqam de kar baad mein ziyada qeemat lena sood hai ya jaiz, aur sahih soorat kya hai?",
+      "tags": [
+        "sood",
+        "murabaha",
+        "business"
+      ]
+    },
+    {
+      "t": 824,
+      "q_en": "Investing in a company without knowing whether its underlying business is halal or haram",
+      "q_ur": "ایسی کمپنی میں سرمایہ کاری کرنا جس کے کاروبار کے حلال یا حرام ہونے کا علم نہ ہو، کیسا ہے؟",
+      "q_ar": "ما حكم الاستثمار في شركة يجهل المستثمر طبيعة نشاطها وحله من حرمته؟",
+      "q_rom": "Aisi company mein sarmayakari karna jis ke karobar ke halal ya haram hone ka ilm na ho, kaisa hai?",
+      "tags": [
+        "finance",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 861,
+      "q_en": "Thief confesses and agrees to repay, then later denies theft and donates the money to a mosque: can the owner take it?",
+      "q_ur": "چوری کا اقرار کرنے والا بعد میں انکار کر کے رقم مسجد میں دے جائے تو کیا اصل مالک وہ رقم لے سکتا ہے؟",
+      "q_ar": "إذا أقر سارق بالسرقة ثم أنكر ودفع المبلغ للمسجد فهل يحق لصاحب المال أخذه؟",
+      "q_rom": "Chori ka iqrar karne wala baad mein inkar kar ke raqam masjid mein de jaye to kya asl malik woh raqam le sakta hai?",
+      "tags": [
+        "theft",
+        "muamalat",
+        "masjid"
+      ]
+    }
+  ]
+}

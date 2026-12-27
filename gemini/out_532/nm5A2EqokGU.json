@@ -1,0 +1,181 @@
+{
+  "video_id": "nm5A2EqokGU",
+  "url": "https://www.youtube.com/watch?v=nm5A2EqokGU",
+  "duration_sec": 1735,
+  "chapters": [
+    {
+      "t": 16,
+      "q_en": "Does getting an intravenous or intramuscular injection break Wudu?",
+      "q_ur": "کیا رگ یا گوشت میں انجکشن لگوانے سے وضو ٹوٹ جاتا ہے؟",
+      "q_ar": "هل ينقض الوضوء أخذ الحقنة الوريدية أو العضلية؟",
+      "q_rom": "Kya rag ya gosht mein injection lagwane se wudu toot jata hai?",
+      "tags": [
+        "wudu",
+        "medical"
+      ]
+    },
+    {
+      "t": 76,
+      "q_en": "What are the rules of Salah and Mazoor for someone with a continuously bleeding wound?",
+      "q_ur": "اگر زخم سے مسلسل خون بہہ رہا ہو تو نماز اور معذور شرعی کے کیا احکام ہیں؟",
+      "q_ar": "ما أحكام الصلاة والمعذور لمن ينزف جرحه بشكل مستمر؟",
+      "q_rom": "Agar zakhm se musalsal khoon beh raha ho to namaz aur mazoor ke kya ahkam hain?",
+      "tags": [
+        "wudu",
+        "namaz"
+      ]
+    },
+    {
+      "t": 184,
+      "q_en": "Is using mouthwash, perfume, or homeopathic medicine containing alcohol permissible?",
+      "q_ur": "الکحل والے ماؤتھ واش، پرفیوم یا ہومیوپیتھک دوا کے استعمال کا کیا حکم ہے؟",
+      "q_ar": "ما حكم استخدام غسول الفم أو العطور أو الأدوية التي تحتوي على الكحول؟",
+      "q_rom": "Alcohol wale mouthwash, perfume ya homeopathic dawa ke istemal ka kya hukm hai?",
+      "tags": [
+        "taharah",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 418,
+      "q_en": "Does dipping a hand into a bucket of water make it used water (Ma' Musta'mal)?",
+      "q_ur": "کیا پانی کی بالٹی میں ہاتھ ڈالنے سے پانی مستعمل ہو جاتا ہے؟",
+      "q_ar": "هل إدخال اليد في دلو الماء يجعله ماءً مستعملاً؟",
+      "q_rom": "Kya pani ki balti mein hath dalne se pani musta'mal ho jata hai?",
+      "tags": [
+        "taharah",
+        "wudu"
+      ]
+    },
+    {
+      "t": 504,
+      "q_en": "Is praying behind an Imam who leads Jumu'ah seated valid?",
+      "q_ur": "کیا بیٹھ کر جمعہ کی نماز پڑھانے والے امام کی اقتدا جائز ہے؟",
+      "q_ar": "هل تصح الصلاة خلف إمام يؤم الناس في الجمعة جالساً؟",
+      "q_rom": "Kya baith kar Jumuah ki namaz parhane wale imam ke peeche namaz jaiz hai?",
+      "tags": [
+        "namaz",
+        "imamat"
+      ]
+    },
+    {
+      "t": 560,
+      "q_en": "Should evening Masnoon Adhkar be recited after Asr or after Maghrib?",
+      "q_ur": "شام کے مسنون اذکار عصر کے بعد پڑھنے چاہئیں یا مغرب کے بعد؟",
+      "q_ar": "هل تُقرأ أذكار المساء المسنونة بعد العصر أم بعد المغرب؟",
+      "q_rom": "Shaam ke masnoon azkar Asr ke baad parhne chahiyen ya Maghrib ke baad?",
+      "tags": [
+        "dua",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 604,
+      "q_en": "Is cosmetic nose surgery permissible for an unusually large nose?",
+      "q_ur": "کیا غیر معمولی بڑی ناک کی پلاسٹک سرجری کرانا جائز ہے؟",
+      "q_ar": "هل تجوز عملية تجميل الأنف إذا كان كبيراً بشكل غير معتاد؟",
+      "q_rom": "Kya ghair mamooli bari naak ki plastic surgery karana jaiz hai?",
+      "tags": [
+        "medical",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 778,
+      "q_en": "Is Nikah valid if only women are present as witnesses without male witnesses?",
+      "q_ur": "کیا مرد گواہوں کے بغیر صرف عورتوں کی گواہی سے نکاح منعقد ہو جاتا ہے؟",
+      "q_ar": "هل يصح النكاح بشهادة النساء فقط دون شهود رجال؟",
+      "q_rom": "Kya mard gawahon ke baghair sirf auraton ki gawahi se nikah ho jata hai?",
+      "tags": [
+        "nikah"
+      ]
+    },
+    {
+      "t": 840,
+      "q_en": "Is kissing the thumbs and touching the eyes upon hearing the Prophet's name in Adhan proven in Hadith?",
+      "q_ur": "اذان میں نبی کریم صلی اللہ علیہ وسلم کا نام سن کر انگوٹھے چوم کر آنکھوں پر لگانا حدیث سے ثابت ہے؟",
+      "q_ar": "هل تقبيل الإبهامين ومسح العينين عند سماع اسم النبي في الأذان ثابت في الحديث؟",
+      "q_rom": "Azan mein Nabi SAW ka naam sun kar angoothe choom kar ankhon par lagana hadith se sabit hai?",
+      "tags": [
+        "hadith",
+        "bidah"
+      ]
+    },
+    {
+      "t": 880,
+      "q_en": "Can a traveler recite a shorter dua instead of Dua Qunoot in Witr if in a hurry?",
+      "q_ur": "کیا مسافر جلدی کی صورت میں وتر میں دعائے قنوت کے بجائے کوئی مختصر دعا پڑھ سکتا ہے؟",
+      "q_ar": "هل يجوز للمسافر قراءة دعاء مختصر بدلاً من دعاء القنوت في الوتر عند الاستعجال؟",
+      "q_rom": "Kya musafir jaldi ki surat mein Witr mein Dua Qunoot ke bajaye mukhtasar dua parh sakta hai?",
+      "tags": [
+        "namaz",
+        "witr"
+      ]
+    },
+    {
+      "t": 904,
+      "q_en": "Is the viral message claiming whoever first announces Ramadan is freed from Hellfire authentic?",
+      "q_ur": "رمضان کی سب سے پہلے خوشخبری دینے والے پر جہنم کی آگ حرام ہونے والی روایت کی کیا حقیقت ہے؟",
+      "q_ar": "ما صحة الحديث المنتشر أن من يبشر برمضان أولاً تحرم عليه النار؟",
+      "q_rom": "Ramadan ki sab se pehle khushkhabri dene wale par jahannam haram hone wali riwayat ki kya haqeeqat hai?",
+      "tags": [
+        "hadith",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1170,
+      "q_en": "What short dua can someone recite in Janazah prayer if they do not know the full dua?",
+      "q_ur": "اگر کسی کو نمازِ جنازہ کی پوری دعا یاد نہ ہو تو وہ کون سی مختصر دعا پڑھ سکتا ہے؟",
+      "q_ar": "ما الدعاء المختصر الذي يقرؤه من لا يحفظ دعاء صلاة الجنازة كاملاً؟",
+      "q_rom": "Agar kisi ko namaz-e-janazah ki poori dua yaad na ho to woh kon si mukhtasar dua parh sakta hai?",
+      "tags": [
+        "janazah",
+        "namaz"
+      ]
+    },
+    {
+      "t": 1220,
+      "q_en": "Can Zakat be given to a woman whose wealthy husband does not give her money for personal needs?",
+      "q_ur": "کیا اس عورت کو زکوٰۃ دی جا سکتی ہے جس کا شوہر مالدار ہو لیکن اسے ذاتی اخراجات کے لیے پیسے نہ دے؟",
+      "q_ar": "هل يجوز إعطاء الزكاة لامرأة زوجها غني لكنه لا يعطيها مالاً لحاجاتها الشخصية؟",
+      "q_rom": "Kya us aurat ko zakat di ja sakti hai jis ka shohar maldar ho lekin usay paise na de?",
+      "tags": [
+        "zakat"
+      ]
+    },
+    {
+      "t": 1324,
+      "q_en": "What is the virtue and ruling for a young widow choosing between raising her orphans or remarrying?",
+      "q_ur": "جوان بیوہ کا یتیم بچوں کی پرورش کے لیے دوسری شادی نہ کرنے یا شادی کرنے کا کیا حکم اور فضیلت ہے؟",
+      "q_ar": "ما حكم وفضل الأرملة الشابة التي تتفرغ لتربية أيتامها مقارنة بالزواج مرة أخرى؟",
+      "q_rom": "Jawan bewa ka yateem bachon ki parwarish ke liye shadi na karne ya karne ka kya hukm hai?",
+      "tags": [
+        "nikah",
+        "family"
+      ]
+    },
+    {
+      "t": 1438,
+      "q_en": "Can Adhan be given in a newborn baby's ear before bathing the baby?",
+      "q_ur": "کیا نومولود بچے کو نہلانے سے پہلے اس کے کان میں اذان دی جا سکتی ہے؟",
+      "q_ar": "هل يجوز الأذان في أذن المولود قبل تغسيله؟",
+      "q_rom": "Kya nawmaulood bache ko nehlane se pehle us ke kaan mein azan di ja sakti hai?",
+      "tags": [
+        "sunnah",
+        "family"
+      ]
+    },
+    {
+      "t": 1484,
+      "q_en": "What is the ruling on applying black hair dye or black henna to the beard?",
+      "q_ur": "داڑھی پر کالا خضاب یا کالی مہندی لگانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم صبغ اللحية باللون الأسود أو الحناء السوداء؟",
+      "q_rom": "Darhi par kala khizab ya kali mehndi lagane ka kya hukm hai?",
+      "tags": [
+        "halal-haram",
+        "sunnah"
+      ]
+    }
+  ]
+}

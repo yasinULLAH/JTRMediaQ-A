@@ -1,0 +1,147 @@
+{
+  "video_id": "TzSyKunfYUg",
+  "url": "https://www.youtube.com/watch?v=TzSyKunfYUg",
+  "duration_sec": 1325,
+  "chapters": [
+    {
+      "t": 92,
+      "q_en": "Does using toothpaste or toothpowder (manjan) while fasting break the fast?",
+      "q_ur": "کیا روزے کی حالت میں ٹوتھ پیسٹ یا منجن استعمال کرنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل استخدام معجون الأسنان أو مسحوق التنظيف أثناء الصيام يفسد الصوم؟",
+      "q_rom": "Kya roze ki halat mein toothpaste ya manjan istemal karne se roza toot jata hai?",
+      "tags": [
+        "roza"
+      ]
+    },
+    {
+      "t": 232,
+      "q_en": "Do injections, IV drips, or dialysis break the fast?",
+      "q_ur": "کیا روزے کی حالت میں طاقت یا بیماری کا انجیکشن، ڈرپ یا ڈائیلاسز کرانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل الحقن والمحاليل الوريدية أو غسيل الكلى تفسد الصوم؟",
+      "q_rom": "Kya roze ki halat mein injection, drip ya dialysis karane se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 384,
+      "q_en": "Do nasal drops, ear drops, eye drops, or surma (kohl) break the fast?",
+      "q_ur": "روزے کی حالت میں ناک، کان یا آنکھ میں دوا یا سرمہ ڈالنے سے کیا روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل قطرة الأنف أو الأذن أو العين أو الكحل تفطر الصائم؟",
+      "q_rom": "Roze ki halat mein naak, kaan ya ankh mein dawa ya surma dalne se kya roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 518,
+      "q_en": "Does vomiting break the fast (intentional vs unintentional, mouthful vs small amount)?",
+      "q_ur": "روزے کی حالت میں قے آنے سے کن صورتوں میں روزہ ٹوٹتا ہے اور کن میں نہیں؟",
+      "q_ar": "متى يفسد القيء الصوم ومتى لا يفسده؟",
+      "q_rom": "Roze ki halat mein qay aane se kin suraton mein roza tootta hai aur kin mein nahi?",
+      "tags": [
+        "roza"
+      ]
+    },
+    {
+      "t": 642,
+      "q_en": "Does endoscopy or medical instruments inserted into the body break the fast?",
+      "q_ur": "کیا روزے کی حالت میں اینڈوسکوپی یا میڈیکل ٹیسٹ کے لیے آلات داخل کرنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل المنظار الطبي أو إدخال أدوات الفحص في الجسم يفطر الصائم؟",
+      "q_rom": "Kya roze ki halat mein endoscopy ya medical test ke aalat dakhil karne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 672,
+      "q_en": "Does a wet dream (Ihtilam) during the day break the fast?",
+      "q_ur": "کیا روزے کی حالت میں دن کو احتلام ہو جانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل الاحتلام في نهار رمضان يفسد الصوم؟",
+      "q_rom": "Kya roze ki halat mein din ko ihtilam ho jane se roza toot jata hai?",
+      "tags": [
+        "roza"
+      ]
+    },
+    {
+      "t": 716,
+      "q_en": "Should Suhoor end at the printed end time or at Fajr Adhan, and should Iftar be hastened?",
+      "q_ur": "سحری کا وقت اذان پر ختم ہوتا ہے یا صبح صادق پر اور افطار میں جلدی کرنے کا کیا حکم ہے؟",
+      "q_ar": "هل ينتهي وقت السحور عند الأذان أم عند طلوع الفجر الصادق وما حكم تعجيل الإفطار؟",
+      "q_rom": "Sehri ka waqt azan par khatam hota hai ya subh sadiq par aur iftar mein jaldi ka kya hukm hai?",
+      "tags": [
+        "roza",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 852,
+      "q_en": "Is taking pills to delay menstruation during Ramadan permissible?",
+      "q_ur": "کیا رمضان میں حیض کو روکنے کے لیے گولیاں کھانا جائز ہے؟",
+      "q_ar": "هل يجوز تناول حبوب لتأخير الحيض من أجل صيام شهر رمضان كاملاً؟",
+      "q_rom": "Kya Ramadan mein haiz ko rokne ke liye goliyan khana jaiz hai?",
+      "tags": [
+        "roza",
+        "women"
+      ]
+    },
+    {
+      "t": 924,
+      "q_en": "Does placing a heart tablet (Angised) under the tongue break the fast?",
+      "q_ur": "کیا دل کے مریض کے لیے زبان کے نیچے گولی (اینجی سیڈ) رکھنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل وضع قرص القلب تحت اللسان يفسد الصوم؟",
+      "q_rom": "Kya dil ke mareez ke liye zaban ke neeche goli rakhne se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    },
+    {
+      "t": 990,
+      "q_en": "Can students skip fasting in Ramadan due to school or university exams?",
+      "q_ur": "کیا طلبہ اسکول یا کالج کے امتحانات کی وجہ سے رمضان کا روزہ چھوڑ سکتے ہیں؟",
+      "q_ar": "هل يجوز للطلاب الإفطار في رمضان بسبب الامتحانات الدراسية؟",
+      "q_rom": "Kya talaba school ya college ke imtihanat ki wajah se Ramadan ka roza chor sakte hain?",
+      "tags": [
+        "roza",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1022,
+      "q_en": "Does water accidentally going down the throat during Wudu or Ghusl break the fast?",
+      "q_ur": "کیا وضو یا غسل کے دوران غلطی سے پانی حلق میں چلے جانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل يفسد الصوم إذا دخل الماء إلى الحلق خطأً أثناء الوضوء أو الاغتسال؟",
+      "q_rom": "Kya wudu ya ghusl ke dauran ghalti se pani halaq mein chale jane se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "wudu"
+      ]
+    },
+    {
+      "t": 1102,
+      "q_en": "What should a traveler do if they travel between countries with different Ramadan or Eid dates?",
+      "q_ur": "اگر کوئی مسافر رمضان کے دوران ایک ملک سے دوسرے ملک سفر کرے جہاں عید پہلے یا بعد میں ہو تو روزوں کا کیا حکم ہے؟",
+      "q_ar": "ماذا يفعل المسافر بين بلدين يختلفان في بداية رمضان ويوم العيد؟",
+      "q_rom": "Agar koi musafir Ramadan mein aik mulk se doosre mulk safar kare jahan Eid alag din ho to kya hukm hai?",
+      "tags": [
+        "roza",
+        "eid"
+      ]
+    },
+    {
+      "t": 1222,
+      "q_en": "Does taking oxygen via a mask during fasting break the fast?",
+      "q_ur": "کیا روزے کی حالت میں آکسیجن لینے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل استنشاق الأكسجين الطبي أثناء الصيام يفطر الصائم؟",
+      "q_rom": "Kya roze ki halat mein oxygen lene se roza toot jata hai?",
+      "tags": [
+        "roza",
+        "medical"
+      ]
+    }
+  ]
+}

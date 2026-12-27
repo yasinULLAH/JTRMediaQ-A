@@ -1,0 +1,329 @@
+{
+  "video_id": "3BVjfPXrBUE",
+  "url": "https://www.youtube.com/watch?v=3BVjfPXrBUE",
+  "duration_sec": 1759,
+  "chapters": [
+    {
+      "t": 174,
+      "q_en": "Can one pray Zuhr in its last 5 minutes and immediately pray Asr when its time enters (combining prayers in appearance)?",
+      "q_ur": "کیا ظہر کی نماز آخری پانچ منٹ میں اور عصر کا وقت شروع ہوتے ہی عصر پڑھنا (جمع صوری) جائز ہے؟",
+      "q_ar": "هل يجوز الجمع الصوري بين الظهر والعصر بتأخير الظهر لآخر وقته وتعجيل العصر في أول وقته؟",
+      "q_rom": "Kya zuhr aakhri 5 minute mein aur asr ka waqt shuru hote hi asr parhna (jama soori) jaiz hai?",
+      "tags": [
+        "namaz",
+        "zuhr",
+        "asr"
+      ]
+    },
+    {
+      "t": 260,
+      "q_en": "Is praying full Sunnah prayers during travel (Safar) permissible or disliked?",
+      "q_ur": "کیا سفر کی حالت میں سنت نمازیں پوری پڑھنا جائز ہے یا مکروہ؟",
+      "q_ar": "هل يجوز أداء الصلوات المسنونة كاملة أثناء السفر أم يكره ذلك؟",
+      "q_rom": "Kya safar ki halat mein sunnat namazen poori parhna jaiz hai ya makruh?",
+      "tags": [
+        "safar",
+        "sunnah",
+        "namaz"
+      ]
+    },
+    {
+      "t": 310,
+      "q_en": "If a husband is non-Sayyid and the wife is Sayyidah, can Zakat for their sick child's treatment be handed to the wife?",
+      "q_ur": "اگر شوہر غیر سید اور بیوی سیدہ ہو تو کیا بیمار بچے کے علاج کے لیے زکوٰۃ کی رقم بیوی کے ہاتھ میں دی جا سکتی ہے؟",
+      "q_ar": "إذا كان الزوج غير سيد والزوجة سيدة فهل يجوز تسليم الزكاة لها لعلاج طفلهما المريض؟",
+      "q_rom": "Agar shohar ghair sayyid aur biwi sayyidah ho to kya bimar bache ke liye zakat biwi ko de sakte hain?",
+      "tags": [
+        "zakat",
+        "sayyid",
+        "wakalah"
+      ]
+    },
+    {
+      "t": 352,
+      "q_en": "Should women pray 2 rakats of Jumu'ah or 4 rakats of Zuhr at home on Friday?",
+      "q_ur": "کیا عورتیں جمعہ کے دن گھر پر دو رکعت جمعہ پڑھیں گی یا چار رکعت ظہر؟",
+      "q_ar": "هل تصلي المرأة يوم الجمعة في بيتها ركعتين أم أربع ركعات ظهراً؟",
+      "q_rom": "Kya auraten jumuah ke din ghar par 2 rakat jumuah parhengi ya 4 rakat zuhr?",
+      "tags": [
+        "jumuah",
+        "women",
+        "namaz"
+      ]
+    },
+    {
+      "t": 382,
+      "q_en": "Is walking around the mosque collecting donations during Friday Khutbah or prayer permissible?",
+      "q_ur": "کیا جمعہ کے دن خطبے یا نماز کے دوران مسجد میں گھوم کر چندہ جمع کرنا جائز ہے؟",
+      "q_ar": "هل يجوز التجول في المسجد لجمع التبرعات أثناء خطبة الجمعة أو الصلاة؟",
+      "q_rom": "Kya jumuah ke din khutbay ya namaz ke dauran masjid mein ghoom kar chanda jama karna jaiz hai?",
+      "tags": [
+        "jumuah",
+        "chanda",
+        "masjid"
+      ]
+    },
+    {
+      "t": 434,
+      "q_en": "If someone sleeps without intending to fast and wakes up in the morning, can they still intend to fast?",
+      "q_ur": "اگر کوئی رات کو نیت کیے بغیر سو جائے اور صبح اٹھ کر روزے کی نیت کر لے تو کیا روزہ ہو جائے گا؟",
+      "q_ar": "إذا نام الشخص دون نية الصيام ثم استيقظ صباحاً ونوى الصوم فهل يصح صيامه؟",
+      "q_rom": "Agar koi raat ko niyyat kiye baghair so jaye aur subah uth kar roze ki niyyat kar le to kya roza ho jaye ga?",
+      "tags": [
+        "roza",
+        "niyyah",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 484,
+      "q_en": "Is vomit impure and does vomiting break Wudu?",
+      "q_ur": "کیا قے (الٹی) ناپاک ہے اور کیا قے آنے سے وضو ٹوٹ جاتا ہے؟",
+      "q_ar": "هل القيء نجس وهل ينقض الوضوء؟",
+      "q_rom": "Kya qai (ulti) napak hai aur kya qai aane se wuzu toot jata hai?",
+      "tags": [
+        "wuzu",
+        "taharah",
+        "najasat"
+      ]
+    },
+    {
+      "t": 556,
+      "q_en": "If someone verbally says 'Allah is watching me' during Salah, does it invalidate the prayer?",
+      "q_ur": "اگر کوئی نماز کے دوران زبان ہلا کر کہے 'اللہ مجھے دیکھ رہا ہے' تو کیا نماز فاسد ہو جائے گی؟",
+      "q_ar": "إذا تلفظ المصلي أثناء صلاته بقوله الله يراني فهل تبطل صلاته؟",
+      "q_rom": "Agar koi namaz ke dauran zaban hila kar kahe Allah mujhe dekh raha hai to kya namaz fasid hogi?",
+      "tags": [
+        "namaz",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 570,
+      "q_en": "Until what point can a follower recite Sana behind the Imam, and what if joining in the 2nd, 3rd, or 4th rakat?",
+      "q_ur": "امام کے پیچھے مقتدی ثناء کب تک پڑھ سکتا ہے اور دوسری، تیسری یا چوتھی رکعت میں شامل ہونے پر کیا حکم ہے؟",
+      "q_ar": "متى يقرأ المقتدي دعاء الاستفتاح (الثناء) خلف الإمام وما الحكم إذا أدركه في الركعة الثانية أو الثالثة؟",
+      "q_rom": "Imam ke peeche muqtadi sana kab tak parh sakta hai aur 2nd, 3rd ya 4th rakat mein shamil hone par kya hukm hai?",
+      "tags": [
+        "namaz",
+        "sana",
+        "jamaat"
+      ]
+    },
+    {
+      "t": 704,
+      "q_en": "If someone asks you to sell an item for Rs. 1,000 and you sell it for Rs. 2,000, can you keep the extra Rs. 1,000?",
+      "q_ur": "اگر کوئی شخص ہزار روپے میں چیز بیچنے کو کہے اور آپ دو ہزار میں بیچ دیں تو کیا اضافی ہزار روپے خود رکھ سکتے ہیں؟",
+      "q_ar": "إذا وكلك شخص ببيع سلعة بألف فبعتها بألفين فهل يجوز لك أخذ الألف الزائدة؟",
+      "q_rom": "Agar koi shakhs 1000 mein cheez bechne ko kahe aur aap 2000 mein bech dein to kya izafi 1000 rakh sakte hain?",
+      "tags": [
+        "wakalah",
+        "business",
+        "commission"
+      ]
+    },
+    {
+      "t": 742,
+      "q_en": "Do a father or earning brother have any right over a working daughter or sister's income?",
+      "q_ur": "اگر گھر میں بیٹی یا بہن کماتی ہو تو کیا اس کی کمائی پر والد یا بھائی کا کوئی حق ہے؟",
+      "q_ar": "هل للأب أو الأخ حق في راتب الابنة أو الأخت العاملة وهل يلزمها الإنفاق على البيت؟",
+      "q_rom": "Agar ghar mein beti ya behan kamati ho to kya uski kamai par walid ya bhai ka koi haq hai?",
+      "tags": [
+        "women",
+        "income",
+        "rights"
+      ]
+    },
+    {
+      "t": 782,
+      "q_en": "Is using an electric mosquito zapper machine permissible?",
+      "q_ur": "مچھر مارنے والی الیکٹرک مشین یا ریکٹ استعمال کرنا شرعاً کیسا ہے؟",
+      "q_ar": "ما حكم استخدام الصاعق الكهربائي لقتل البعوض؟",
+      "q_rom": "Machhar marne wali electric machine istemal karna sharan kaisa hai?",
+      "tags": [
+        "insects",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 818,
+      "q_en": "If someone staying in Makkah visits Tan'eem (Masjid Aisha) without intending Umrah and returns without Ihram, is Dam due?",
+      "q_ur": "مکہ میں مقیم شخص اگر مسجدِ عائشہ (تنعیم) جائے اور بغیر احرام کے حرم واپس آ جائے تو کیا دم لازم ہوگا؟",
+      "q_ar": "إذا خرج المقيم في مكة إلى التنعيم دون نية العمرة وعاد إلى الحرم بدون إحرام فهل عليه دم؟",
+      "q_rom": "Makkah mein muqeem shakhs agar Taneem jaye aur baghair ihram ke wapas aa jaye to kya dam lazim hoga?",
+      "tags": [
+        "umrah",
+        "ihram",
+        "miqat"
+      ]
+    },
+    {
+      "t": 860,
+      "q_en": "Is reciting the Quran on a mobile phone that is also used for movies and music permissible?",
+      "q_ur": "جس موبائل میں فلمیں اور گانے دیکھے جاتے ہوں کیا اس پر قرآنِ مجید کی تلاوت کرنا جائز ہے؟",
+      "q_ar": "هل تجوز قراءة القرآن من هاتف محمول يُستخدم أيضاً لمشاهدة الأفلام وسماع الأغاني؟",
+      "q_rom": "Jis mobile mein filmain aur ganay dekhe jate hon kya us par Quran ki tilawat karna jaiz hai?",
+      "tags": [
+        "quran",
+        "mobile",
+        "adab"
+      ]
+    },
+    {
+      "t": 894,
+      "q_en": "Must a woman keep her head covered at all times at home, and is it true angels of mercy do not enter if her head is uncovered?",
+      "q_ur": "کیا عورت کے لیے گھر میں ہر وقت سر ڈھانپنا ضروری ہے اور کیا سر کھلا ہونے پر رحمت کے فرشتے نہیں آتے؟",
+      "q_ar": "هل يجب على المرأة تغطية رأسها دائماً في البيت وهل تمتنع الملائكة من الدخول إذا كشفت رأسها؟",
+      "q_rom": "Kya aurat ke liye ghar mein har waqt sar dhankna zaroori hai aur kya sar khula hone par farishte nahi aate?",
+      "tags": [
+        "women",
+        "hijab",
+        "angels"
+      ]
+    },
+    {
+      "t": 948,
+      "q_en": "Is counting Adhkar and Tasbih on fingers better than using prayer beads (Tasbih)?",
+      "q_ur": "اذکار اور تسبیحات کا انگلیوں پر گننا زیادہ افضل ہے یا تسبیح کے دانوں پر؟",
+      "q_ar": "هل التسبيح على الأصابع أفضل أم باستخدام المسبحة؟",
+      "q_rom": "Azkar aur tasbihat ka ungliyon par ginna zyada afzal hai ya tasbih ke danon par?",
+      "tags": [
+        "dhikr",
+        "tasbih",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 994,
+      "q_en": "How many voluntary (Nafl) fasts per month are Sunnah, which days are best, and which 5 days are forbidden?",
+      "q_ur": "مہینے میں کتنے نفلی روزے رکھنا سنت ہے، کون سے دن افضل ہیں اور سال کے کن پانچ دنوں میں روزہ منع ہے؟",
+      "q_ar": "كم يوماً يُسن صيامه تطوعاً في الشهر وما أفضل الأيام وما الأيام الخمسة التي يحرم صيامها؟",
+      "q_rom": "Mahine mein kitne nafli roze rakhna sunnat hai aur saal ke kin 5 dino mein roza mana hai?",
+      "tags": [
+        "roza",
+        "nafl",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 1114,
+      "q_en": "What is the virtue of reciting Surah Az-Zalzalah?",
+      "q_ur": "سورۂ زلزال پڑھنے کی کیا فضیلت ہے؟",
+      "q_ar": "ما فضل قراءة سورة الزلزلة؟",
+      "q_rom": "Surah Zalzalah parhne ki kya fazeelat hai?",
+      "tags": [
+        "quran",
+        "hadith",
+        "virtue"
+      ]
+    },
+    {
+      "t": 1134,
+      "q_en": "How to respond to a non-Muslim who claims Muslims also prostrate to a stone building (the Kaaba)?",
+      "q_ur": "غیر مسلم کے اس اعتراض کا کیا جواب دیا جائے کہ مسلمان بھی پتھر کے بنے کعبے کے آگے سجدہ کرتے ہیں؟",
+      "q_ar": "كيف نرد على شبهة غير المسلم الذي يقول إن المسلمين يسجدون لحجارة الكعبة؟",
+      "q_rom": "Ghair muslim ke is aitraz ka kya jawab dein ke Musalman bhi patthar ke Kaabe ko sajdah karte hain?",
+      "tags": [
+        "aqeedah",
+        "kaaba",
+        "dawah"
+      ]
+    },
+    {
+      "t": 1306,
+      "q_en": "Can Muslims say 'Inna Lillahi wa Inna Ilayhi Raji'un' when a non-Muslim dies?",
+      "q_ur": "کیا غیر مسلم کے مرنے پر 'انا للہ وانا الیہ راجعون' پڑھ سکتے ہیں؟",
+      "q_ar": "هل يجوز قول إنا لله وإنا إليه راجعون عند وفاة غير المسلم؟",
+      "q_rom": "Kya ghair muslim ke marne par Inna lillahi wa inna ilayhi rajiun parh sakte hain?",
+      "tags": [
+        "non-muslims",
+        "death",
+        "dua"
+      ]
+    },
+    {
+      "t": 1342,
+      "q_en": "What does it mean that neither faith nor repentance is accepted at the time of death, and when does that moment begin?",
+      "q_ur": "موت کے وقت ایمان اور توبہ قبول نہ ہونے کا کیا مطلب ہے اور یہ وقت کب شروع ہوتا ہے؟",
+      "q_ar": "ما معنى عدم قبول الإيمان والتوبة عند حضور الموت ومتى يبدأ هذا الوقت؟",
+      "q_rom": "Maut ke waqt iman aur taubah qabool na hone ka kya matlab hai aur ye waqt kab shuru hota hai?",
+      "tags": [
+        "taubah",
+        "death",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 1398,
+      "q_en": "Is it permissible for women to wear hair extensions or artificial braids (artificial vs human hair)?",
+      "q_ur": "کیا خواتین کے لیے بالوں میں مصنوعی یا انسانی بالوں کی چوٹی (Hair extensions) لگانا جائز ہے؟",
+      "q_ar": "هل يجوز للنساء وصل الشعر بضفائر صناعية أو من شعر آدمي؟",
+      "q_rom": "Kya khawateen ke liye baalon mein masnoi ya insani baalon ki choti lagana jaiz hai?",
+      "tags": [
+        "hair",
+        "women",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1422,
+      "q_en": "What is the Islamic ruling on honor killing (Ghairat ke naam par qatl) and praising the killer as a hero?",
+      "q_ur": "غیرت کے نام پر قتل کا شرعی حکم کیا ہے اور کیا ایسے قاتل کو ہیرو قرار دینا درست ہے؟",
+      "q_ar": "ما الحكم الشرعي للقتل بدافع الشرف وهل يجوز تمجيد القاتل؟",
+      "q_rom": "Ghairat ke naam par qatl ka sharai hukm kya hai aur kya aise qatil ko hero qarar dena durust hai?",
+      "tags": [
+        "murder",
+        "law",
+        "hudud"
+      ]
+    },
+    {
+      "t": 1500,
+      "q_en": "If a company owner does not pay salaries, is complaining about him to coworkers considered backbiting (Gheebat)?",
+      "q_ur": "اگر کمپنی کا مالک تنخواہ نہ دے تو اس کا تذکرہ کرنا کیا غیبت شمار ہوگا؟",
+      "q_ar": "إذا لم يدفع صاحب العمل الرواتب فهل يُعد الحديث عن ذلك غيبة محرمة؟",
+      "q_rom": "Agar company ka malik tankhwah na de to uska tazkira karna kya gheebat shumar hoga?",
+      "tags": [
+        "gheebat",
+        "sin",
+        "work"
+      ]
+    },
+    {
+      "t": 1570,
+      "q_en": "If someone vowed (Mannat) to give a goat to a specific madrasa, can they give its cash value or give it to other poor people?",
+      "q_ur": "اگر کسی مدرسے میں بکرا دینے کی منت مانی ہو تو کیا اس کی قیمت یا کسی اور مستحق کو دینا جائز ہے؟",
+      "q_ar": "من نذر شاة لمدرسة معينة فهل يجوز دفع قيمتها نقداً أو صرفها لفقراء آخرين؟",
+      "q_rom": "Agar kisi madrasa mein bakra dene ki mannat mani ho to kya uski qeemat ya kisi aur mustahiq ko de sakte hain?",
+      "tags": [
+        "mannat",
+        "nadhr",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1634,
+      "q_en": "Is it proven from Hadith that the best fasts after Ramadan are in the month of Muharram?",
+      "q_ur": "کیا یہ حدیث سے ثابت ہے کہ رمضان کے بعد سب سے افضل روزے محرم الحرام کے ہیں؟",
+      "q_ar": "هل ثبت في الحديث أن أفضل الصيام بعد رمضان صيام شهر الله المحرم؟",
+      "q_rom": "Kya ye hadith se sabit hai ke ramazan ke baad sab se afzal roze Muharram ke hain?",
+      "tags": [
+        "muharram",
+        "roza",
+        "hadith"
+      ]
+    },
+    {
+      "t": 1670,
+      "q_en": "Is it permissible for an Imam to recite verses over peacock feathers and give them to people wishing for a baby boy?",
+      "q_ur": "بیٹے کی خواہش رکھنے والوں کو مور کے پر پر دم کر کے دینا شرعاً کیسا ہے؟",
+      "q_ar": "ما حكم القراءة على ريش الطاووس وإعطائه لمن يرغب في إنجاب ولد ذكر؟",
+      "q_rom": "Bete ki khwahish rakhne walon ko mor ke par par dam kar ke dena sharan kaisa hai?",
+      "tags": [
+        "ruqyah",
+        "superstition",
+        "fiqh"
+      ]
+    }
+  ]
+}

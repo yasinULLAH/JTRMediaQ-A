@@ -1,0 +1,256 @@
+{
+  "video_id": "qnCj_1fxoxk",
+  "url": "https://www.youtube.com/watch?v=qnCj_1fxoxk",
+  "duration_sec": 1271,
+  "chapters": [
+    {
+      "t": 28,
+      "q_en": "Do parents receive reward for their children's obligatory deeds?",
+      "q_ur": "کیا والدین کو اپنی اولاد کے فرائض ادا کرنے کا ثواب ملتا ہے؟",
+      "q_ar": "هل ينال الوالدان أجر الفرائض التي يؤديها أبناؤهما؟",
+      "q_rom": "Kya walidain ko apni aulad ke faraiz ada karne ka sawab milta hai?",
+      "tags": [
+        "parents",
+        "children",
+        "reward"
+      ]
+    },
+    {
+      "t": 108,
+      "q_en": "Fundraising online to build a mosque as Sadaqah Jariyah for a deceased person",
+      "q_ur": "مرحوم کے ایصالِ ثواب کے لیے آن لائن چندہ جمع کر کے مسجد بنانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم جمع التبرعات عبر الإنترنت لبناء مسجد صدقة جارية لميت؟",
+      "q_rom": "Marhoom ke isal-e-sawab ke liye online chanda jama kar ke masjid banane ka kya hukm hai?",
+      "tags": [
+        "sadaqah-jariyah",
+        "masjid",
+        "isal-e-sawab"
+      ]
+    },
+    {
+      "t": 164,
+      "q_en": "Is a new Mahr required when performing Tajdeed-e-Nikah (renewal of Nikah)?",
+      "q_ur": "کیا تجدیدِ نکاح کرتے وقت نیا مہر مقرر کرنا ضروری ہے؟",
+      "q_ar": "هل يجب مهر جديد عند تجديد النكاح؟",
+      "q_rom": "Kya tajdeed-e-nikah karte waqt naya mahr muqarrar karna zaroori hai?",
+      "tags": [
+        "nikah",
+        "mahr"
+      ]
+    },
+    {
+      "t": 232,
+      "q_en": "Does mosquito blood on clothes make them impure or affect Salah?",
+      "q_ur": "کیا کپڑوں پر مچھر کا خون لگنے سے کپڑے ناپاک ہو جاتے ہیں یا نماز پر اثر پڑتا ہے؟",
+      "q_ar": "هل ينجس دم البعوض الثياب أو يؤثر على صحة الصلاة؟",
+      "q_rom": "Kya kapron par machar ka khoon lagne se kapre napak ho jate hain ya namaz par asar parta hai?",
+      "tags": [
+        "taharah",
+        "salah"
+      ]
+    },
+    {
+      "t": 262,
+      "q_en": "Purifying impure clothes in a washing machine with a single bucket rinse",
+      "q_ur": "واشنگ مشین میں ناپاک کپڑے ایک بالٹی پانی سے کھنگال کر پاک کرنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم تطهير الثياب النجسة في الغسالة بشطفها بدلو ماء واحد؟",
+      "q_rom": "Washing machine mein napak kapre ek balti pani se khangal kar pak karne ka kya hukm hai?",
+      "tags": [
+        "taharah",
+        "washing-machine"
+      ]
+    },
+    {
+      "t": 328,
+      "q_en": "Using Miswak after finishing Wudu if one forgot during rinsing",
+      "q_ur": "کلی کرتے وقت مسواک بھول جائے تو کیا وضو کے بعد مسواک کر سکتا ہے؟",
+      "q_ar": "هل يشرع استخدام السواك بعد الفراغ من الوضوء لمن نسيه عند المضمضة؟",
+      "q_rom": "Kulli karte waqt miswak bhool jaye to kya wudu ke baad miswak kar sakta hai?",
+      "tags": [
+        "wudu",
+        "miswak"
+      ]
+    },
+    {
+      "t": 362,
+      "q_en": "Burying a Muslim in a non-Muslim graveyard in Belgium versus transporting the body home",
+      "q_ur": "بیلجیم میں مسلمان کو غیر مسلم قبرستان میں دفنانا یا میت وطن منتقل کرنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم دفن المسلم في مقبرة غير المسلمين في بلجيكا مقابل نقل الجثمان لبلده؟",
+      "q_rom": "Belgium mein musalman ko ghair muslim qabristan mein dafnana ya mayyat watan muntaqil karne ka kya hukm hai?",
+      "tags": [
+        "janazah",
+        "burial"
+      ]
+    },
+    {
+      "t": 420,
+      "q_en": "Islamic ruling on post-mortem or autopsy",
+      "q_ur": "اسلام میں پوسٹ مارٹم کروانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم تشريح الجثة في الإسلام؟",
+      "q_rom": "Islam mein post-mortem karwane ka kya hukm hai?",
+      "tags": [
+        "janazah",
+        "medical"
+      ]
+    },
+    {
+      "t": 542,
+      "q_en": "Taking a loan from a microfinance bank on interest-based installments",
+      "q_ur": "مائیکرو فنانس بینک سے سودی قسطوں پر قرض لینے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم أخذ قرض ربوي بالتقسيط من بنك التمويل الأصغر؟",
+      "q_rom": "Microfinance bank se soodi qiston par qarz lene ka kya hukm hai?",
+      "tags": [
+        "sood",
+        "loan"
+      ]
+    },
+    {
+      "t": 576,
+      "q_en": "Placing a wet hand on the head for Masah versus wiping the whole head",
+      "q_ur": "وضو میں صرف گیلا ہاتھ سر پر رکھ دینا کافی ہے یا پورے سر کا مسح کرنا ضروری ہے؟",
+      "q_ar": "هل يكفي وضع اليد المبللة على الرأس للمسح أم يجب مسح كامل الرأس؟",
+      "q_rom": "Wudu mein sirf geela hath sar par rakh dena kafi hai ya poore sar ka masah karna zaroori hai?",
+      "tags": [
+        "wudu",
+        "masah"
+      ]
+    },
+    {
+      "t": 618,
+      "q_en": "Ruling on facing the toes toward the Qibla during Sajdah",
+      "q_ur": "سجدے میں پاؤں کی انگلیوں کا رخ قبلے کی طرف رکھنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم توجيه أصابع القدمين نحو القبلة في السجود؟",
+      "q_rom": "Sajde mein paon ki ungliyon ka rukh qibla ki taraf rakhne ka kya hukm hai?",
+      "tags": [
+        "salah",
+        "sajdah"
+      ]
+    },
+    {
+      "t": 658,
+      "q_en": "How long must a latecomer stand after Takbir Tahrimah before joining Ruku?",
+      "q_ur": "مسبوق کو تکبیرِ تحریمہ کے بعد رکوع میں جانے سے پہلے کتنی دیر کھڑا رہنا ضروری ہے؟",
+      "q_ar": "كم يجب على المسبوق أن يقف بعد تكبيرة الإحرام قبل الهوي إلى الركوع؟",
+      "q_rom": "Masbooq ko takbir-e-tahrimah ke baad ruku mein jane se pehle kitni der khara rehna zaroori hai?",
+      "tags": [
+        "salah",
+        "masbooq",
+        "ruku"
+      ]
+    },
+    {
+      "t": 690,
+      "q_en": "Islamic ruling on conventional health insurance",
+      "q_ur": "مروجہ ہیلتھ انشورنس کروانے کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما الحكم الشرعي في التأمين الصحي التقليدي؟",
+      "q_rom": "Murawwajah health insurance karwane ka shari hukm kya hai?",
+      "tags": [
+        "insurance",
+        "finance"
+      ]
+    },
+    {
+      "t": 722,
+      "q_en": "Applying pigeon blood externally to treat paralysis",
+      "q_ur": "فالج کے علاج کے لیے کبوتر کا خون جسم پر لگانے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم التداوي بدهن الجسم بدم الحمام لعلاج الشلل؟",
+      "q_rom": "Falij ke ilaj ke liye kabootar ka khoon jism par lagane ka kya hukm hai?",
+      "tags": [
+        "medical",
+        "taharah",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 794,
+      "q_en": "Buying products from Qadiani-owned companies and the rumor about Lipton",
+      "q_ur": "قادیانی کمپنیوں کی مصنوعات خریدنے کا حکم اور لپٹن سے متعلق افواہ کی حقیقت",
+      "q_ar": "ما حكم شراء منتجات الشركات المملوكة للقاديانيين وحقيقة إشاعة ليبتون؟",
+      "q_rom": "Qadiani companiyon ki masnuaat kharidne ka hukm aur Lipton se mutalliq afwah ki haqeeqat",
+      "tags": [
+        "business",
+        "qadiani",
+        "boycott"
+      ]
+    },
+    {
+      "t": 856,
+      "q_en": "Praying two rakats Nafl after Witr given the Hadith to make Witr the last prayer",
+      "q_ur": "وتر کو آخری نماز بنانے کی حدیث کے باوجود وتر کے بعد دو رکعت نفل پڑھنے کا کیا حکم ہے؟",
+      "q_ar": "ما حكم صلاة ركعتي نفل بعد الوتر مع حديث اجعلوا آخر صلاتكم وترا؟",
+      "q_rom": "Witr ko aakhiri namaz banane ki hadith ke bawajood witr ke baad do rakat nafl parhne ka kya hukm hai?",
+      "tags": [
+        "salah",
+        "witr",
+        "nafl"
+      ]
+    },
+    {
+      "t": 918,
+      "q_en": "Is reciting Thana in every rakat of Salatul Tasbih Sunnah?",
+      "q_ur": "کیا صلوٰۃ التسبیح کی ہر رکعت میں ثناء پڑھنا سنت ہے؟",
+      "q_ar": "هل يسن قراءة دعاء الاستفتاح في كل ركعة من صلاة التسبيح؟",
+      "q_rom": "Kya Salatul Tasbih ki har rakat mein thana parhna sunnah hai?",
+      "tags": [
+        "salah",
+        "salatul-tasbih"
+      ]
+    },
+    {
+      "t": 934,
+      "q_en": "Giving one Adhan for multiple newborns in a hospital room versus individually",
+      "q_ur": "ہسپتال کے کمرے میں کئی نومولود بچوں کے لیے ایک اذان کافی ہے یا سب کے کان میں الگ الگ؟",
+      "q_ar": "هل يكفي أذان واحد لعدة مواليد في غرفة المستشفى أم يؤذن في أذن كل مولود؟",
+      "q_rom": "Hospital ke kamre mein kai naumaulood bachon ke liye ek adhan kafi hai ya sab ke kaan mein alag alag?",
+      "tags": [
+        "adhan",
+        "children"
+      ]
+    },
+    {
+      "t": 968,
+      "q_en": "Masnoon duas and Ruqyah to protect young children from the evil eye",
+      "q_ur": "چھوٹے بچوں کو نظرِ بد سے بچانے کے لیے مسنون دعائیں اور دم کیا ہیں؟",
+      "q_ar": "ما الأدعية المسنونة والرقية لحفظ الأطفال من العين؟",
+      "q_rom": "Chote bachon ko nazar-e-bad se bachane ke liye masnoon duain aur dam kya hain?",
+      "tags": [
+        "dua",
+        "ruqyah",
+        "evil-eye"
+      ]
+    },
+    {
+      "t": 1044,
+      "q_en": "Does a sister verbally waiving her inheritance before her father's death forfeit her share?",
+      "q_ur": "والد کی زندگی میں بہن کا زبانی طور پر وراثت معاف کر دینے سے کیا اس کا حصہ ساقط ہو جاتا ہے؟",
+      "q_ar": "هل يسقط حق الأخت في الميراث إذا تنازلت عنه شفهيا قبل وفاة أبيها؟",
+      "q_rom": "Walid ki zindagi mein behan ka zabani taur par wirasat maaf kar dene se kya us ka hissa saqit ho jata hai?",
+      "tags": [
+        "inheritance",
+        "miras"
+      ]
+    },
+    {
+      "t": 1128,
+      "q_en": "Opening a fourth gate in a graveyard boundary wall if people use it as a shortcut",
+      "q_ur": "قبرستان کی چاردیواری میں چوتھا دروازہ کھولنے کا حکم جب لوگ اسے راستہ بنا لیں",
+      "q_ar": "ما حكم فتح باب رابع في سور المقبرة إذا اتخذه الناس ممرا مختصرا؟",
+      "q_rom": "Qabristan ki chardiwari mein chautha darwaza kholne ka hukm jab log use rasta bana lein",
+      "tags": [
+        "graveyard",
+        "waqf"
+      ]
+    },
+    {
+      "t": 1192,
+      "q_en": "Ruling on the Rajab custom of reciting Surah Al-Mulk with specific sweets",
+      "q_ur": "ماہِ رجب میں مخصوص مٹھائی کے ساتھ سورہ ملک پڑھنے کی رسم کا کیا حکم ہے؟",
+      "q_ar": "ما حكم عادة قراءة سورة الملك في شهر رجب مع توزيع حلوى معينة؟",
+      "q_rom": "Mah-e-Rajab mein makhsoos mithai ke sath Surah Mulk parhne ki rasm ka kya hukm hai?",
+      "tags": [
+        "rajab",
+        "bidah"
+      ]
+    }
+  ]
+}

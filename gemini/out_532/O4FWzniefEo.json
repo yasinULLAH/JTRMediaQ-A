@@ -1,0 +1,127 @@
+{
+  "video_id": "O4FWzniefEo",
+  "url": "https://www.youtube.com/watch?v=O4FWzniefEo",
+  "duration_sec": 6397,
+  "chapters": [
+    {
+      "t": 710,
+      "q_en": "Why Muslims use Halal certification on food products and comparison with Kosher standards",
+      "q_ur": "مسلمان اپنی خوراک کی مصنوعات پر حلال سرٹیفکیٹ کیوں استعمال کرتے ہیں؟",
+      "q_ar": "لماذا يستخدم المسلمون شهادة الحلال على المنتجات الغذائية ومقارنتها بمعايير الكوشر؟",
+      "q_rom": "Musalman khane ki cheezon par halal certificate kyun istemal karte hain",
+      "tags": ["halal-haram", "food", "fiqh"]
+    },
+    {
+      "t": 1045,
+      "q_en": "Islamic ruling on state-level warfare and self-defense vs absolute pacifism and prohibition of individual violence",
+      "q_ur": "اسلام میں ریاستی سطح پر جنگ اور دفاع کا اصول، مطلق عدمِ تشدد پر سوال اور انفرادی تشدد کی ممانعت",
+      "q_ar": "ضوابط الحرب والدفاع على مستوى الدولة في الإسلام مقابل السلمية المطلقة وحرمة العنف الفردي",
+      "q_rom": "Islam mein riyasati satah par jang aur difa ka usool aur infiradi tashaddud ki mumaniat",
+      "tags": ["jihad", "fiqh", "seerah"]
+    },
+    {
+      "t": 2090,
+      "q_en": "Conditions for offensive Jihad (Jihad-e-Iqdami) and whether war captivity applies to combatants or civilians",
+      "q_ur": "جہادِ اقدامی کے شرعی اصول اور جنگی قیدیوں کے احکام کا اطلاق فوجیوں پر ہے یا عام عوام پر؟",
+      "q_ar": "ضوابط الجهاد الإقدامي وهل تنطبق أحكام الأسر والرق على المقاتلين أم على المدنيين؟",
+      "q_rom": "Jihad e iqdami ke sharai usool aur jangi qaidiyon ke ahkam faujiyon par hain ya awam par",
+      "tags": ["jihad", "fiqh", "history"]
+    },
+    {
+      "t": 2300,
+      "q_en": "Why earlier prophets' messages changed and how Islam is preserved through centennial revivalists (Tajdid / Mujaddid)",
+      "q_ur": "سابقہ انبیاء کے پیغامات کیوں بدلتے رہے اور اسلام میں تجدید و مجددین کے ذریعے دین کی حفاظت",
+      "q_ar": "لماذا تغيرت رسالات الأنبياء السابقين وكيف يُحفظ الإسلام عبر التجديد والمجددين كل قرن؟",
+      "q_rom": "Sabiqa anbiya ke paighamat kyun badle aur Islam mein tajdeed aur mujaddid ke zariye deen ki hifazat",
+      "tags": ["aqeedah", "hadith", "prophets"]
+    },
+    {
+      "t": 3260,
+      "q_en": "Explanation of Sahih Muslim Hadith on being aided with awe/dread (Nusirtu bir-ru'b) and war spoils: state deterrence vs Dawah",
+      "q_ur": "صحیح مسلم کی حدیث (نصرت بالرعب) اور مالِ غنیمت کی وضاحت: ریاستی رعب بمقابلہ دعوتِ اسلام",
+      "q_ar": "شرح حديث صحيح مسلم (نُصرت بالرعب مسيرة شهر) والفرق بين هيبة الدولة ونشر الإسلام بالدعوة",
+      "q_rom": "Sahih Muslim ki hadith nusirtu bir rub aur mal e ghanimat ki wazahat riyasati rob aur dawat",
+      "tags": ["hadith", "seerah", "aqeedah"]
+    },
+    {
+      "t": 3840,
+      "q_en": "Historical reason and Seerah references for the execution of Ka'b ibn al-Ashraf in Madinah",
+      "q_ur": "کعب بن اشرف کے قتل کی تاریخی وجوہات اور سیرت و حدیث کے مستند حوالے",
+      "q_ar": "الأسباب التاريخية والمراجع الموثقة في السيرة والحديث لمقتل كعب بن الأشرف في المدينة",
+      "q_rom": "Kab bin Ashraf ke qatl ki tarikhi wajuhat aur seerat o hadith ke hawale",
+      "tags": ["seerah", "history", "hadith"]
+    },
+    {
+      "t": 4385,
+      "q_en": "Does Islam accept an enemy's surrender in war and what is the ruling on fleeing the battlefield (At-tawalli yawm az-zahf)?",
+      "q_ur": "کیا اسلام میں دشمن کا ہتھیار ڈالنا قبول کیا جاتا ہے اور میدانِ جنگ سے بھاگنے (تولی یوم الزحف) کا حکم",
+      "q_ar": "هل يقبل الإسلام استسلام العدو في الحرب وما حكم الفرار من الزحف؟",
+      "q_rom": "Kya Islam mein dushman ka surrender qubool hota hai aur maidan e jang se bhagne ka hukm",
+      "tags": ["jihad", "fiqh"]
+    },
+    {
+      "t": 4745,
+      "q_en": "Islamic ruling on speakers who elevate Hazrat Ali (RA) above Prophet Muhammad (PBUH) or Allah",
+      "q_ur": "حضرت علی رضی اللہ عنہ کا مقام نبی کریم ﷺ یا اللہ تعالیٰ سے بلند بیان کرنے والوں کا شرعی حکم",
+      "q_ar": "الحكم الشرعي فيمن يرفع مقام علي رضي الله عنه فوق النبي ﷺ أو الله تعالى",
+      "q_rom": "Hazrat Ali RA ka maqam Nabi SAW ya Allah se buland kehne walon ka sharai hukm",
+      "tags": ["aqeedah", "kufr", "shirk"]
+    },
+    {
+      "t": 5020,
+      "q_en": "Does Allah consulting creation imply any deficiency in His knowledge?",
+      "q_ur": "اگر اللہ تعالیٰ مخلوق سے مشورہ کرے تو کیا اس سے علم کی کمی لازم آتی ہے؟",
+      "q_ar": "هل استشارة الله تعالى لمخلوقاته تعني نقصاً في علمه؟",
+      "q_rom": "Agar Allah makhlooq se mashwara kare to kya is se ilm ki kami lazim ati hai",
+      "tags": ["aqeedah", "theology"]
+    },
+    {
+      "t": 5080,
+      "q_en": "Concept and authenticity of Karamat (miracles of Sahaba) like the flour mill in Bukhari and Barakah in food",
+      "q_ur": "صحابہ اور اولیاء کی کرامات (مثلاً چکی سے آٹا نکلنے کا واقعہ) اور بسم اللہ سے کھانے میں برکت کی حقیقت",
+      "q_ar": "حقيقة كرامات الصحابة والأولياء مثل قصة الرحى في البخاري وبركة التسمية على الطعام",
+      "q_rom": "Sahaba ki karamat aur chakki se aata nikalne ka waqia aur bismillah se khane mein barkat",
+      "tags": ["hadith", "aqeedah", "karamat"]
+    },
+    {
+      "t": 5250,
+      "q_en": "How a recovering drug or alcohol addict returning to Islam can stay steadfast on Deen",
+      "q_ur": "نشے اور شراب سے توبہ کر کے دین کی طرف آنے والا شخص استقامت کیسے اختیار کرے؟",
+      "q_ar": "كيف يثبت التائب من المخدرات والخمر على طريق الالتزام والدين؟",
+      "q_rom": "Nashe aur sharab se tauba kar ke deen par ane wala shakhs istiqamat kaise ikhtiyar kare",
+      "tags": ["tauba", "islah", "namaz"]
+    },
+    {
+      "t": 5580,
+      "q_en": "Predestination (Taqdeer) and accountability for childhood abuse or addiction before maturity",
+      "q_ur": "بچپن میں زیادتی یا نشے کا شکار ہونے کا تقدیر سے تعلق اور بلوغت کے بعد شرعی ذمہ داری",
+      "q_ar": "علاقة القدر بتعرض الطفل للإساءة أو الإدمان قبل البلوغ وحدود المسؤولية الشرعية بعد الرشد",
+      "q_rom": "Bachpan mein child abuse ya nashe ka taqdeer se talluq aur bulughat ke baad hisab",
+      "tags": ["taqdeer", "aqeedah", "fiqh"]
+    },
+    {
+      "t": 5860,
+      "q_en": "Why most people are born into non-Muslim families and whether anyone is punished for what is beyond their control",
+      "q_ur": "دنیا کی اکثریت کا غیر مسلم گھرانوں میں پیدا ہونا اور غیر اختیاری امور پر آخرت میں بازپرس کا اصول",
+      "q_ar": "لماذا يولد أغلب الناس في أسر غير مسلمة وهل يُحاسب الإنسان على ما هو خارج عن إرادته؟",
+      "q_rom": "Dunya ki aksariyat ka ghair muslim gharon mein paida hona aur ghair ikhtiyari baton par hisab",
+      "tags": ["aqeedah", "taqdeer", "akhirah"]
+    },
+    {
+      "t": 6135,
+      "q_en": "Reconciling Quranic verses on not making the dead hear with Hadith on greeting graveyard inhabitants",
+      "q_ur": "مُردوں کے سننے نہ سننے سے متعلق قرآنی آیات اور قبرستان میں سلام کی احادیث میں تطبیق",
+      "q_ar": "الجمع بين الآيات القرآنية حول عدم إسماع الموتى وأحاديث السلام على أهل القبور وسماعهم",
+      "q_rom": "Murdon ke sunne na sunne par qurani ayat aur qabristan mein salam ki ahadees mein tatbeeq",
+      "tags": ["aqeedah", "quran", "hadith"]
+    },
+    {
+      "t": 6280,
+      "q_en": "If time and space are creations of Allah, how are Paradise and Hell eternal?",
+      "q_ur": "اگر زمان و مکان مخلوق ہیں تو جنت اور جہنم ہمیشہ کیسے رہیں گے؟",
+      "q_ar": "إذا كان الزمان والمكان مخلوقين فكيف تكون الجنة والنار خالدتين أبدياً؟",
+      "q_rom": "Agar zaman o makan makhlooq hain to jannat aur jahannam hamesha kaise rahenge",
+      "tags": ["aqeedah", "akhirah", "theology"]
+    }
+  ]
+}

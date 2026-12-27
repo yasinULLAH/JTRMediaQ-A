@@ -1,0 +1,31 @@
+{
+  "video_id": "oCzIM_yBGis",
+  "url": "https://www.youtube.com/watch?v=oCzIM_yBGis",
+  "duration_sec": 676,
+  "chapters": [
+    {
+      "t": 4,
+      "q_en": "Can a person study to become an Alim (Islamic scholar) against their parents' wishes?",
+      "q_ur": "کیا والدین کی مرضی کے بغیر عالم دین بننا جائز ہے؟",
+      "q_ar": "هل يجوز طلب العلم الشرعي ليصبح عالما بدون رضا الوالدين؟",
+      "q_rom": "Kya walidain ki marzi ke baghair aalim-e-deen banna jaiz hai?",
+      "tags": [
+        "parents",
+        "knowledge",
+        "obedience"
+      ]
+    },
+    {
+      "t": 321,
+      "q_en": "Can parents give higher-tier schooling to a son than a daughter when they cannot afford both?",
+      "q_ur": "مالی گنجائش کم ہونے پر کیا والدین بیٹے اور بیٹی کی تعلیم کے معیار میں فرق کر سکتے ہیں؟",
+      "q_ar": "هل يجوز للوالدين التفاوت بين الابن والبنت في مستوى التعليم عند ضيق ذات اليد؟",
+      "q_rom": "Mali gunjaish kam hone par kya walidain bete aur beti ki taleem mein farq kar sakte hain?",
+      "tags": [
+        "parenting",
+        "education",
+        "justice"
+      ]
+    }
+  ]
+}

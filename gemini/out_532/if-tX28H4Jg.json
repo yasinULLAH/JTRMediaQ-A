@@ -1,0 +1,535 @@
+{
+  "video_id": "if-tX28H4Jg",
+  "url": "https://www.youtube.com/watch?v=if-tX28H4Jg",
+  "duration_sec": 3540,
+  "chapters": [
+    {
+      "t": 6,
+      "q_en": "Is it better for women to pray Taraweeh in congregation outside or at home?",
+      "q_ur": "خواتین کے لیے تراویح گھر میں پڑھنا افضل ہے یا باہر جماعت سے؟",
+      "q_ar": "هل الأفضل للنساء صلاة التراويح في البيت أم جماعة في المسجد؟",
+      "q_rom": "Khawateen ki taraweeh ka afzal tariqa ghar mein ya bahar?",
+      "tags": [
+        "taraweeh",
+        "women"
+      ]
+    },
+    {
+      "t": 22,
+      "q_en": "What should a wife do if her husband forbids her from observing the obligatory Ramadan fast?",
+      "q_ur": "اگر شوہر بیوی کو رمضان کا فرض روزہ رکھنے سے روکے تو بیوی کیا کرے؟",
+      "q_ar": "ماذا تفعل الزوجة إذا منعها زوجها من صيام فرض رمضان؟",
+      "q_rom": "Shohar farz roze se roke to biwi kya kare?",
+      "tags": [
+        "rozah",
+        "nikah"
+      ]
+    },
+    {
+      "t": 52,
+      "q_en": "Eating mistakenly after Sehri ends, and whether Sehri ends at Fajr Adhan or Subh Sadiq",
+      "q_ur": "سحری کا وقت ختم ہونے کے بعد غلطی سے کھانے کا حکم اور انتہائے سحر کا اصل وقت",
+      "q_ar": "حكم الأكل خطأ بعد انتهاء وقت السحور وهل ينتهي السحور بالأذان أم بطلوع الفجر؟",
+      "q_rom": "Sehri khatam hone ka waqt kya hai aur baad mein kha liya to hukm",
+      "tags": [
+        "rozah",
+        "sehri"
+      ]
+    },
+    {
+      "t": 146,
+      "q_en": "Is Zakat due on a plot bought to build a house with a conditional thought of reselling it?",
+      "q_ur": "گھر بنانے کی نیت سے خریدا گیا پلاٹ اگر اچھا ملنے پر بیچنے کا ارادہ ہو تو زکوٰۃ کا حکم",
+      "q_ar": "حكم الزكاة على أرض اشتريت للبناء مع نية بيعها إن وجدت أرضا أفضل",
+      "q_rom": "Plot kis niyyat se kharidein to zakat farz hogi?",
+      "tags": [
+        "zakat",
+        "property"
+      ]
+    },
+    {
+      "t": 214,
+      "q_en": "Must a full lunar year pass on a newly purchased trade property before Zakat is due on it?",
+      "q_ur": "کیا زکوٰۃ کی تاریخ سے چند ماہ پہلے خریدی گئی تجارتی پراپرٹی پر سال گزرنا ضروری ہے؟",
+      "q_ar": "هل يشترط مرور حول مستقل على عقار تجاري اشتري قبل موعد الزكاة بأشهر؟",
+      "q_rom": "Property par zakat ke liye alag se saal guzarna zaruri hai?",
+      "tags": [
+        "zakat",
+        "property"
+      ]
+    },
+    {
+      "t": 324,
+      "q_en": "Is fasting obligatory on a breastfeeding or pregnant mother?",
+      "q_ur": "کیا دودھ پلانے والی اور حاملہ عورت پر رمضان کا روزہ فرض ہے؟",
+      "q_ar": "هل يجب الصيام على المرأة المرضع والحامل في رمضان؟",
+      "q_rom": "Doodh pilati maa aur hamila aurat par roza farz hoga?",
+      "tags": [
+        "rozah",
+        "women"
+      ]
+    },
+    {
+      "t": 412,
+      "q_en": "Can two women observe I'tikaf together in the same house?",
+      "q_ur": "کیا ایک گھر میں دو خواتین اکٹھے اعتکاف کر سکتی ہیں؟",
+      "q_ar": "هل يجوز لامرأتين الاعتكاف معا في بيت واحد؟",
+      "q_rom": "Ek ghar mein do khawateen ka itikaf karna kaisa hai?",
+      "tags": [
+        "itikaf",
+        "women"
+      ]
+    },
+    {
+      "t": 454,
+      "q_en": "What kind of vomiting breaks the fast?",
+      "q_ur": "روزے میں کون سی الٹی سے روزہ ٹوٹ جاتا ہے اور کون سی سے نہیں؟",
+      "q_ar": "متى يفسد الصوم بالقيء ومتى لا يفسد؟",
+      "q_rom": "Kaun si ulti se roza toot jata hai?",
+      "tags": [
+        "rozah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 532,
+      "q_en": "Is fasting obligatory on a 10-year-old girl who has reached puberty?",
+      "q_ur": "اگر دس سال کی بچی بالغ ہو جائے تو کیا اس پر روزہ فرض ہو جاتا ہے؟",
+      "q_ar": "هل يجب الصيام على فتاة عمرها عشر سنوات إذا بلغت؟",
+      "q_rom": "Chhoti bachi baligh ho jaye to kya roza farz ho jayega?",
+      "tags": [
+        "rozah",
+        "bulugh"
+      ]
+    },
+    {
+      "t": 564,
+      "q_en": "Is the fast valid if one sleeps all day and only wakes up for prayers?",
+      "q_ur": "روزہ رکھ کر دن بھر سوتے رہنے اور صرف نماز کے وقت اٹھنے کا حکم",
+      "q_ar": "حكم النوم طوال النهار في رمضان والاستيقاظ للصلاة فقط",
+      "q_rom": "Roza rakh kar din bhar sote rehna kaisa hai?",
+      "tags": [
+        "rozah",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 640,
+      "q_en": "Ruling on playing PUBG all day while fasting",
+      "q_ur": "روزے کی حالت میں سارا دن پب جی گیم کھیلنے کا شرعی حکم",
+      "q_ar": "حكم قضاء نهار الصيام في لعب ألعاب الفيديو مثل ببجي",
+      "q_rom": "Roze ke doran PUBG game khelna kaisa hai?",
+      "tags": [
+        "rozah",
+        "gaming"
+      ]
+    },
+    {
+      "t": 686,
+      "q_en": "Who is obligated to pay Sadaqah-e-Fitr and what is its Nisab?",
+      "q_ur": "صدقہ فطر کس پر واجب ہے اور اس کا نصاب کیا ہے؟",
+      "q_ar": "على من تجب زكاة الفطر وما هو نصابها؟",
+      "q_rom": "Sadqah e fitr kis par wajib hai aur nisab kya hai?",
+      "tags": [
+        "fitrana",
+        "nisab"
+      ]
+    },
+    {
+      "t": 854,
+      "q_en": "Can Sadaqah-e-Fitr be paid at the start of Ramadan or before Ramadan?",
+      "q_ur": "کیا صدقہ فطر رمضان کے شروع میں یا رمضان سے پہلے ادا کیا جا سکتا ہے؟",
+      "q_ar": "هل يجوز تعجيل إخراج زكاة الفطر في أول رمضان أو قبله؟",
+      "q_rom": "Kya fitrana Ramadan ke shuru mein de sakte hain?",
+      "tags": [
+        "fitrana",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 870,
+      "q_en": "Does fasting in Ramadan forgive major sins without repentance?",
+      "q_ur": "کیا رمضان کے روزوں سے کبیرہ گناہ بغیر توبہ کے معاف ہو جاتے ہیں؟",
+      "q_ar": "هل يكفر صيام رمضان الكبائر بدون توبة؟",
+      "q_rom": "Kya roze se tamam kabirah gunah maaf ho jate hain?",
+      "tags": [
+        "rozah",
+        "taubah"
+      ]
+    },
+    {
+      "t": 912,
+      "q_en": "How to achieve self-reformation (Islah-e-Nafs) during Ramadan?",
+      "q_ur": "رمضان المبارک میں اصلاحِ نفس اور گناہوں سے بچنے کا طریقہ",
+      "q_ar": "كيفية إصلاح النفس والتخلص من الذنوب في شهر رمضان",
+      "q_rom": "Ramadan mein islah e nafs ka tariqa kya hai?",
+      "tags": [
+        "ramadan",
+        "taubah"
+      ]
+    },
+    {
+      "t": 1014,
+      "q_en": "Is eating until completely full at Sehri a Sunnah?",
+      "q_ur": "کیا پیٹ بھر کر سحری کھانا سنت ہے؟",
+      "q_ar": "هل الأكل حتى الشبع التام في السحور سنة؟",
+      "q_rom": "Kya pait bhar kar sehri khana sunnat hai?",
+      "tags": [
+        "sehri",
+        "sunnah"
+      ]
+    },
+    {
+      "t": 1050,
+      "q_en": "Must women cover their heads during Quran recitation and Adhan, and reciting softly near non-mahrams?",
+      "q_ur": "کیا قرآن پڑھتے اور اذان کے وقت عورت کے لیے دوپٹہ اوڑھنا ضروری ہے؟",
+      "q_ar": "هل يجب على المرأة تغطية رأسها عند تلاوة القرآن وعند سماع الأذان؟",
+      "q_rom": "Quran parhte waqt aur azan par dupatta orhna zaruri hai?",
+      "tags": [
+        "quran",
+        "purdah"
+      ]
+    },
+    {
+      "t": 1166,
+      "q_en": "Talking during Quran recitation: should one recite Ta'awwudh and Bismillah upon resuming?",
+      "q_ur": "تلاوت کے دوران بات چیت کرنے کے بعد دوبارہ تلاوت کیسے شروع کریں؟",
+      "q_ar": "حكم قطع التلاوة للكلام وهل يعيد الاستعاذة والبسملة عند الاستئناف؟",
+      "q_rom": "Tilawat ke doran baat cheet ke baad dobara tilawat kaise shuru karein?",
+      "tags": [
+        "quran",
+        "adab"
+      ]
+    },
+    {
+      "t": 1222,
+      "q_en": "How should a wife respond if her husband wants a second marriage due to her infertility?",
+      "q_ur": "بیماری کی وجہ سے اولاد نہ ہونے پر شوہر دوسری شادی کرنا چاہے تو بیوی کیا کرے؟",
+      "q_ar": "كيف تتصرف الزوجة إذا أراد زوجها التعدد بسبب عدم الإنجاب؟",
+      "q_rom": "Bacha pane ke liye shohar dosri shadi karna chahe to biwi kya kare?",
+      "tags": [
+        "nikah",
+        "polygamy"
+      ]
+    },
+    {
+      "t": 1332,
+      "q_en": "Does water from the lips entering the mouth during Wudu break the fast?",
+      "q_ur": "وضو کرتے وقت چہرے یا ہونٹ کا پانی منہ میں چلا جائے تو روزے کا حکم",
+      "q_ar": "حكم دخول ماء الوضوء من الشفتين إلى الفم أثناء الصيام",
+      "q_rom": "Wuzu karte waqt honth ka pani munh mein chala jaye to roze ka hukm",
+      "tags": [
+        "rozah",
+        "wudu"
+      ]
+    },
+    {
+      "t": 1378,
+      "q_en": "How much Sadaqah-e-Fitr must be paid (grain vs cash)?",
+      "q_ur": "صدقہ فطر کتنا ادا کریں اور کون کون سی چیزیں یا نقد قیمت دی جا سکتی ہے؟",
+      "q_ar": "ما مقدار زكاة الفطر وما الأصناف المجزئة وهل تجوز القيمة؟",
+      "q_rom": "Sadqah e fitr kitna ada karein aur kya cheezein de sakte hain?",
+      "tags": [
+        "fitrana",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1466,
+      "q_en": "Which country's wheat rate applies when an expat in Saudi Arabia pays Fitrana for family in Pakistan?",
+      "q_ur": "سعودی عرب میں مقیم شخص اپنے اور پاکستان میں بچوں کا صدقہ فطر کس ملک کے ریٹ پر ادا کرے؟",
+      "q_ar": "بأي سعر بلد يخرج المقيم في السعودية زكاة الفطر عن نفسه وأولاده في باكستان؟",
+      "q_rom": "Bairoon e mulk wale kitna sadqah e fitr ada karein?",
+      "tags": [
+        "fitrana",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1512,
+      "q_en": "Priority order of deserving recipients for Zakat and charity",
+      "q_ur": "زکوٰۃ اور صدقے میں سب سے پہلا حق کس کا ہے؟",
+      "q_ar": "ترتيب الأولوية في مستحقي الزكاة والصدقة بين الأقارب والمدارس والفقراء",
+      "q_rom": "Zakat aur sadqe mein pehla haq kiska hai?",
+      "tags": [
+        "zakat",
+        "charity"
+      ]
+    },
+    {
+      "t": 1566,
+      "q_en": "Method of obligatory Ghusl while fasting and whether it must be repeated after Iftar",
+      "q_ur": "روزے کی حالت میں فرض غسل کا طریقہ اور کیا افطار کے بعد دوبارہ غسل کرنا ہوگا؟",
+      "q_ar": "كيفية الغسل الواجب للصائم وهل يلزم إعادته بعد الإفطار؟",
+      "q_rom": "Roze mein ghusl ka tariqa kya hai?",
+      "tags": [
+        "rozah",
+        "ghusl"
+      ]
+    },
+    {
+      "t": 1600,
+      "q_en": "Ruling on bathing during I'tikaf (Fard Ghusl vs Friday bath)",
+      "q_ur": "اعتکاف کے دوران نہانے (فرض غسل یا جمعہ کے غسل) کا حکم",
+      "q_ar": "حكم الاغتسال في الاعتكاف للجنابة أو ليوم الجمعة",
+      "q_rom": "Itikaf mein nahane ka hukm kya hai?",
+      "tags": [
+        "itikaf",
+        "ghusl"
+      ]
+    },
+    {
+      "t": 1634,
+      "q_en": "How to make up (Qaza) a broken I'tikaf and its required fast",
+      "q_ur": "اعتکاف درمیان میں ٹوٹ جائے تو کتنے دن کی قضا اور روزے کا حکم",
+      "q_ar": "كيفية قضاء الاعتكاف المقطوع وعدد أيامه وحكم الصيام فيه",
+      "q_rom": "Itikaf ki qaza ka tariqa kya hai?",
+      "tags": [
+        "itikaf",
+        "qaza"
+      ]
+    },
+    {
+      "t": 1678,
+      "q_en": "Can one break I'tikaf upon hearing of a close relative's death?",
+      "q_ur": "کیا قریبی رشتہ دار کی وفات کی خبر پر اعتکاف توڑ کر جانا جائز ہے؟",
+      "q_ar": "هل يجوز قطع الاعتكاف لحضور جنازة قريب؟",
+      "q_rom": "Itikaf torna kab jaiz hai aur kya fautgi par tor sakte hain?",
+      "tags": [
+        "itikaf",
+        "janazah"
+      ]
+    },
+    {
+      "t": 1718,
+      "q_en": "Can a woman do household chores or cook during I'tikaf?",
+      "q_ur": "کیا عورت اعتکاف کے دوران گھر کے کام کاج اور کھانا پکا سکتی ہے؟",
+      "q_ar": "هل يجوز للمرأة المعتكفة القيام بأعمال البيت والطبخ؟",
+      "q_rom": "Aurat ka doran e itikaf ghar ke kaam kaj karna kaisa hai?",
+      "tags": [
+        "itikaf",
+        "women"
+      ]
+    },
+    {
+      "t": 1748,
+      "q_en": "Can Zakat be given to a widow with bank savings for her children's marriage, or to her orphans?",
+      "q_ur": "بینک میں بچوں کی شادی کی رقم رکھنے والی بیوہ اور اس کے یتیم بچوں کو زکوٰۃ دینے کا حکم",
+      "q_ar": "حكم إعطاء الزكاة لأرملة تملك مالا مدخرا لزواج أبنائها أو لأبنائها الأيتام",
+      "q_rom": "Bewa aur yateem ko zakat dene ka hukm",
+      "tags": [
+        "zakat",
+        "family"
+      ]
+    },
+    {
+      "t": 1806,
+      "q_en": "Should one break the fast at sunset time or at Maghrib Adhan?",
+      "q_ur": "افطار سورج غروب ہونے کے وقت پر کریں یا مغرب کی اذان پر؟",
+      "q_ar": "هل يفطر الصائم بغروب الشمس أم بسماع أذان المغرب؟",
+      "q_rom": "Iftar azan par karein ya ghuroob ke waqt par?",
+      "tags": [
+        "rozah",
+        "iftar"
+      ]
+    },
+    {
+      "t": 1876,
+      "q_en": "Is Zakat obligatory on personal mobile phones vs mobile shop inventory?",
+      "q_ur": "کیا ذاتی استعمال کے موبائل یا دکان کے موبائلوں پر زکوٰۃ فرض ہے؟",
+      "q_ar": "هل تجب الزكاة على الهاتف الشخصي أم على هواتف التجارة فقط؟",
+      "q_rom": "Kya mobile par zakat farz hai?",
+      "tags": [
+        "zakat",
+        "business"
+      ]
+    },
+    {
+      "t": 1910,
+      "q_en": "Ruling on paying Zakat on rotating savings committee (BC) money",
+      "q_ur": "کمیٹی (بی سی) کے پیسوں پر زکوٰۃ کا شرعی حکم",
+      "q_ar": "حكم الزكاة على أموال الجمعيات المالية التعاونية",
+      "q_rom": "Committee ke paison par zakat ka hukm",
+      "tags": [
+        "zakat",
+        "muamalat"
+      ]
+    },
+    {
+      "t": 2004,
+      "q_en": "Can one pray 8 rak'ats of Taraweeh or pray sitting due to extreme fatigue?",
+      "q_ur": "تھکاوٹ کی وجہ سے آٹھ رکعت تراویح یا بیٹھ کر تراویح پڑھنے کا حکم",
+      "q_ar": "حكم صلاة التراويح ثمان ركعات أو جالسا بسبب التعب الشديد",
+      "q_rom": "Thakawat ki wajah se 8 rakat taraweeh ya baith kar parhna kaisa hai?",
+      "tags": [
+        "taraweeh",
+        "salah"
+      ]
+    },
+    {
+      "t": 2076,
+      "q_en": "Can a healthy person pay Fidyah instead of fasting due to lack of habit?",
+      "q_ur": "کیا صحت مند شخص عادت نہ ہونے کی وجہ سے روزے کی جگہ فدیہ دے سکتا ہے؟",
+      "q_ar": "هل يجوز للشخص الصحيح دفع الفدية بدلا من الصيام لعدم تعوده عليه؟",
+      "q_rom": "Sehatmand shakhs roze ki jagah fidyah de sakta hai?",
+      "tags": [
+        "rozah",
+        "fidyah"
+      ]
+    },
+    {
+      "t": 2134,
+      "q_en": "Why is leaving the mosque for a non-obligatory bath prohibited during I'tikaf?",
+      "q_ur": "اعتکاف میں بغیر فرض غسل کے نہانے کے لیے مسجد سے باہر نکلنا کیوں منع ہے؟",
+      "q_ar": "لماذا يمنع الخروج من المسجد للاغتسال التبردي أثناء الاعتكاف؟",
+      "q_rom": "Itikaf mein ghusl ke liye bahar nikalna kyun mana hai?",
+      "tags": [
+        "itikaf",
+        "ghusl"
+      ]
+    },
+    {
+      "t": 2210,
+      "q_en": "Is the punishment for sins multiplied during Ramadan like rewards?",
+      "q_ur": "کیا رمضان المبارک میں نیکی کے ثواب کی طرح گناہ کی سزا بھی بڑھ جاتی ہے؟",
+      "q_ar": "هل تتضاعف عقوبة السيئات في رمضان كما تتضاعف الحسنات؟",
+      "q_rom": "Kya Ramadan mein gunah ki saza barh jati hai?",
+      "tags": [
+        "ramadan",
+        "sin"
+      ]
+    },
+    {
+      "t": 2276,
+      "q_en": "Which Surahs are Sunnah to recite in the three rak'ats of Witr prayer?",
+      "q_ur": "وتر کی تین رکعتوں میں کون کون سی سورتیں پڑھنا سنت ہے؟",
+      "q_ar": "ما السور المسنون قراءتها في ركعات الوتر الثلاث؟",
+      "q_rom": "Witr ki namaz mein kaun si suratein parhna sunnat hai?",
+      "tags": [
+        "salah",
+        "witr"
+      ]
+    },
+    {
+      "t": 2314,
+      "q_en": "Does water entering the ear during Ghusl or ear drops break the fast?",
+      "q_ur": "کیا کان میں پانی چلے جانے یا دوا ڈالنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل دخول الماء أو قطرة الأذن يفسد الصيام؟",
+      "q_rom": "Kaan mein pani chala jaye ya dawa dalne se kya roza toot jata hai?",
+      "tags": [
+        "rozah",
+        "medical"
+      ]
+    },
+    {
+      "t": 2364,
+      "q_en": "Does inhaling dust or smoke unintentionally break the fast?",
+      "q_ur": "کیا گرد و غبار یا دھواں حلق میں چلے جانے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل دخول الغبار أو الدخان بغير قصد إلى الحلق يفطر الصائم؟",
+      "q_rom": "Gard o ghubar halaq mein chala jaye to kya roza toot jata hai?",
+      "tags": [
+        "rozah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 2506,
+      "q_en": "Does kissing or intimacy with one's wife break the fast?",
+      "q_ur": "روزے کی حالت میں بیوی سے بوس و کنار کرنے سے کیا روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل تقبيل الزوجة ومداعبتها يفسد الصيام؟",
+      "q_rom": "Zauja se bosa o kinar se kya roza toot jata hai?",
+      "tags": [
+        "rozah",
+        "nikah"
+      ]
+    },
+    {
+      "t": 2542,
+      "q_en": "Does using a nasal spray break the fast?",
+      "q_ur": "کیا روزے کی حالت میں ناک میں اسپرے کرنے سے روزہ ٹوٹ جاتا ہے؟",
+      "q_ar": "هل استخدام بخاخ الأنف يفطر الصائم؟",
+      "q_rom": "Roze ki halat mein naak mein spray karne ka hukm",
+      "tags": [
+        "rozah",
+        "medical"
+      ]
+    },
+    {
+      "t": 2588,
+      "q_en": "Where should young children stand in congregational prayer rows in the mosque?",
+      "q_ur": "مسجد میں جماعت کی نماز کے دوران چھوٹے بچے کس صف میں کھڑے ہوں؟",
+      "q_ar": "أين يقف الأطفال الصغار في صفوف صلاة الجماعة بالمسجد؟",
+      "q_rom": "Chhote bache namaz ki jamaat mein kahan khare hon?",
+      "tags": [
+        "salah",
+        "masjid"
+      ]
+    },
+    {
+      "t": 2862,
+      "q_en": "Repentance (Taubah) for a married woman who committed adultery (Zina), and does it break Nikah?",
+      "q_ur": "شادی شدہ عورت سے زنا ہو جائے تو توبہ کا طریقہ اور کیا نکاح ٹوٹ جاتا ہے؟",
+      "q_ar": "توبة المرأة المتزوجة التي وقعت في الزنا وهل يفسد ذلك نكاحها؟",
+      "q_rom": "Shadi shuda aurat ki zina se taubah ka tariqa aur nikah ka hukm",
+      "tags": [
+        "taubah",
+        "zina"
+      ]
+    },
+    {
+      "t": 3038,
+      "q_en": "Ruling on gifts exchanged during an illicit relationship",
+      "q_ur": "ناجائز تعلقات میں لیے گئے تحائف کا شرعی حکم",
+      "q_ar": "حكم الهدايا المتبادلة في العلاقات غير الشرعية وهل يجب ردها أو التصدق بها؟",
+      "q_rom": "Najaiz talluqat mein liye gaye tohfe ka hukm",
+      "tags": [
+        "halal-haram",
+        "taubah"
+      ]
+    },
+    {
+      "t": 3134,
+      "q_en": "What should a woman do when oppressed by in-laws and her parents refuse to help?",
+      "q_ur": "سسرال کے ظلم پر اگر والدین ساتھ نہ دیں تو لڑکی کیا کرے؟",
+      "q_ar": "ماذا تفعل الزوجة المظلومة في بيت زوجها إذا تخلى عنها أهلها؟",
+      "q_rom": "Sasural aur shohar ke zulm par agar walidain sath na dein to larki kya kare?",
+      "tags": [
+        "nikah",
+        "family"
+      ]
+    },
+    {
+      "t": 3296,
+      "q_en": "Islamic ruling on working as a Lady Health Worker promoting family planning",
+      "q_ur": "خاندانی منصوبہ بندی کے ادارے میں لیڈی ہیلتھ ورکر کی ملازمت کا حکم",
+      "q_ar": "حكم العمل كمرشدة صحية في مجال تنظيم الأسرة وتحديد النسل",
+      "q_rom": "Family planning lady health worker ki job kaisi hai?",
+      "tags": [
+        "earning",
+        "family"
+      ]
+    },
+    {
+      "t": 3380,
+      "q_en": "Ruling on Salah and bleeding (Nifas vs Haiz vs Istihadah) after a miscarriage",
+      "q_ur": "حمل ساقط ہونے (مس کیریج) کے بعد خون اور نماز کا شرعی حکم",
+      "q_ar": "حكم الصلاة والدم الخارج بعد الإجهاض هل هو نفاس أم حيض أم استحاضة؟",
+      "q_rom": "Hamal saqit miscarriage hone ke baad namaz aur bleeding ka hukm",
+      "tags": [
+        "nifas",
+        "salah"
+      ]
+    },
+    {
+      "t": 3470,
+      "q_en": "Is laser eye surgery (LASIK) to remove glasses permissible?",
+      "q_ur": "عینک سے نجات کے لیے آنکھوں کا لیزر آپریشن کرانا کیا جائز ہے؟",
+      "q_ar": "هل يجوز إجراء عملية تصحيح النظر بالليزر للاستغناء عن النظارة؟",
+      "q_rom": "Ankhon ka laser operation karana kya jaiz hai?",
+      "tags": [
+        "medical",
+        "halal-haram"
+      ]
+    }
+  ]
+}

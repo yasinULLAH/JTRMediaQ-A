@@ -1,0 +1,458 @@
+{
+  "video_id": "KF_0_jOv7K8",
+  "url": "https://www.youtube.com/watch?v=KF_0_jOv7K8",
+  "duration_sec": 4097,
+  "chapters": [
+    {
+      "t": 2,
+      "q_en": "Can an elder brother use his younger brother's belongings without permission?",
+      "q_ur": "کیا بڑا بھائی چھوٹے بھائی کی کوئی چیز اجازت کے بغیر استعمال کر سکتا ہے؟",
+      "q_ar": "هل يجوز للأخ الكبير استخدام أغراض أخيه الصغير بغير إذنه؟",
+      "q_rom": "Kya bara bhai chhote bhai ki cheez ijazat ke baghair istemal kar sakta hai?",
+      "tags": [
+        "muamalat",
+        "family"
+      ]
+    },
+    {
+      "t": 78,
+      "q_en": "Are tears coming out due to an eye disease pure or impure?",
+      "q_ur": "بیماری کی وجہ سے آنکھ سے نکلنے والے آنسو پاک ہیں یا ناپاک؟",
+      "q_ar": "هل الدموع الخارجة بسبب مرض في العين طاهرة أم نجسة؟",
+      "q_rom": "Bimari ki wajah se ankh se nikalne wale ansoo pak hain ya napak?",
+      "tags": [
+        "taharah",
+        "medical"
+      ]
+    },
+    {
+      "t": 88,
+      "q_en": "Does swallowing small almond particles stuck in the mouth break Salah?",
+      "q_ur": "نماز کے دوران منہ میں پھنسے بادام کے ذرات نگلنے سے کیا نماز ٹوٹ جاتی ہے؟",
+      "q_ar": "هل ابتلاع بقايا الطعام الصغيرة كاللوز في الصلاة يبطلها؟",
+      "q_rom": "Namaz mein badam ke chhote zarrat nigalne se kya namaz toot jati hai?",
+      "tags": [
+        "salah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 144,
+      "q_en": "Will a sinful Muslim eventually enter Paradise after punishment in Hell?",
+      "q_ur": "کیا گنہگار مسلمان جہنم کی سزا بھگتنے کے بعد آخرکار جنت میں جائے گا؟",
+      "q_ar": "هل يدخل المسلم العاصي الجنة بعد تعذيبه في النار؟",
+      "q_rom": "Kya gunahgar musalman jahannam ke baad jannat mein jayega?",
+      "tags": [
+        "aqeedah",
+        "akhirah"
+      ]
+    },
+    {
+      "t": 362,
+      "q_en": "Are people who die of a heart attack or cancer considered martyrs (Shaheed)?",
+      "q_ur": "کیا ہارٹ اٹیک یا کینسر سے مرنے والے شہید کہلائیں گے؟",
+      "q_ar": "هل من مات بسكتة قلبية أو بالسرطان يعد شهيدا؟",
+      "q_rom": "Kya heart attack ya cancer se marne wale shaheed hain?",
+      "tags": [
+        "aqeedah",
+        "janazah"
+      ]
+    },
+    {
+      "t": 540,
+      "q_en": "If a man had illicit relations with a woman, can he marry her daughter or niece?",
+      "q_ur": "کسی عورت سے ناجائز تعلق کے بعد کیا اس کی بیٹی یا بھانجی سے نکاح جائز ہے؟",
+      "q_ar": "هل يجوز الزواج بابنة المرأة أو ابنة أختها بعد وقوع علاقة محرمة معها؟",
+      "q_rom": "Kisi aurat se najaiz talluq ke baad kya uski beti ya bhanji se nikah jaiz hai?",
+      "tags": [
+        "nikah",
+        "mahram"
+      ]
+    },
+    {
+      "t": 570,
+      "q_en": "How many Sunnah rak'ats should be prayed before and after Jumu'ah Fard?",
+      "q_ur": "جمعے کے فرض سے پہلے اور بعد میں کتنی سنتیں پڑھنی چاہئیں؟",
+      "q_ar": "كم عدد ركعات السنة قبل صلاة الجمعة وبعدها؟",
+      "q_rom": "Jumuah ke farz se pehle aur baad mein kitni sunnatein parhni chahiye?",
+      "tags": [
+        "jumuah",
+        "salah"
+      ]
+    },
+    {
+      "t": 606,
+      "q_en": "Does water become haram if it touches the mustache, and limits of mustache length?",
+      "q_ur": "کیا مونچھوں پر پانی لگنے سے پانی حرام ہو جاتا ہے اور مونچھیں کتنی رکھنی چاہئیں؟",
+      "q_ar": "هل يحرم الماء إذا لامس الشارب وما حد إطالة الشارب شرعا؟",
+      "q_rom": "Kya moonchon par pani lagne se pani haram ho jata hai?",
+      "tags": [
+        "sunnah",
+        "halal-haram"
+      ]
+    },
+    {
+      "t": 664,
+      "q_en": "Is praying Salah using a loudspeaker permissible or Makruh?",
+      "q_ur": "کیا نماز میں لاؤڈ اسپیکر کا استعمال جائز ہے یا مکروہ؟",
+      "q_ar": "هل تجوز الصلاة بمكبر الصوت أم هي مكروهة؟",
+      "q_rom": "Kya namaz mein loudspeaker ka istemal jaiz hai ya makruh?",
+      "tags": [
+        "salah",
+        "masjid"
+      ]
+    },
+    {
+      "t": 678,
+      "q_en": "Ruling on background music in videos and YouTube ad earnings",
+      "q_ur": "ویڈیوز میں بیک گراؤنڈ میوزک اور یوٹیوب کی کمائی کا شرعی حکم",
+      "q_ar": "حكم الموسيقى الخلفية في المقاطع وأرباح إعلانات يوتيوب",
+      "q_rom": "Background music aur YouTube earning ka sharai hukm",
+      "tags": [
+        "music",
+        "earning"
+      ]
+    },
+    {
+      "t": 716,
+      "q_en": "Can Mahr be paid before Nikah and used for the bride's dowry (Jahez)?",
+      "q_ur": "کیا مہر نکاح سے پہلے ادا کر کے جہیز میں استعمال کیا جا سکتا ہے؟",
+      "q_ar": "هل يجوز دفع المهر قبل النكاح واستخدامه في تجهيز العروس؟",
+      "q_rom": "Kya mahr nikah se pehle ada kar ke jahez mein istemal kiya ja sakta hai?",
+      "tags": [
+        "mahr",
+        "nikah"
+      ]
+    },
+    {
+      "t": 750,
+      "q_en": "Ruling on daily collective recitation of Surah Al-Asr after Fajr prayer",
+      "q_ur": "فجر کی نماز کے بعد روزانہ اجتماعی طور پر سورہ عصر کی تلاوت کرنے کا حکم",
+      "q_ar": "حكم القراءة الجماعية لسورة العصر يوميا بعد صلاة الفجر",
+      "q_rom": "Fajr ke baad rozana ijtimai surah asr ki tilawat ka hukm",
+      "tags": [
+        "salah",
+        "bidah"
+      ]
+    },
+    {
+      "t": 814,
+      "q_en": "Ruling on the wedding custom where the groom prays Salah facing the bride",
+      "q_ur": "شادی میں دلہن کو آگے بٹھا کر اس کے سامنے نماز پڑھنے کی رسم کا حکم",
+      "q_ar": "حكم عادة صلاة العريس موجها وجهه نحو العروس ليلة الزفاف",
+      "q_rom": "Shadi mein dulhan ke samne namaz parhne ki rasm ka hukm",
+      "tags": [
+        "wedding",
+        "bidah"
+      ]
+    },
+    {
+      "t": 874,
+      "q_en": "Purity ruling on street mud (Kichad) in cities vs villages",
+      "q_ur": "راستے کی کیچڑ پاک ہے یا ناپاک، شہر اور گاؤں میں کیا فرق ہے؟",
+      "q_ar": "حكم طهارة طين الشوارع وهل يختلف الحكم بين المدينة والقرية؟",
+      "q_rom": "Raste ki kichad ka hukm shehar aur gaon mein kya farq hai?",
+      "tags": [
+        "taharah",
+        "najasah"
+      ]
+    },
+    {
+      "t": 900,
+      "q_en": "Is delivering the Jumu'ah Khutbah in Urdu or non-Arabic languages permissible?",
+      "q_ur": "کیا جمعہ کا خطبہ عربی کے علاوہ اردو یا کسی اور زبان میں دینا جائز ہے؟",
+      "q_ar": "هل يجوز إلقاء خطبة الجمعة بغير اللغة العربية؟",
+      "q_rom": "Kya jumuah ka khutbah arabi ke ilawa urdu ya dosri zuban mein dena jaiz hai?",
+      "tags": [
+        "jumuah",
+        "khutbah"
+      ]
+    },
+    {
+      "t": 1260,
+      "q_en": "Who sets mosque prayer timings: the Imam or the mosque committee?",
+      "q_ur": "مسجد میں نماز کے اوقات مقرر کرنا امام کا حق ہے یا مسجد کمیٹی کا؟",
+      "q_ar": "من يحدد أوقات الصلاة في المسجد الإمام أم لجنة المسجد؟",
+      "q_rom": "Namaz ke auqat imam muqarrar kare ya masjid committee?",
+      "tags": [
+        "masjid",
+        "salah"
+      ]
+    },
+    {
+      "t": 1402,
+      "q_en": "Is it better to give Zakat to a reliable madrasa or directly to a deserving person?",
+      "q_ur": "زکوٰۃ مستحق فرد کو دینا بہتر ہے یا قابلِ اعتماد مدرسے میں؟",
+      "q_ar": "هل الأفضل دفع الزكاة للمدرسة الدينية الموثوقة أم للفقير مباشرة؟",
+      "q_rom": "Zakat ke paise madrasa mein dena behtar hai ya mustahiq ko?",
+      "tags": [
+        "zakat",
+        "charity"
+      ]
+    },
+    {
+      "t": 1564,
+      "q_en": "Is eating at a table with a spoon permissible?",
+      "q_ur": "کیا میز پر بیٹھ کر چمچ کے ساتھ کھانا کھانا جائز ہے؟",
+      "q_ar": "هل يجوز الأكل على الطاولة باستخدام الملعقة؟",
+      "q_rom": "Kya table par baith kar chammach se khana khana jaiz hai?",
+      "tags": [
+        "adab",
+        "food"
+      ]
+    },
+    {
+      "t": 1576,
+      "q_en": "Is it deceptive for restaurants to reheat pre-cooked fast food in a microwave?",
+      "q_ur": "کیا ریستوران والوں کا پہلے سے تیار کھانا مائیکروویو میں گرم کر کے دینا دھوکہ ہے؟",
+      "q_ar": "هل يعد تسخين الطعام المجهز مسبقا في الميكروويف للزبائن غشا؟",
+      "q_rom": "Kya restaurant walon ka microwave mein khana garam kar ke dena dhoka hai?",
+      "tags": [
+        "muamalat",
+        "business"
+      ]
+    },
+    {
+      "t": 1616,
+      "q_en": "Is Wudu or Ghusl valid if superglue (Elfy) is dried on the hand?",
+      "q_ur": "اگر ہاتھ پر ایلفی (سپر گلو) لگی ہو تو کیا وضو اور غسل ہو جائے گا؟",
+      "q_ar": "هل يصح الوضوء أو الغسل مع وجود صمغ جاف على اليد؟",
+      "q_rom": "Agar hath par elfy lagi ho to kya wuzu aur ghusl ho jayega?",
+      "tags": [
+        "wudu",
+        "taharah"
+      ]
+    },
+    {
+      "t": 1712,
+      "q_en": "Can a creditor intend to forgive an unpaid loan for the Hereafter while accepting it if repaid?",
+      "q_ur": "اگر مقروض قرض بھول جائے تو کیا یہ نیت کرنا جائز ہے کہ دے دے تو لے لوں گا ورنہ معاف؟",
+      "q_ar": "هل تصح نية الدائن العفو عن الدين للآخرة مع أخذه إن رده المدين؟",
+      "q_rom": "Koi qarz le kar bhool jaye to kya yeh niyyat karna sahi hai ke na de to maaf?",
+      "tags": [
+        "debt",
+        "muamalat"
+      ]
+    },
+    {
+      "t": 1760,
+      "q_en": "Explanation of the Hadith: Leave what makes you doubt for what does not",
+      "q_ur": "شک والی چیز کو چھوڑ کر یقینی چیز اختیار کرنے والی حدیث کا مفہوم",
+      "q_ar": "شرح حديث دع ما يريبك إلى ما لا يريبك",
+      "q_rom": "Shak wali cheezon ko chhorne wali hadith ka mafhoom",
+      "tags": [
+        "hadith",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1920,
+      "q_en": "Validity of a minimal Fard prayer (one tasbih in ruku/sujud, no Surah in 3rd/4th rak'at, no Durood)",
+      "q_ur": "مختصر ترین فرض نماز (ایک تسبیح اور درود کے بغیر سلام) ادا کرنے کا حکم",
+      "q_ar": "حكم صحة الصلاة المختصرة بتسبيحة واحدة وترك الصلاة الإبراهيمية",
+      "q_rom": "Mukhtasar tareen farz namaz parhne ka hukm",
+      "tags": [
+        "salah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 2072,
+      "q_en": "Should one pray Qasr when visiting one's hometown after permanently moving to another city?",
+      "q_ur": "آبائی شہر سے دوسرے شہر منتقل ہونے کے بعد آبائی شہر آنے پر قصر نماز پڑھیں یا پوری؟",
+      "q_ar": "هل يقصر الصلاة من انتقل نهائيا إلى مدينة أخرى ثم عاد لزيارة مسقط رأسه؟",
+      "q_rom": "Abai shehar se shift hone ke baad wahan wapas aane par qasar parhein ya puri?",
+      "tags": [
+        "salah",
+        "qasar"
+      ]
+    },
+    {
+      "t": 2236,
+      "q_en": "Is Nikah valid if the bride's representative (Wakeel) is a non-mahram?",
+      "q_ur": "اگر دلہن کا وکیل غیر محرم ہو تو کیا نکاح درست ہو جاتا ہے؟",
+      "q_ar": "هل يصح النكاح إذا كان وكيل العروس رجلا أجنبيا غير محرم؟",
+      "q_rom": "Agar biwi ka wakeel ghair mahram ho to kya nikah ho jata hai?",
+      "tags": [
+        "nikah",
+        "wakeel"
+      ]
+    },
+    {
+      "t": 2404,
+      "q_en": "Is visiting a deceased father's grave daily and reciting Surah Yaseen permissible or Bid'ah?",
+      "q_ur": "والد کی وفات کے بعد روزانہ قبرستان جانا اور وہاں سورہ یٰسین پڑھنا کیسا ہے؟",
+      "q_ar": "هل زيارة قبر الوالد يوميا وقراءة سورة يس عنده جائزة أم بدعة؟",
+      "q_rom": "Walid ki wafat ke baad rozana qabristan jana aur surah yaseen parhna kaisa hai?",
+      "tags": [
+        "graveyard",
+        "bidah"
+      ]
+    },
+    {
+      "t": 2560,
+      "q_en": "Ruling on printing human photos, idols, and liquor banners in a printing press",
+      "q_ur": "پرنٹنگ پریس میں جاندار کی تصاویر، بتوں اور شراب کے بینرز پرنٹ کرنے کا حکم",
+      "q_ar": "حكم طباعة صور ذوات الأرواح والأصنام ولافتات الخمور في المطبعة",
+      "q_rom": "Printing press mein jandar ki tasveer but aur sharab ke banners print karne ka hukm",
+      "tags": [
+        "tasveer",
+        "earning"
+      ]
+    },
+    {
+      "t": 2722,
+      "q_en": "Can extra passport-size photos be kept folded at home for future use?",
+      "q_ur": "ضرورت کے لیے کھنچوائی گئی اضافی پاسپورٹ سائز تصاویر گھر میں رکھنا کیسا ہے؟",
+      "q_ar": "هل يجوز الاحتفاظ بالصور الشخصية الزائدة في البيت للحاجة المستقبلية؟",
+      "q_rom": "Extra passport size tasaveer ghar mein rakh sakte hain?",
+      "tags": [
+        "tasveer",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 2776,
+      "q_en": "18-degree vs 15-degree Fajr timing: can one pray individually if the mosque prays at 18 degrees?",
+      "q_ur": "فجر میں 18 اور 15 درجے کے اختلاف کی صورت میں کیا انفرادی نماز پڑھ سکتے ہیں؟",
+      "q_ar": "هل يجوز صلاة الفجر منفردا عند الخلاف بين درجة 18 ودرجة 15؟",
+      "q_rom": "Fajr ki namaz 18 darje par ho to kya infiradi namaz parh sakte hain?",
+      "tags": [
+        "salah",
+        "timings"
+      ]
+    },
+    {
+      "t": 3022,
+      "q_en": "Is Ghusl valid while wearing an impure shalwar?",
+      "q_ur": "کیا ناپاک شلوار پہن کر غسل کرنے سے غسل ہو جاتا ہے؟",
+      "q_ar": "هل يصح الغسل مع لبس سروال متنجس؟",
+      "q_rom": "Napak shalwar pehan kar ghusl karne ka hukm",
+      "tags": [
+        "ghusl",
+        "taharah"
+      ]
+    },
+    {
+      "t": 3098,
+      "q_en": "Is a person sinful for committing a sin or Kufr in a dream?",
+      "q_ur": "کیا خواب میں گناہ یا کفر کرنے سے گناہ ملتا ہے؟",
+      "q_ar": "هل يأثم الإنسان إذا ارتكب معصية أو كفرا في المنام؟",
+      "q_rom": "Kya khwab mein gunah karne se gunah milta hai?",
+      "tags": [
+        "dreams",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 3180,
+      "q_en": "Is one's life partner already written in destiny (Taqdeer)?",
+      "q_ur": "کیا جیون ساتھی پہلے سے تقدیر میں لکھ دیا گیا ہے؟",
+      "q_ar": "هل شريك الحياة مكتوب مسبقا في القدر؟",
+      "q_rom": "Kya jeevan sathi pehle se taqdeer mein likh diya gaya hai?",
+      "tags": [
+        "aqeedah",
+        "qadar"
+      ]
+    },
+    {
+      "t": 3342,
+      "q_en": "Should one stop praying due to intrusive thoughts (Waswasah) of Kufr and Shirk?",
+      "q_ur": "کیا کفر و شرک کے وسوسوں کی وجہ سے نماز یا تلاوت چھوڑ دینی چاہیے؟",
+      "q_ar": "هل يترك الصلاة أو قراءة القرآن بسبب وساوس الكفر والشرك؟",
+      "q_rom": "Waswase ki wajah se namaz chhor dene ka hukm",
+      "tags": [
+        "waswasah",
+        "salah"
+      ]
+    },
+    {
+      "t": 3400,
+      "q_en": "What should a Muqtadi do if the Imam says Salam while he is still reciting Durood or Tashahhud?",
+      "q_ur": "اگر مقتدی ابھی درود یا تشہد پڑھ رہا ہو اور امام سلام پھیر دے تو کیا کرے؟",
+      "q_ar": "ماذا يفعل المقتدي إذا سلم الإمام قبل أن يتم التشهد أو الصلاة الإبراهيمية؟",
+      "q_rom": "Muqtadi durood ya tashahhud mein tha ke imam ne salam pher diya to kya kare?",
+      "tags": [
+        "salah",
+        "jamaat"
+      ]
+    },
+    {
+      "t": 3470,
+      "q_en": "Is printing photos taken on a mobile phone permissible?",
+      "q_ur": "کیا موبائل سے لی گئی تصویر کا پرنٹ نکلوانا جائز ہے؟",
+      "q_ar": "هل يجوز طباعة الصور الملتقطة بكاميرا الهاتف؟",
+      "q_rom": "Kya mobile ki tasveer ka print nikalwana jaiz hai?",
+      "tags": [
+        "tasveer",
+        "photography"
+      ]
+    },
+    {
+      "t": 3566,
+      "q_en": "Is purdah obligatory from a brother-in-law (Behnoi)?",
+      "q_ur": "کیا بہنوئی سے پردہ کرنا ضروری ہے؟",
+      "q_ar": "هل يجب الحجاب أمام زوج الأخت؟",
+      "q_rom": "Kya behnoi se purdah karna zaruri hai?",
+      "tags": [
+        "purdah",
+        "family"
+      ]
+    },
+    {
+      "t": 3616,
+      "q_en": "Can the mustache be trimmed with a zero-number clipper or must scissors be used?",
+      "q_ur": "کیا مونچھیں زیرو نمبر مشین سے کاٹ سکتے ہیں یا قینچی سے کاٹنا سنت ہے؟",
+      "q_ar": "هل يجوز قص الشارب بالماكينة أم يشترط المقص؟",
+      "q_rom": "Kya moonchein zero number machine se kaat sakte hain ya qainchi se?",
+      "tags": [
+        "sunnah",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 3664,
+      "q_en": "Is it permissible to sleep after praying Tahajjud before Fajr?",
+      "q_ur": "کیا تہجد کی نماز پڑھ کر فجر سے پہلے سو سکتے ہیں؟",
+      "q_ar": "هل يجوز النوم بعد صلاة التهجد قبل الفجر؟",
+      "q_rom": "Kya tahajjud parhne ke baad so sakte hain?",
+      "tags": [
+        "tahajjud",
+        "salah"
+      ]
+    },
+    {
+      "t": 3728,
+      "q_en": "Ruling on preparing and eating food at a deceased person's house after burial",
+      "q_ur": "فوتگی والے گھر میں تدفین کے بعد کھانا پکانے اور کھانے کا شرعی حکم",
+      "q_ar": "حكم إعداد الطعام والأكل في بيت الميت بعد الدفن",
+      "q_rom": "Fautgi wale ghar mein khana pakane aur khane ka sharai hukm",
+      "tags": [
+        "janazah",
+        "bidah"
+      ]
+    },
+    {
+      "t": 3914,
+      "q_en": "Where do Jinn live and where do they go after death?",
+      "q_ur": "جنات کہاں رہتے ہیں اور مرنے کے بعد کہاں جاتے ہیں؟",
+      "q_ar": "أين يسكن الجن وما مصيرهم بعد الموت؟",
+      "q_rom": "Jinnat kahan rehte hain aur marne ke baad kahan jate hain?",
+      "tags": [
+        "jinn",
+        "aqeedah"
+      ]
+    },
+    {
+      "t": 4052,
+      "q_en": "Is performing Wudu and Ghusl with boiled water permissible?",
+      "q_ur": "کیا پانی ابال کر اس سے وضو اور غسل کرنا جائز ہے؟",
+      "q_ar": "هل يجوز الوضوء والغسل بالماء المغلي؟",
+      "q_rom": "Pani boil kar ke wuzu aur ghusl karne ka hukm",
+      "tags": [
+        "wudu",
+        "ghusl"
+      ]
+    }
+  ]
+}

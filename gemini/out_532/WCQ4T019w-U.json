@@ -1,0 +1,367 @@
+{
+  "video_id": "WCQ4T019w-U",
+  "url": "https://www.youtube.com/watch?v=WCQ4T019w-U",
+  "duration_sec": 2119,
+  "chapters": [
+    {
+      "t": 96,
+      "q_en": "Which E-numbers in food ingredients are haram and which are doubtful (Mashbooh)?",
+      "q_ur": "کھانے پینے کی اشیاء میں لکھے ہوئے کن ای-نمبرز (E-numbers) کا استعمال حرام یا مشتبہ ہے؟",
+      "q_ar": "ما هي أرقام الإضافات الغذائية (E-numbers) المحرمة والمشتبه فيها؟",
+      "q_rom": "Khane peene ki ashya mein likhe hue kin E-numbers ka istemal haram ya mushtabah hai?",
+      "tags": [
+        "halal",
+        "e-numbers",
+        "food"
+      ]
+    },
+    {
+      "t": 262,
+      "q_en": "Is the meat of a goat that drank impure water halal or haram?",
+      "q_ur": "اگر بکرے نے ناپاک پانی پی لیا ہو تو کیا اس کا گوشت کھانا حلال ہے یا حرام؟",
+      "q_ar": "هل يحل أكل لحم الشاة إذا شربت ماءً نجساً؟",
+      "q_rom": "Agar bakre ne napak pani pee liya ho to kya uska gosht khana halal hai ya haram?",
+      "tags": [
+        "halal",
+        "meat",
+        "jallalah"
+      ]
+    },
+    {
+      "t": 312,
+      "q_en": "Can we use a mirror left behind by former neighbors who moved away and cannot be contacted?",
+      "q_ur": "پڑوسی جو مکان چھوڑ کر چلے گئے اور ان کا کوئی رابطہ نہیں، ان کا چھوڑا ہوا شیشہ استعمال کرنا کیسا ہے؟",
+      "q_ar": "هل يجوز الانتفاع بمرآة تركها جيران رحلوا ولا يوجد وسيلة للتواصل معهم؟",
+      "q_rom": "Parosi jo makan chhor kar chale gaye aur rabta nahi, unka chhora hua sheesha istemal karna kaisa hai?",
+      "tags": [
+        "luqatah",
+        "property",
+        "muamalat"
+      ]
+    },
+    {
+      "t": 368,
+      "q_en": "How long after Fajr does the time for Ishraq prayer begin?",
+      "q_ur": "نمازِ اشراق کا وقت طلوعِ آفتاب کے کتنی دیر بعد شروع ہوتا ہے؟",
+      "q_ar": "متى يبدأ وقت صلاة الإشراق بعد شروق الشمس؟",
+      "q_rom": "Namaz-e-ishraq ka waqt tulu-e-aftab ke kitni dair baad shuru hota hai?",
+      "tags": [
+        "ishraq",
+        "namaz",
+        "timings"
+      ]
+    },
+    {
+      "t": 452,
+      "q_en": "Which Surah should be recited after Surah Al-Fatihah in Tahajjud prayer?",
+      "q_ur": "تہجد کی نماز میں سورۂ فاتحہ کے بعد کون سی سورت پڑھنی چاہیے؟",
+      "q_ar": "ما هي السورة التي تُقرأ بعد الفاتحة في صلاة التهجد؟",
+      "q_rom": "Tahajjud ki namaz mein Surah Fatihah ke baad kaun si surah parhni chahiye?",
+      "tags": [
+        "tahajjud",
+        "namaz",
+        "qiraat"
+      ]
+    },
+    {
+      "t": 492,
+      "q_en": "Can morning Adhkar and dua be continued while and after the sun is rising?",
+      "q_ur": "کیا فجر کے بعد صبح کے اذکار اور دعا سورج نکلتے وقت اور اس کے بعد بھی جاری رکھ سکتے ہیں؟",
+      "q_ar": "هل يجوز الاستمرار في أذكار الصباح والدعاء أثناء شروق الشمس وبعده؟",
+      "q_rom": "Kya fajr ke baad subah ke azkar aur dua suraj nikalte waqt aur baad mein bhi jari rakh sakte hain?",
+      "tags": [
+        "dhikr",
+        "dua",
+        "fajr"
+      ]
+    },
+    {
+      "t": 518,
+      "q_en": "What are the rules of Mazoor (excused person) for a woman with continuous leucorrhea during wudu and Salah?",
+      "q_ur": "مسلسل لیکوریا کی مریضہ عورت کے لیے شرعی معذور بننے اور وضو و نماز کے کیا احکام ہیں؟",
+      "q_ar": "ما أحكام المعذور في الوضوء والصلاة للمرأة المصابة بالإفرازات المستمرة؟",
+      "q_rom": "Musalsal leucorrhea ki mareeza aurat ke liye sharai mazoor banne aur wuzu o namaz ke kya ahkam hain?",
+      "tags": [
+        "mazoor",
+        "wuzu",
+        "women"
+      ]
+    },
+    {
+      "t": 606,
+      "q_en": "Can women recite Ayatul Kursi during menstruation (Haiz) or without wudu?",
+      "q_ur": "کیا خواتین حالتِ حیض میں یا بغیر وضو کے آیت الکرسی پڑھ سکتی ہیں؟",
+      "q_ar": "هل يجوز للمرأة قراءة آية الكرسي أثناء الحيض أو بدون وضوء؟",
+      "q_rom": "Kya khawateen halat-e-haiz mein ya baghair wuzu ke Ayatul Kursi parh sakti hain?",
+      "tags": [
+        "haiz",
+        "quran",
+        "wuzu"
+      ]
+    },
+    {
+      "t": 640,
+      "q_en": "How many times can one silence a ringing mobile phone during Salah without invalidating the prayer?",
+      "q_ur": "نماز کے دوران موبائل کی گھنٹی بجے تو کتنی حرکت سے بند کرنے پر نماز نہیں ٹوٹتی؟",
+      "q_ar": "كم مرة يجوز إغلاق رنين الهاتف المحمول أثناء الصلاة دون أن تبطل؟",
+      "q_rom": "Namaz ke dauran mobile ki ghanti baje to kitni harkat se band karne par namaz nahi tootti?",
+      "tags": [
+        "namaz",
+        "mobile",
+        "amal-e-kathir"
+      ]
+    },
+    {
+      "t": 698,
+      "q_en": "Is income from Multi-Level Marketing (MLM / network marketing) halal or haram?",
+      "q_ur": "ملٹی لیول مارکیٹنگ (نیٹ ورک مارکیٹنگ) سے حاصل ہونے والی کمائی حلال ہے یا حرام؟",
+      "q_ar": "هل الكسب من التسويق الشبكي أو متعدد المستويات (MLM) حلال أم حرام؟",
+      "q_rom": "Multi-level marketing (MLM) ya network marketing se hasil hone wali kamai halal hai ya haram?",
+      "tags": [
+        "mlm",
+        "halal",
+        "muamalat"
+      ]
+    },
+    {
+      "t": 912,
+      "q_en": "Is opening an HBL Freedom Account (conventional vs Islamic current account) permissible?",
+      "q_ur": "ایچ بی ایل (HBL) کا فریڈم اکاؤنٹ (کنوینشنل بمقابلہ اسلامک) کھولنا شرعاً کیسا ہے؟",
+      "q_ar": "ما حكم فتح حساب جاري بمزايا إضافية في البنك التقليدي مقارنة بالبنك الإسلامي؟",
+      "q_rom": "HBL Freedom account (conventional vs Islamic current account) kholna sharan kaisa hai?",
+      "tags": [
+        "banking",
+        "sood",
+        "account"
+      ]
+    },
+    {
+      "t": 974,
+      "q_en": "Does harboring envy (Hasad) in the heart prevent acts of worship from being accepted?",
+      "q_ur": "کیا دل میں حسد رکھنے سے انسان کی عبادات قبول نہیں ہوتیں؟",
+      "q_ar": "هل يمنع الحسد في القلب قبول العبادات؟",
+      "q_rom": "Kya dil mein hasad rakhne se insan ki ibadaat qabool nahi hotin?",
+      "tags": [
+        "hasad",
+        "sin",
+        "ibadah"
+      ]
+    },
+    {
+      "t": 1028,
+      "q_en": "What is the Shariah basis for reciting Ayat-e-Karima 125,000 times (Sawa Lakh)?",
+      "q_ur": "آیتِ کریمہ سوا لاکھ مرتبہ پڑھنے کی شریعت میں کیا حقیقت ہے؟",
+      "q_ar": "ما أصل قراءة آية الكريمة مائة وخمسة وعشرين ألف مرة في الشرع؟",
+      "q_rom": "Ayat-e-Karima sawa lakh martaba parhne ki shariat mein kya haqeeqat hai?",
+      "tags": [
+        "wazifa",
+        "dhikr",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1130,
+      "q_en": "In Qaza-e-Umri, can Surah Al-Fatihah be omitted in the 3rd and 4th rakats, and can a shorter Durood be recited?",
+      "q_ur": "قضائے عمری کی تیسری اور چوتھی رکعت میں سورۂ فاتحہ چھوڑنا اور مختصر درود پڑھنا کیسا ہے؟",
+      "q_ar": "هل يجوز ترك الفاتحة في الركعة الثالثة والرابعة واختصار الصلاة الإبراهيمية في قضاء الصلوات الفائتة؟",
+      "q_rom": "Qaza-e-umri ki teesri aur chauthi rakat mein Surah Fatihah chhorna aur mukhtasar durood parhna kaisa hai?",
+      "tags": [
+        "qaza",
+        "namaz",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1212,
+      "q_en": "Is Zakat due on new money received just days before one's annual Zakat date?",
+      "q_ur": "اگر زکوٰۃ کی سالانہ تاریخ سے چند دن پہلے مزید رقم آ جائے تو کیا اس پر بھی زکوٰۃ دینی ہوگی؟",
+      "q_ar": "هل تجب الزكاة في المال الجديد الذي يملكه الإنسان قبل حلول حول زكاته بأيام؟",
+      "q_rom": "Agar zakat ki salana tareekh se chand din pehle mazeed raqam aa jaye to kya us par bhi zakat deni hogi?",
+      "tags": [
+        "zakat",
+        "hawl",
+        "nisab"
+      ]
+    },
+    {
+      "t": 1296,
+      "q_en": "Does smiling, laughing quietly, or laughing out loud (Qahqahah) during Salah break wudu and Salah?",
+      "q_ur": "نماز کے دوران مسکرانے، ہنسنے یا قہقہہ لگانے سے نماز اور وضو پر کیا اثر پڑتا ہے؟",
+      "q_ar": "ما أثر التبسم والضحك والقهقهة أثناء الصلاة على صحة الصلاة والوضوء؟",
+      "q_rom": "Namaz ke dauran muskurane, hansne ya qahqaha lagane se namaz aur wuzu par kya asar parta hai?",
+      "tags": [
+        "namaz",
+        "wuzu",
+        "qahqahah"
+      ]
+    },
+    {
+      "t": 1330,
+      "q_en": "Can an Imam who just led a congregation join another congregation as a follower (Muqtadi)?",
+      "q_ur": "کیا جو امام جماعت کروا چکا ہو وہ اسی وقت دوسری جماعت میں مقتدی بن کر شامل ہو سکتا ہے؟",
+      "q_ar": "هل يجوز للإمام الذي صلى بالناس أن يقتدي بإمام آخر في جماعة ثانية لنفس الصلاة؟",
+      "q_rom": "Kya jo imam jamaat karwa chuka ho woh dusri jamaat mein muqtadi ban kar shamil ho sakta hai?",
+      "tags": [
+        "namaz",
+        "jamaat",
+        "imam"
+      ]
+    },
+    {
+      "t": 1348,
+      "q_en": "Does reciting loudly in a silent prayer or silently in a loud prayer require Sajdah Sahw?",
+      "q_ur": "سری نماز میں جہراً یا جہری نماز میں سراً قراءت کرنے پر کیا سجدۂ سہو واجب ہوتا ہے؟",
+      "q_ar": "هل يجب سجود السهو على من جهر في الصلاة السرية أو أسر في الصلاة الجهرية؟",
+      "q_rom": "Sirri namaz mein jahran ya jahri namaz mein sirran qiraat karne par kya sajdah sahw wajib hota hai?",
+      "tags": [
+        "namaz",
+        "sajdah-sahw",
+        "qiraat"
+      ]
+    },
+    {
+      "t": 1384,
+      "q_en": "What is the ruling on playing the Daff in Islam and listening to Naats with Daff/percussion?",
+      "q_ur": "اسلام میں دف بجانے اور دف والی نعتیں سننے کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما حكم ضرب الدف في الإسلام وسماع الأناشيد المصحوبة به؟",
+      "q_rom": "Islam mein daff bajane aur daff wali naaten sunne ka sharai hukm kya hai?",
+      "tags": [
+        "daff",
+        "music",
+        "naat"
+      ]
+    },
+    {
+      "t": 1524,
+      "q_en": "What is the Kaffarah for deliberately breaking many Ramadan fasts over past years (eating vs intimacy)?",
+      "q_ur": "گزشتہ سالوں کے کئی روزے جان بوجھ کر توڑنے (کھانے پینے یا ہمبستری سے) کا کفارہ کیا ہوگا؟",
+      "q_ar": "ما كفارة من أفطر عمداً عدة أيام في رمضانات سابقة بالأكل والشرب أو بالجماع؟",
+      "q_rom": "Guzashta salon ke kai roze jaan boojh kar torne ka kaffarah kya hoga?",
+      "tags": [
+        "roza",
+        "kaffarah",
+        "ramadan"
+      ]
+    },
+    {
+      "t": 1610,
+      "q_en": "Can a woman praying Fard Salah at home sit for the first rakat and stand for the remaining rakats?",
+      "q_ur": "کیا عورت گھر میں فرض نماز کی پہلی رکعت بیٹھ کر اور باقی کھڑے ہو کر پڑھ سکتی ہے؟",
+      "q_ar": "هل يجوز للمرأة في صلاة الفريضة أن تصلي الركعة الأولى جالسة وتقوم في الباقي؟",
+      "q_rom": "Kya aurat ghar mein farz namaz ki pehli rakat baith kar aur baqi khare ho kar parh sakti hai?",
+      "tags": [
+        "namaz",
+        "qiyam",
+        "women"
+      ]
+    },
+    {
+      "t": 1640,
+      "q_en": "Is a husband sinful for staying away from his wife for two years due to work abroad without leave?",
+      "q_ur": "کیا ملازمت کی مجبوری سے دو سال تک بیوی بچوں سے دور رہنے پر شوہر گناہگار ہوگا؟",
+      "q_ar": "هل يأثم الزوج إذا غاب عن زوجته سنتين بسبب ظروف العمل وعدم الحصول على إجازة؟",
+      "q_rom": "Kya mulazimat ki majboori se 2 saal tak biwi bachon se door rehne par shohar gunahgar hoga?",
+      "tags": [
+        "marriage",
+        "rights",
+        "travel"
+      ]
+    },
+    {
+      "t": 1730,
+      "q_en": "Is it permissible to give Zakat to a debtor while instructing them to pay off their debt with it?",
+      "q_ur": "کیا مقروض کو زکوٰۃ دیتے وقت یہ کہنا جائز ہے کہ اس رقم سے اپنا قرض اتار لو؟",
+      "q_ar": "هل يجوز إعطاء الزكاة للمدين مع توجيهه لسداد دينه منها؟",
+      "q_rom": "Kya maqrooz ko zakat dete waqt ye kehna jaiz hai ke is raqam se apna qarz utar lo?",
+      "tags": [
+        "zakat",
+        "debt",
+        "fiqh"
+      ]
+    },
+    {
+      "t": 1762,
+      "q_en": "Can a needy person who collected charity donations for others spend any of it on himself?",
+      "q_ur": "اگر کسی شخص نے لوگوں کی مدد کے لیے چندہ جمع کیا اور وہ خود بھی مستحق ہو تو کیا اپنے اوپر خرچ کر سکتا ہے؟",
+      "q_ar": "هل يجوز لمن جمع تبرعات لمساعدة الآخرين أن ينفق منها على نفسه إذا كان محتاجاً؟",
+      "q_rom": "Agar kisi ne logon ki madad ke liye chanda jama kiya aur khud mustahiq ho to kya apne upar kharch kar sakta hai?",
+      "tags": [
+        "sadaqah",
+        "wakalah",
+        "amanah"
+      ]
+    },
+    {
+      "t": 1796,
+      "q_en": "Can someone who vowed (Mannat) to give 5% of their salary to a mosque give it to the poor instead?",
+      "q_ur": "تنخواہ کا پانچ فیصد مسجد میں دینے کی منت مانی تھی، کیا وہ رقم غریبوں کو دی جا سکتی ہے؟",
+      "q_ar": "من نذر التصدق بخمسة بالمئة من راتبه للمسجد فهل يجوز صرفها للفقراء بدلاً من ذلك؟",
+      "q_rom": "Tankhwah ka 5 feesad masjid mein dene ki mannat mani thi, kya woh raqam ghareebon ko di ja sakti hai?",
+      "tags": [
+        "mannat",
+        "masjid",
+        "sadaqah"
+      ]
+    },
+    {
+      "t": 1824,
+      "q_en": "If merely intending a sin is not punished, why does the Hadith say both the killer and the killed Muslim go to Hell?",
+      "q_ur": "اگر صرف گناہ کے ارادے پر عذاب نہیں ہوتا تو حدیث میں قاتل اور مقتول دونوں کے جہنمی ہونے کی کیا توجیہ ہے؟",
+      "q_ar": "إذا كان الهم بالسيئة لا يُعاقب عليه فلماذا ورد في الحديث أن القاتل والمقتول في النار؟",
+      "q_rom": "Agar sirf gunah ke irade par azab nahi hota to hadith mein qatil aur maqtool dono ke jahannami hone ki kya wajh hai?",
+      "tags": [
+        "hadith",
+        "sin",
+        "explanation"
+      ]
+    },
+    {
+      "t": 1954,
+      "q_en": "What should an Imam do if his wudu breaks while leading congregation?",
+      "q_ur": "اگر جماعت کی نماز کے دوران امام کا وضو ٹوٹ جائے تو کیا کرنا چاہیے؟",
+      "q_ar": "ماذا يفعل الإمام إذا انتقض وضوؤه أثناء إمامة صلاة الجماعة؟",
+      "q_rom": "Agar jamaat ki namaz ke dauran imam ka wuzu toot jaye to kya karna chahiye?",
+      "tags": [
+        "namaz",
+        "imam",
+        "wuzu"
+      ]
+    },
+    {
+      "t": 1998,
+      "q_en": "What should a latecomer (Masbooq) do if he accidentally says Salam with the Imam?",
+      "q_ur": "اگر مسبوق غلطی سے امام کے ساتھ سلام پھیر دے تو اپنی رہ جانے والی رکعتیں کیسے پوری کرے؟",
+      "q_ar": "ماذا يفعل المسبوق إذا سلم سهواً مع الإمام وكيف يتم ما فاته؟",
+      "q_rom": "Agar masbooq ghalti se imam ke sath salam pher de to apni reh jane wali rakaten kaise poori kare?",
+      "tags": [
+        "namaz",
+        "masbooq",
+        "sajdah-sahw"
+      ]
+    },
+    {
+      "t": 2042,
+      "q_en": "Is reciting the Quran while leaning or reclining against a support permissible?",
+      "q_ur": "کیا ٹیک لگا کر قرآنِ کریم کی تلاوت کرنا جائز ہے؟",
+      "q_ar": "هل تجوز تلاوة القرآن الكريم مع الاتكاء؟",
+      "q_rom": "Kya taik laga kar Quran Kareem ki tilawat karna jaiz hai?",
+      "tags": [
+        "quran",
+        "tilawat",
+        "adab"
+      ]
+    },
+    {
+      "t": 2062,
+      "q_en": "Is reciting the Quran while wearing shoes or shaking one's feet on a chair permissible?",
+      "q_ur": "کیا جوتے پہن کر یا کرسی پر بیٹھ کر پاؤں ہلاتے ہوئے قرآنِ مجید کی تلاوت کرنا جائز ہے؟",
+      "q_ar": "هل تجوز تلاوة القرآن مع لبس الحذاء أو تحريك القدمين أثناء الجلوس على الكرسي؟",
+      "q_rom": "Kya joote pehan kar ya kursi par baith kar paon hilate hue quran ki tilawat karna jaiz hai?",
+      "tags": [
+        "quran",
+        "tilawat",
+        "adab"
+      ]
+    }
+  ]
+}

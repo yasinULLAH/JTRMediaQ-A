@@ -1,0 +1,103 @@
+{
+  "video_id": "Y6PIWv6DwzI",
+  "url": "https://www.youtube.com/watch?v=Y6PIWv6DwzI",
+  "duration_sec": 7996,
+  "chapters": [
+    {
+      "t": 1245,
+      "q_en": "Metaphorical language (Isti'arah) in the Quran like Hand of Allah and proof from Surah Ash-Shura (Laysa kamithlihi shay'un)",
+      "q_ur": "قرآن کریم میں استعارہ (مثلاً اللہ کا ہاتھ) کا استعمال اور سورۃ الشوریٰ کی آیت سے اس کی وضاحت",
+      "q_ar": "استخدام المجاز والاستعارة في القرآن مثل يد الله وتوضيح ذلك بآية ليس كمثله شيء",
+      "q_rom": "Quran mein istiarah aur Allah ke hath jaise alfaz ka matlab aur Laysa kamithlihi shayun",
+      "tags": ["tafsir", "aqeedah", "quran"]
+    },
+    {
+      "t": 1530,
+      "q_en": "Why does Allah refer to Himself in the third person (Illeism) in the Quran and why the cover lacks an author name?",
+      "q_ur": "قرآن میں اللہ تعالیٰ نے اپنے لیے غائب (تھرڈ پرسن) کا صیغہ کیوں استعمال کیا ہے؟",
+      "q_ar": "لماذا يستخدم الله تعالى صيغة الغائب عن نفسه في القرآن الكريم؟",
+      "q_rom": "Quran mein Allah ne apne liye third person ka seegha kyun istemal kiya hai",
+      "tags": ["quran", "tafsir", "aqeedah"]
+    },
+    {
+      "t": 3470,
+      "q_en": "Explanation of the Quran's literary challenge (Tahaddi) to produce a Surah like it",
+      "q_ur": "قرآن کریم کے اس جیسی سورت بنا کر لانے کے چیلنج (تحدی) کا صحیح مفہوم",
+      "q_ar": "توضيح تحدي القرآن الكريم بالإتيان بسورة من مثله ومعنى المثلية",
+      "q_rom": "Quran ke is jaisi surat bana kar lane ke challenge tahaddi ka sahih mafhoom",
+      "tags": ["quran", "aqeedah"]
+    },
+    {
+      "t": 3740,
+      "q_en": "Reconciling Seerah and Hadith narrations on how Hazrat Abu Bakr (RA) proposed Hazrat Aisha's (RA) marriage to the Prophet",
+      "q_ur": "حضرت عائشہ رضی اللہ عنہا کے نکاح کی پیشکش کے بارے میں سیرت اور احادیث کی روایات میں تطبیق",
+      "q_ar": "الجمع بين روايات السيرة والحديث حول خطبة النبي ﷺ للسيدة عائشة رضي الله عنها وعرض أبي بكر لها",
+      "q_rom": "Hazrat Aisha RA ke nikah ki peshkash ke bare mein seerat aur hadith ki riwayat mein tatbeeq",
+      "tags": ["seerah", "hadith", "nikah"]
+    },
+    {
+      "t": 4435,
+      "q_en": "Quranic ruling on women staying at home vs going out for work or necessity",
+      "q_ur": "عورتوں کے گھر میں رہنے اور ضرورت یا ملازمت کے لیے باہر نکلنے کے بارے میں قرآن کا حکم",
+      "q_ar": "الحكم القرآني لقرار المرأة في البيت وخروجها للعمل أو الحاجة",
+      "q_rom": "Auraton ke ghar mein rehne aur zarurat ya job ke liye bahar nikalne ka qurani hukm",
+      "tags": ["women", "fiqh", "quran"]
+    },
+    {
+      "t": 5060,
+      "q_en": "How much free will (Ikhtiyar) does a human have in Islam and does Allah's foreknowledge contradict free will?",
+      "q_ur": "اسلام میں انسان کے اختیار (فری ول) کی حدود اور کیا اللہ کا پیشگی علم انسان کے اختیار کے خلاف ہے؟",
+      "q_ar": "مدى حرية الإرادة الإنسانية في الإسلام وهل يتعارض علم الله المسبق مع اختيار الإنسان؟",
+      "q_rom": "Islam mein insan ki free will aur kya Allah ka peshgi ilm ikhtiyar ke khilaf hai",
+      "tags": ["aqeedah", "taqdeer", "theology"]
+    },
+    {
+      "t": 5475,
+      "q_en": "Meaning of Innad-deena indallahi-l-Islam, abrogation of previous scriptures, and believing in earlier books vs practicing Sharia",
+      "q_ur": "ان الدین عند اللہ الاسلام کا مطلب، سابقہ کتب پر ایمان اور آخری شریعت پر عمل کا فرق",
+      "q_ar": "معنى إن الدين عند الله الإسلام ونسخ الشرائع السابقة والفرق بين الإيمان بالكتب السابقة والعمل بها",
+      "q_rom": "Innad deena indallahil islam ka matlab sabiqa kutub par iman aur akhri shariat par amal",
+      "tags": ["aqeedah", "quran", "prophets"]
+    },
+    {
+      "t": 5880,
+      "q_en": "Fate in the Hereafter of people who never received the message of Islam (Ahl al-Fatrah)",
+      "q_ur": "جن لوگوں تک اسلام یا نبی کریم ﷺ کا پیغام نہیں پہنچا ان کا آخرت میں کیا انجام ہوگا؟",
+      "q_ar": "مصير من لم تبلغهم دعوة الإسلام والرسالة النبوية في الآخرة",
+      "q_rom": "Jin logon tak Islam ya Nabi SAW ka paigham nahi pahuncha unka akhirat mein kya anjam hoga",
+      "tags": ["aqeedah", "akhirah"]
+    },
+    {
+      "t": 6110,
+      "q_en": "Should a Muslim reply to a non-Muslim's Assalamu Alaikum greeting?",
+      "q_ur": "اگر غیر مسلم السلام علیکم کہے تو مسلمان کو اس کا جواب کیسے دینا چاہیے؟",
+      "q_ar": "حكم رد المسلم على تحية غير المسلم إذا قال السلام عليكم",
+      "q_rom": "Agar ghair muslim assalamu alaikum kahe to musalman ko uska jawab kaise dena chahiye",
+      "tags": ["muamalat", "fiqh", "salam"]
+    },
+    {
+      "t": 6155,
+      "q_en": "Why did Muslims divide into 73 sects?",
+      "q_ur": "مسلمان ۷۳ فرقوں میں کیوں تقسیم ہوئے؟",
+      "q_ar": "ما سبب انقسام المسلمين إلى ثلاث وسبعين فرقة؟",
+      "q_rom": "Musalman 73 firqon mein kyun taqseem hue",
+      "tags": ["aqeedah", "sects", "hadith"]
+    },
+    {
+      "t": 7290,
+      "q_en": "If God is unchanging, why did He send updated laws and scriptures across different eras?",
+      "q_ur": "اگر اللہ کی ذات نہیں بدلتی تو مختلف ادوار میں نئی شریعتیں اور کتابیں کیوں نازل ہوئیں؟",
+      "q_ar": "إذا كان الله لا يتغير فلماذا أنزل شرائع وكتباً متجددة عبر العصور؟",
+      "q_rom": "Agar Allah nahi badalta to mukhtalif daur mein nayi shariatein aur kitabein kyun nazil huin",
+      "tags": ["aqeedah", "shariah", "theology"]
+    },
+    {
+      "t": 7555,
+      "q_en": "Quranic proof that Prophet Muhammad (PBUH) is the final prophet (Surah Al-Ahzab 33:40)",
+      "q_ur": "نبی کریم ﷺ کے آخری نبی ہونے کی قرآنی دلیل (سورۃ الاحزاب ۳۳:۴۰)",
+      "q_ar": "الدليل القرآني على أن النبي محمداً ﷺ خاتم النبيين في سورة الأحزاب ٣٣:٤٠",
+      "q_rom": "Nabi Kareem SAW ke akhri nabi hone ki qurani daleel Surah Al Ahzab 33 40",
+      "tags": ["quran", "aqeedah", "prophets"]
+    }
+  ]
+}

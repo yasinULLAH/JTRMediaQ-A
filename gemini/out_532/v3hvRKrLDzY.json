@@ -1,0 +1,43 @@
+{
+  "video_id": "v3hvRKrLDzY",
+  "url": "https://www.youtube.com/watch?v=v3hvRKrLDzY",
+  "duration_sec": 1540,
+  "chapters": [
+    {
+      "t": 2,
+      "q_en": "Is Zakat due on a year's salary saved in the form of gold?",
+      "q_ur": "ایک سال کی تنخواہ سونے کی صورت میں محفوظ رکھی جائے تو اس پر زکوٰۃ کا کیا حکم ہے؟",
+      "q_ar": "هل تجب الزكاة على راتب سنة محفوظ على هيئة ذهب؟",
+      "q_rom": "Ek saal ki salary gold ki soorat mein mehfooz rakhi jaye to zakat ka kya hukm hai?",
+      "tags": [
+        "zakat",
+        "gold",
+        "finance"
+      ]
+    },
+    {
+      "t": 551,
+      "q_en": "What is the ruling if a spouse loses mental sanity after marriage?",
+      "q_ur": "شادی کے بعد اگر میاں یا بیوی میں سے کوئی پاگل ہو جائے تو کیا حکم ہے؟",
+      "q_ar": "ما الحكم إذا أصيب أحد الزوجين بالجنون بعد الزواج؟",
+      "q_rom": "Shadi ke baad agar miyan ya biwi mein se koi pagal ho jaye to kya hukm hai?",
+      "tags": [
+        "nikah",
+        "talaq",
+        "marriage"
+      ]
+    },
+    {
+      "t": 574,
+      "q_en": "Islamic ruling on a man and woman living together without nikah",
+      "q_ur": "مرد اور عورت کا نکاح کے بغیر اکٹھے رہنے کا شرعی حکم کیا ہے؟",
+      "q_ar": "ما حكم معيشة الرجل والمرأة معاً بدون عقد نكاح؟",
+      "q_rom": "Mard aur aurat ka bina nikah ikathe rehne ka shari hukm kya hai?",
+      "tags": [
+        "nikah",
+        "zina",
+        "haram"
+      ]
+    }
+  ]
+}

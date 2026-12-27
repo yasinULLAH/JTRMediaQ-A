@@ -122,7 +122,11 @@ def parse_file(path):
     return out
 
 
+_DUMP_CACHE = None
+
+
 def channel_info(vid, lines_lookup):
+    global _DUMP_CACHE
     p = os.path.join(META_DIR, vid + ".json")
     if os.path.exists(p):
         try:
@@ -130,13 +134,14 @@ def channel_info(vid, lines_lookup):
             return m.get("channel") or "", m.get("title") or ""
         except Exception:
             pass
-    if os.path.exists(DUMP_PATH):
+    if _DUMP_CACHE is None and os.path.exists(DUMP_PATH):
         dump = json.load(open(DUMP_PATH, "r", encoding="utf-8"))
+        _DUMP_CACHE = {}
         for block in dump.values():
             for e in block.get("entries", []):
-                if e.get("id") == vid:
-                    return e.get("channel") or "", e.get("title") or ""
-    return "", ""
+                if e.get("id") and e["id"] not in _DUMP_CACHE:
+                    _DUMP_CACHE[e["id"]] = (e.get("channel") or "", e.get("title") or "")
+    return _DUMP_CACHE.get(vid, ("", ""))
 
 
 def main():
@@ -154,7 +159,7 @@ def main():
             continue
         if os.path.isdir(part):
             part = os.path.join(part, "*.json")
-        matched = glob.glob(part) if any(ch in part for ch in "*?[") else [part]
+        matched = glob.glob(part, recursive=True) if any(ch in part for ch in "*?[") else [part]
         paths.extend(matched)
     paths = sorted(set(paths))
     if not paths:
