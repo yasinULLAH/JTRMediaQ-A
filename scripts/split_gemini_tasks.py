@@ -27,6 +27,12 @@ def ts_counts():
 
 def done_ids(dirs):
     done = set()
+    ledger = os.path.join(GEMINI_DIR, "done_ids.txt")
+    if os.path.exists(ledger):
+        for line in open(ledger, "r", encoding="utf-8"):
+            v = line.strip()
+            if len(v) == 11:
+                done.add(v)
     for d in dirs:
         d = d.strip()
         if not d or not os.path.isdir(d):
@@ -49,7 +55,7 @@ def main():
 
     tasks = json.load(open(args.tasks, "r", encoding="utf-8"))
     counts = {} if args.fresh else ts_counts()
-    done = done_ids(args.done_dirs.split(",")) if args.done_dirs else set()
+    done = done_ids(args.done_dirs.split(",") if args.done_dirs else [])
 
     remaining = []
     skipped_done = skipped_covered = 0
